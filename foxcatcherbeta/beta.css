@@ -26,8 +26,9 @@ h1, h2, h3, p, figure { margin: 0; }
 h1, h2, h3 { line-height: 1.13; letter-spacing: -.04em; }
 h1 { font-size: clamp(2.5rem, 4.5vw, 4rem); }
 h1 span { display: inline-block; vertical-align: middle; margin: -.45em 0 0 .08em; padding: .48em .66em; font-size: .25em; text-transform: uppercase; letter-spacing: .09em; border-radius: .43em; background: #ddefe9; color: var(--green); }
-.lead { margin-top: 18px; font-size: clamp(1.1rem, 1.55vw, 1.31rem); max-width: 39ch; color: var(--muted); line-height: 1.5; }
-.requirements { margin: 25px 0 19px; font-weight: 500; }
+.tagline { margin-top: 16px; font-size: clamp(1.3rem, 2vw, 1.65rem); line-height: 1.25; letter-spacing: -.025em; color: var(--green); font-weight: 600; }
+.lead { margin-top: 12px; font-size: clamp(1.05rem, 1.4vw, 1.18rem); max-width: 44ch; color: var(--muted); line-height: 1.5; }
+.invitation { margin: 24px 0 12px; font-weight: 600; font-size: 1.1rem; }
 .download { display: inline-flex; justify-content: center; align-items: center; gap: 11px; color: white; background: var(--green); padding: 15px 25px; border-radius: 12px; text-decoration: none; font-size: 1.1rem; box-shadow: 0 5px 14px #00483420; }
 .download:hover { background: #024e42; }
 .meta, figcaption { font-size: .875rem; color: var(--muted); margin-top: 12px; }

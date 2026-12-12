@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Foxcatcher Beta for Mac · Aanalog</title>
   <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="Download the Foxcatcher beta for Apple silicon Macs. See unusual app launches and changes to what runs at sign-in. Have your personal invite ready.">
+  <meta name="description" content="Help Aaron beta test Foxcatcher for Mac. With your permission, its AI agent investigates suspicious activity and alerts you to possible threats.">
   <meta property="og:title" content="Foxcatcher Beta for Mac">
-  <meta property="og:description" content="Download the Mac installer and set up monitoring with your beta invite.">
+  <meta property="og:description" content="It takes a fox to catch a fox. Help Aaron beta test an AI security agent for your Mac.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.aanalog.co/foxcatcherbeta/">
   <meta property="og:image" content="https://www.aanalog.co/foxcatcherbeta/foxcatcher.png">
@@ -26,13 +26,15 @@
       <div class="copy">
         <img class="icon" width="98" height="98" src="./foxcatcher.png" alt="">
         <h1 id="title">Foxcatcher <span>Beta</span></h1>
-        <p class="lead">See when an app launches from Downloads or changes what runs at sign-in. Foxcatcher flags unusual activity and helps you understand it.</p>
-        <p class="requirements">Apple silicon · macOS 14 or later<br>Have your personal beta invite ready.</p>
+        <p class="tagline">It takes a fox to catch a fox.</p>
+        <p class="lead">Our goal is to give your personal Mac enterprise-level protection against malicious AI agents.</p>
+        <p class="lead">With your permission, Foxcatcher’s AI agent investigates suspicious activity and alerts you to possible threats.</p>
+        <p class="invitation">Help Aaron beta test this software.</p>
         <a class="download" href="./Foxcatcher-Beta-0.5.1.pkg" download>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
           Download for Mac
         </a>
-        <p class="meta">Version 0.5.1 · 43 MB · .pkg installer</p>
+        <p class="meta">Apple silicon · macOS 14 or later · v0.5.1 · 43&nbsp;MB&nbsp;.pkg<br>AI investigations require a beta invite.</p>
       </div>
       <figure>
         <div class="window"><img src="./activity.png" width="1440" height="1400" alt="Foxcatcher’s Activity view showing a five-minute chart and example alerts for a downloaded app and a new startup item."></div>
@@ -42,17 +44,21 @@
     <section class="setup" aria-labelledby="setup">
       <h2 id="setup">Getting started</h2>
       <ol>
-        <li><h3>Run the installer</h3><p>Quit any earlier beta. Open the downloaded package and approve the installation with an administrator account. Foxcatcher installs the app and its background monitor.</p></li>
-        <li><h3>Choose what to share</h3><p>Open Foxcatcher Beta in Applications if it doesn’t open automatically. Review the sharing examples, choose <strong>Enable automatic investigations</strong> and enter your invite.</p></li>
-        <li><h3>Allow live monitoring</h3><p>Choose <strong>Set up monitoring</strong> if prompted. In System Settings, open Privacy &amp; Security → Full Disk Access and enable <strong>Foxcatcher Beta Monitor</strong>. Return to the app to check its status.</p></li>
+        <li><h3>Run the installer</h3><p>Quit any earlier beta. Open the downloaded package and approve the installation with an administrator account. This installs Foxcatcher and its background monitor.</p></li>
+        <li><h3>Allow Full Disk Access</h3><p>In System Settings, go to <strong>Privacy &amp; Security → Full Disk Access</strong>. Turn on <strong>Foxcatcher Beta Monitor</strong> so Foxcatcher can monitor your Mac in real time.</p></li>
+        <li><h3>Choose what to share</h3><p>In Foxcatcher Beta, open <strong>Customize sharing</strong> to choose which details the AI can review. Select <strong>Enable automatic investigations</strong> and enter your beta invite.</p></li>
       </ol>
     </section>
     <section class="more" aria-label="Beta details">
       <details>
+        <summary>Can Foxcatcher stop an AI agent?</summary>
+        <p>Foxcatcher can flag suspicious behavior even when it can’t tell whether a person, a script or an AI agent caused it. The beta alerts you and leaves the response to you. It can’t block or remove threats.</p>
+      </details>
+      <details>
         <summary>What does Foxcatcher monitor and share?</summary>
-        <p>Full Disk Access is a broad macOS permission. The monitor uses Apple Endpoint Security to watch program launches and changes to startup files. This beta can alert you, but it can’t block or remove threats.</p>
+        <p>Full Disk Access is a broad macOS permission. While Foxcatcher is running, its monitor uses Apple Endpoint Security to watch program launches and changes to startup files. Local rules flag activity for investigation.</p>
         <p>Automatic investigations send selected event details through Foxcatcher’s US server to Anthropic’s Claude. These can include the type of change, approximate timing and signature status. File contents, paths, names and exact event times stay on your Mac. The server can see your IP address and request time.</p>
-        <p>Use <strong>Customize sharing</strong> to review the categories and follow-up checks. Sharing preferences control what leaves your Mac. Local monitoring runs independently.</p>
+        <p>Use <strong>Customize sharing</strong> to review the categories and follow-up checks. Choose <strong>Keep it local</strong> to continue monitoring without sending activity for AI investigation.</p>
       </details>
       <details>
         <summary>How can I verify the installer?</summary>
