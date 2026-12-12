@@ -69,6 +69,19 @@
         <p>Open <strong>Preferences → Check for Updates</strong>. If there’s an update, Foxcatcher asks before downloading it. Follow the steps in Apple’s Installer.</p>
         <p>If you don’t see that button, quit Foxcatcher and use <strong>Download for Mac</strong> above. If automatic investigations are already on, upgrading to 0.8.0 turns on all checks and shares app names and usage as described above. Your app exclusions stay in place.</p>
       </details>
+      <details id="uninstall">
+        <summary>How do I uninstall Foxcatcher?</summary>
+        <p>Foxcatcher comes with a background monitor. Follow these steps to remove both. Your Mac may ask for an administrator password.</p>
+        <p><strong>1. Quit Foxcatcher.</strong> In Foxcatcher’s Preferences, turn off <strong>Open Foxcatcher at login</strong>. Click the fox in the menu bar and choose <strong>Quit Foxcatcher</strong>.</p>
+        <p><strong>2. Turn off access.</strong> In System Settings, go to <strong>Privacy &amp; Security → Full Disk Access</strong> and turn off <strong>Foxcatcher Beta Monitor</strong>.</p>
+        <p><strong>3. Remove the app and its monitor.</strong> In Finder, open Applications and move <strong>Foxcatcher Beta</strong> to the Trash. Then choose <strong>Go → Go to Folder</strong> and open each folder below. Move only the named item to the Trash.</p>
+        <ul>
+          <li>In <code>/Library/LaunchDaemons</code>, remove <strong>com.aanalog.<wbr>foxcatcher.<wbr>beta.<wbr>monitor.plist</strong>.</li>
+          <li>In <code>/Library/<wbr>PrivilegedHelperTools</code>, remove <strong>Foxcatcher Beta Monitor</strong>.</li>
+        </ul>
+        <p><strong>4. Restart your Mac.</strong> If your Mac said the monitor was in use, try removing it again after restarting.</p>
+        <p><strong>Want to remove your history and saved invite too?</strong> In Finder, use <strong>Go to Folder</strong> to open <code>~/Library/Application Support</code> and move only the <strong>Foxcatcher Beta</strong> folder to the Trash. In Keychain Access, search for <strong>Foxcatcher Beta • Invite</strong> and delete that entry. Any login items you previously moved aside stay in <code>~/Library/Foxcatcher Held Login Items</code>.</p>
+      </details>
     </section>
   </main>
   <footer><span>© 2026 Aanalog, LLC</span><a href="mailto:support@aanalog.co?subject=Foxcatcher%20Beta">support@aanalog.co</a></footer>
