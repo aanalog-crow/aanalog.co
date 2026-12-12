@@ -20,18 +20,15 @@ a { color: var(--green); font-weight: 600; text-underline-offset: 4px; }
 header a { text-decoration: none; }
 header a:hover { text-decoration: underline; }
 a:focus-visible, summary:focus-visible { outline: 3px solid #d14c18; outline-offset: 5px; }
-.intro { display: grid; grid-template-columns: 1fr 1.07fr; gap: 6%; align-items: center; padding: clamp(48px, 6vw, 84px) 0; }
+.intro { display: grid; grid-template-columns: 1fr 1.07fr; gap: 6%; align-items: center; padding: clamp(36px, 4.5vw, 64px) 0 clamp(48px, 6vw, 84px); }
 .icon { margin: -8px 0 16px -8px; }
 h1, h2, h3, p, figure { margin: 0; }
 h1, h2, h3 { line-height: 1.13; letter-spacing: -.04em; }
 h1 { font-size: clamp(2.5rem, 4.5vw, 4rem); }
 h1 span { display: inline-block; vertical-align: middle; margin: -.45em 0 0 .08em; padding: .48em .66em; font-size: .25em; text-transform: uppercase; letter-spacing: .09em; border-radius: .43em; background: #ddefe9; color: var(--green); }
 .tagline { text-wrap: balance; margin-top: 16px; font-size: clamp(1.3rem, 2vw, 1.65rem); line-height: 1.25; letter-spacing: -.025em; color: var(--green); font-weight: 600; }
-.motto { margin-top: 14px; font-size: 1.12rem; font-weight: 600; }
 .lead { margin-top: 12px; font-size: clamp(1.05rem, 1.4vw, 1.18rem); max-width: 44ch; color: var(--muted); line-height: 1.5; }
-.download-row { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px; margin-top: 24px; }
-.invitation { flex: 1 1 14ch; color: var(--muted); font-size: .94rem; line-height: 1.4; text-wrap: balance; }
-.download { display: inline-flex; justify-content: center; align-items: center; gap: 11px; color: white; background: var(--green); padding: 15px 25px; border-radius: 12px; text-decoration: none; font-size: 1.1rem; box-shadow: 0 5px 14px #00483420; }
+.download { margin-top: 18px; display: inline-flex; justify-content: center; align-items: center; gap: 11px; color: white; background: var(--green); padding: 15px 25px; border-radius: 12px; text-decoration: none; font-size: 1.1rem; box-shadow: 0 5px 14px #00483420; }
 .download:hover { background: #024e42; }
 .meta, figcaption { font-size: .875rem; color: var(--muted); margin-top: 12px; }
 .window { overflow: hidden; border-radius: 18px; border: 1px solid #143d3530; background: #f7f8f8; box-shadow: 0 25px 50px -16px #163a3533, 0 2px 7px #163a3510; }
@@ -63,11 +60,11 @@ footer { padding: 34px 0 44px; color: var(--muted); flex-wrap: wrap; }
   header, main, footer { width: min(89%, 540px); }
   header { padding: 22px 0; }
   header img { width: 102px; }
-  .intro { grid-template-columns: 1fr; gap: 35px; padding: 38px 0 30px; }
+  .intro { grid-template-columns: 1fr; gap: 35px; padding: 28px 0 30px; }
   h1 { font-size: clamp(2rem, 9.8vw, 3rem); }
   .icon { width: 80px; margin-bottom: 10px; }
   .download { width: 100%; }
-  .invitation, .meta { text-align: center; }
+  .meta { text-align: center; }
   .setup { padding: 32px 0; }
   h2 { font-size: 1.65rem; }
   .window { border-radius: 13px; }
