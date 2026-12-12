@@ -28,11 +28,11 @@
         <h1 id="title">Foxcatcher <span>Beta</span></h1>
         <p class="tagline">Enterprise-level cybersecurity for your personal Mac.</p>
         <p class="lead">Foxcatcher monitors your Mac for unusual activity and lets you know when something needs a closer look (and soon, stop the unauthorized activities).</p>
-        <a class="download" href="./Foxcatcher-Beta-0.10.0.pkg" download>
+        <a class="download" href="./Foxcatcher-Beta-0.11.0.pkg" download>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
           Download for Mac
         </a>
-        <p class="meta">Beta 0.10.0 · Apple silicon · macOS 14 or later.<br>You’ll need a beta invite to get started.</p>
+        <p class="meta">Beta 0.11.0 · Apple silicon · macOS 14 or later.<br>You’ll need a beta invite to get started.</p>
       </div>
       <figure>
         <div class="window"><img src="./activity-0.9.1.png" width="1440" height="1400" alt="Foxcatcher’s Activity screen with a chart and three example investigations."></div>
@@ -50,7 +50,7 @@
     <section class="more" aria-label="Common questions">
       <details>
         <summary>How can I give Aaron feedback?</summary>
-        <p>Choose <strong>Record voice</strong> during setup or in Preferences and talk through anything you find confusing. A timer shows when the microphone is on. Choose <strong>Stop</strong> to listen or discard the clip. Only <strong>Send to Aaron</strong> uploads it. You need a valid invite to send.</p>
+        <p>Choose <strong>Record voice</strong> during setup or in Preferences and talk through anything you find confusing. A timer shows when the microphone is on. Choose <strong>Stop</strong> to listen or discard the clip. Only <strong>Send to Aaron</strong> uploads it. You need a valid invite to send. To bring the banner back, click the fox in the menu bar and choose <strong>Record audio feedback for Aaron…</strong>.</p>
         <p>Recordings can last up to five minutes. Avoid private details and other people’s conversations. Audio goes to a private US inbox for review, separate from Claude and activity sharing. Recordings are scheduled for deletion after 30 days.</p>
       </details>
       <details>
@@ -58,6 +58,10 @@
         <p>This optional study helps us understand everyday Mac activity. It starts off, including after an upgrade. Turn it on in setup or Preferences to share new program starts, app and executable names, versions, publisher and signing IDs, parent relationships, sign-in changes, approximate timing, connection familiarity, findings and investigation results.</p>
         <p>A random ID links batches from your Mac. Software and usage patterns can identify you. Our private US server receives compressed batches about every two hours or when full and schedules deletion after 90 days. Claude doesn’t receive the study data. App exclusions apply.</p>
         <p>Choose <strong>Preferences → Sync now</strong> to send a pending batch sooner. Turning off the study clears unsent activity. It can’t recall earlier uploads.</p>
+      </details>
+      <details>
+        <summary>Which programs has Foxcatcher seen?</summary>
+        <p>Open <strong>Activity → Programs</strong> to see today’s count and search up to 100 recent programs. Click the Foxcatcher logo to return to Overview.</p>
       </details>
       <details>
         <summary>What happens if Foxcatcher spots something unusual?</summary>
@@ -78,6 +82,7 @@
       </details>
       <details>
         <summary>What information does Foxcatcher share?</summary>
+        <p>When you validate an invite, Foxcatcher sends a random installation ID and the beta version to count activated copies. The server keeps a hash of the ID, the first activation day and the latest version with the invite. This is separate from optional activity sharing.</p>
         <p>When you enable automatic investigations, Foxcatcher can send a short report about unusual activity to Claude, an AI service from Anthropic. Reports go through our US server, which sees your IP address and the time of the request.</p>
         <p>Reports can reveal which apps you use and how often. They can include app and program names, versions, publisher and app IDs, which app started another, the type of folder it ran from, approximate timing and whether a connection was new or familiar. Claude can ask Foxcatcher to make up to six follow-up checks. These checks can’t change anything on your Mac.</p>
         <p>File contents, personal file paths, exact event times, security settings and the addresses on the map stay on your Mac. Foxcatcher doesn’t record your screen, keystrokes, searches or browsing history.</p>
@@ -90,7 +95,7 @@
       </details>
       <details>
         <summary>How do I update Foxcatcher?</summary>
-        <p>Open <strong>Preferences → Check for Updates</strong>. If there’s an update, Foxcatcher asks before downloading it. Follow the steps in Apple’s Installer.</p>
+        <p>Foxcatcher checks at launch and daily. Click the arrow beside the beta version when an update is available, or open <strong>Preferences → Check for Updates</strong>. Foxcatcher asks before downloading. Follow the steps in Apple’s Installer.</p>
         <p>If you don’t see that button, quit Foxcatcher and use <strong>Download for Mac</strong> above. If you already use automatic investigations, the new version includes app names and usage in reports as described above. Your app exclusions stay in place.</p>
       </details>
       <details id="uninstall">
