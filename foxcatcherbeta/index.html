@@ -28,15 +28,15 @@
         <h1 id="title">Foxcatcher <span>Beta</span></h1>
         <p class="tagline">Enterprise-level cybersecurity for your personal Mac.</p>
         <p class="lead">Foxcatcher monitors your Mac for unusual activity and lets you know when something needs a closer look (and soon, stop the unauthorized activities).</p>
-        <a class="download" href="./Foxcatcher-Beta-0.9.0.pkg" download>
+        <a class="download" href="./Foxcatcher-Beta-0.9.1.pkg" download>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
           Download for Mac
         </a>
         <p class="meta">For Macs with Apple silicon running macOS 14 or later.<br>You’ll need a beta invite to get started.</p>
       </div>
       <figure>
-        <div class="window"><img src="./activity-0.9.0.png" width="1440" height="1400" alt="Foxcatcher’s Activity screen with a chart and three example investigations."></div>
-        <figcaption>Foxcatcher Beta 0.9.0 · Sample activity</figcaption>
+        <div class="window"><img src="./activity-0.9.1.png" width="1440" height="1400" alt="Foxcatcher’s Activity screen with a chart and three example investigations."></div>
+        <figcaption>Foxcatcher Beta 0.9.1 · Sample activity</figcaption>
       </figure>
     </section>
     <section class="setup" aria-labelledby="setup">
@@ -56,6 +56,10 @@
         <summary>Why does Foxcatcher say “Not protected yet”?</summary>
         <p>Foxcatcher needs Full Disk Access before it can start. In System Settings, open <strong>Privacy &amp; Security → Full Disk Access</strong> and turn on <strong>Foxcatcher Beta Monitor</strong>. Foxcatcher checks again automatically.</p>
         <p>If the monitor is unavailable, follow the instructions in Foxcatcher to check your background settings.</p>
+      </details>
+      <details>
+        <summary>Do I need to restart Foxcatcher after my Mac wakes up?</summary>
+        <p>No. Starting with 0.9.1, Foxcatcher ignores time asleep when checking whether monitoring is responding. If monitoring stalls or stops unexpectedly, Foxcatcher retries automatically. You can also choose <strong>Retry now</strong>.</p>
       </details>
       <details>
         <summary>Why does Foxcatcher ask to access Downloads?</summary>
