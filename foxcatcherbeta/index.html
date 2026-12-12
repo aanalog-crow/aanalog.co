@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Foxcatcher Beta for Mac · Aanalog</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Download the Foxcatcher beta for Apple silicon Macs. See unusual app launches and changes to what runs at sign-in. Have your personal invite ready.">
+  <meta property="og:title" content="Foxcatcher Beta for Mac">
+  <meta property="og:description" content="Download the Mac installer and set up monitoring with your beta invite.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.aanalog.co/foxcatcherbeta/">
+  <meta property="og:image" content="https://www.aanalog.co/foxcatcherbeta/foxcatcher.png">
+  <meta property="og:image:alt" content="Foxcatcher’s orange fox icon">
+  <link rel="canonical" href="https://www.aanalog.co/foxcatcherbeta/">
+  <link rel="icon" href="./foxcatcher.png">
+  <link rel="stylesheet" href="./beta.css">
+</head>
+<body>
+  <header>
+    <a href="/" aria-label="Aanalog home"><img width="120" src="/assets/aanalog-logo.png" alt="Aanalog"></a>
+    <a href="mailto:support@aanalog.co?subject=Foxcatcher%20Beta">Beta support <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="title">
+      <div class="copy">
+        <img class="icon" width="98" height="98" src="./foxcatcher.png" alt="">
+        <h1 id="title">Foxcatcher <span>Beta</span></h1>
+        <p class="lead">See when an app launches from Downloads or changes what runs at sign-in. Foxcatcher flags unusual activity and helps you understand it.</p>
+        <p class="requirements">Apple silicon · macOS 14 or later<br>Have your personal beta invite ready.</p>
+        <a class="download" href="./Foxcatcher-Beta-0.5.1.pkg" download>
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+          Download for Mac
+        </a>
+        <p class="meta">Version 0.5.1 · 43 MB · .pkg installer</p>
+      </div>
+      <figure>
+        <div class="window"><img src="./activity.png" width="1440" height="1400" alt="Foxcatcher’s Activity view showing a five-minute chart and example alerts for a downloaded app and a new startup item."></div>
+        <figcaption>Activity preview with sample data</figcaption>
+      </figure>
+    </section>
+    <section class="setup" aria-labelledby="setup">
+      <h2 id="setup">Getting started</h2>
+      <ol>
+        <li><h3>Run the installer</h3><p>Quit any earlier beta. Open the downloaded package and approve the installation with an administrator account. Foxcatcher installs the app and its background monitor.</p></li>
+        <li><h3>Choose what to share</h3><p>Open Foxcatcher Beta in Applications if it doesn’t open automatically. Review the sharing examples, choose <strong>Enable automatic investigations</strong> and enter your invite.</p></li>
+        <li><h3>Allow live monitoring</h3><p>Choose <strong>Set up monitoring</strong> if prompted. In System Settings, open Privacy &amp; Security → Full Disk Access and enable <strong>Foxcatcher Beta Monitor</strong>. Return to the app to check its status.</p></li>
+      </ol>
+    </section>
+    <section class="more" aria-label="Beta details">
+      <details>
+        <summary>What does Foxcatcher monitor and share?</summary>
+        <p>Full Disk Access is a broad macOS permission. The monitor uses Apple Endpoint Security to watch program launches and changes to startup files. This beta can alert you, but it can’t block or remove threats.</p>
+        <p>Automatic investigations send selected event details through Foxcatcher’s US server to Anthropic’s Claude. These can include the type of change, approximate timing and signature status. File contents, paths, names and exact event times stay on your Mac. The server can see your IP address and request time.</p>
+        <p>Use <strong>Customize sharing</strong> to review the categories and follow-up checks. Sharing preferences control what leaves your Mac. Local monitoring runs independently.</p>
+      </details>
+      <details>
+        <summary>How can I verify the installer?</summary>
+        <p>Aanalog, LLC signed this installer and Apple notarized it. To check the download, compare its SHA-256 checksum with the value below.</p>
+        <code>59c5d51b5b3705a4c1d48817c0eadd1219f56cbb9d3436fd6aad5120a72eac3f</code>
+      </details>
+      <details>
+        <summary>How do I uninstall the beta?</summary>
+        <p>Quit Foxcatcher Beta from the menu bar. Turn off Full Disk Access for Foxcatcher Beta Monitor. In Terminal, run this command to unload the monitor.</p>
+        <code>sudo launchctl bootout system/com.aanalog.foxcatcher.beta.monitor</code>
+        <p>In Finder, use Go → Go to Folder to locate each of these items. Move them to the Trash and approve the administrator prompt.</p>
+        <ul>
+          <li><code>/Applications/Foxcatcher Beta.app</code></li>
+          <li><code>/Library/LaunchDaemons/com.aanalog.foxcatcher.beta.monitor.plist</code></li>
+          <li><code>/Library/PrivilegedHelperTools/Foxcatcher Beta Monitor.app</code></li>
+        </ul>
+        <p>This leaves your settings and history in <code>~/Library/Application Support/Foxcatcher Beta</code>. To clear them too, remove that folder. You can remove the saved invite in Keychain Access by searching for <code>foxcatcher-beta-invite</code>.</p>
+      </details>
+    </section>
+  </main>
+  <footer><span>© 2026 Aanalog, LLC</span><a href="mailto:support@aanalog.co?subject=Foxcatcher%20Beta">support@aanalog.co</a></footer>
+</body>
+</html>
