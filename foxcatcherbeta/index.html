@@ -28,46 +28,48 @@
         <h1 id="title">Foxcatcher <span>Beta</span></h1>
         <p class="tagline">See what starts on your Mac and what changes at sign-in.</p>
         <p class="lead">Foxcatcher watches for startup changes and programs launched from Downloads. With your permission, Claude investigates selected events and explains what deserves a closer look.</p>
-        <p class="lead">Help Aaron test the beta. This version monitors and alerts. It can’t block or remove threats.</p>
-        <a class="download" href="./Foxcatcher-Beta-0.5.1.pkg" download>
+        <p class="lead">Review a daily briefing, look up recent apps and see where they connect. Foxcatcher alerts you to possible threats. It won’t block them automatically.</p>
+        <a class="download" href="./Foxcatcher-Beta-0.8.0.pkg" download>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
-          Download 0.5.1 for Mac
+          Download 0.8.0 for Mac
         </a>
-        <p class="meta">Apple silicon · macOS 14 or later · v0.5.1 · 43&nbsp;MB&nbsp;.pkg<br>AI investigations require a beta invite.</p>
+        <p class="meta">Apple silicon · macOS 14 or later · v0.8.0 · 48&nbsp;MB&nbsp;.pkg<br>A beta invite is required to start monitoring.</p>
       </div>
       <figure>
-        <div class="window"><img src="./activity.png" width="1440" height="1400" alt="Foxcatcher’s Activity view showing a five-minute chart and example alerts for a downloaded app and a new startup item."></div>
+        <div class="window"><img src="./activity-0.8.0.png" width="1440" height="1400" alt="Foxcatcher’s Activity view showing a five-minute chart and sample investigations of downloaded apps and a sign-in change."></div>
         <figcaption>Activity preview with sample data</figcaption>
       </figure>
     </section>
     <section class="setup" aria-labelledby="setup">
       <h2 id="setup">Getting started</h2>
       <ol>
-        <li><h3>Run the installer</h3><p>Quit any earlier beta. Open the downloaded package and approve the installation with an administrator account. This installs Foxcatcher and its background monitor.</p></li>
-        <li><h3>Allow Full Disk Access</h3><p>In System Settings, go to <strong>Privacy &amp; Security → Full Disk Access</strong>. Turn on <strong>Foxcatcher Beta Monitor</strong> so Foxcatcher can monitor your Mac in real time.</p></li>
-        <li><h3>Choose what to share</h3><p>In Foxcatcher Beta, open <strong>Customize sharing</strong> to choose which details the AI can review. Select <strong>Enable automatic investigations</strong> and enter your beta invite.</p></li>
+        <li><h3>Run the installer</h3><p>Quit any earlier beta. Open the downloaded package and approve installation with an administrator account. This installs Foxcatcher and its background monitor.</p></li>
+        <li><h3>Enable investigations</h3><p>Review the example report and select <strong>Enable automatic investigations</strong>. This turns on all the checks and sharing described below. Enter your invite and choose <strong>Save to Keychain</strong>.</p></li>
+        <li><h3>Allow live monitoring</h3><p>In System Settings, open <strong>Privacy &amp; Security → Full Disk Access</strong> and turn on <strong>Foxcatcher Beta Monitor</strong>. This gives the monitor broad access to protected files.</p></li>
       </ol>
     </section>
     <section class="more" aria-label="Beta details">
       <details open>
-        <summary>Preview of Foxcatcher 0.7.0</summary>
-        <p><strong>The download above is version 0.5.1.</strong> We’re testing 0.7.0 privately. It adds a daily briefing, searchable program history and local findings about unusual launches and sign-in changes. While open, a map samples active TCP connections and highlights new process and IP pairs. A new destination alone doesn’t establish a threat.</p>
-        <p><strong>App details will be optional.</strong> When enabled, Claude can receive app and executable names, signing and bundle identifiers, version, parent app, location category and usage patterns. You can exclude names or IDs. A separate option shares whether a recent connection was new or familiar. Map addresses stay local.</p>
-        <p>With follow-ups enabled, Claude can request up to six read-only checks per enriched case. Separate, optional local checks flag selected browser storage, SSH and Keychains folder opens and bursts of writes in Desktop or Documents. Those findings stay on your Mac.</p>
-        <p>The preview lets you review and confirm moving eligible login files aside and restoring them. It won’t stop running processes or automatically block threats.</p>
+        <summary>What does Foxcatcher share with Claude?</summary>
+        <p>When Foxcatcher flags a sign-in change, a program launched from Downloads or an app signature problem, it can send a short report through our US server to Anthropic’s Claude. The server sees your IP address and request time.</p>
+        <p><strong>Reports can identify software you use.</strong> A report can include app and executable names, versions, signing and bundle IDs, parent app, location category, rough timing, usage patterns and whether a recent connection was new or familiar. Claude can request up to six read-only follow-up checks per case.</p>
+        <p>Personal paths, file contents, exact event times, security settings and the IP addresses shown on the map stay on your Mac. Foxcatcher doesn’t record your screen, keystrokes, searches or browsing history.</p>
+        <p>In <strong>Preferences → Privacy and app exclusions</strong>, you can omit matching app details. Foxcatcher can still investigate the underlying event. To end monitoring and sharing, choose <strong>Stop monitoring and investigations</strong> in Preferences.</p>
       </details>
       <details open>
-        <summary>What does version 0.5.1 monitor and share?</summary>
-        <p><strong>Foxcatcher can see that you opened Safari. It doesn’t track which websites you visit.</strong></p>
-        <ul>
-          <li>It doesn’t collect your browsing history or web searches.</li>
-          <li>It doesn’t read your emails, texts or chats.</li>
-          <li>It doesn’t look through your personal documents, photos or videos.</li>
-          <li>It doesn’t record your screen or what you type.</li>
-        </ul>
-        <p><strong>On your Mac</strong>, Foxcatcher watches which programs start and checks for changes to startup files. It also checks your security settings. If you choose <strong>Scan apps</strong>, it checks signatures of up to 24 top-level apps in Downloads. macOS requires Full Disk Access for live monitoring. This broad permission doesn’t give Aaron remote access to your Mac.</p>
-        <p><strong>Automatic investigations</strong> send a short summary through Foxcatcher’s US server to Anthropic’s Claude. Use <strong>Customize sharing</strong> to choose which kinds of activity to share. A summary can include what changed, roughly how much time passed between events and whether an app is signed. The server sees your IP address and the time of the request.</p>
-        <p>Your username, app and file names, file paths, file contents and exact event times stay on your Mac.</p>
+        <summary>What changed in 0.8.0 and how do I update?</summary>
+        <p><strong>Upgrading from an earlier beta?</strong> Use the download above. If automatic investigations were already on, 0.8.0 enables all the checks and sharing described here, including app identity and usage. Saved app exclusions still apply.</p>
+        <p>For future releases, choose <strong>Check for Updates</strong> in Preferences or the fox menu. Foxcatcher checks the beta website when you ask. If a newer installer is available, you can approve the download. Foxcatcher verifies it and opens Apple’s Installer.</p>
+      </details>
+      <details>
+        <summary>What can I review on my Mac?</summary>
+        <p>Open <strong>Today</strong> for your daily briefing and <strong>Program history</strong> to search recent software. Local checks flag unusual launches, changes to sign-in items and security settings, access to sensitive locations such as browser storage and Keychains, and bursts of writes in Desktop or Documents. These findings stay local.</p>
+        <p>Choose <strong>Scan apps</strong> to check signatures of up to 24 top-level apps in Downloads. For eligible sign-in items, you can review and confirm moving a file aside or restoring it. Moving it won’t stop a running process.</p>
+        <p>While open, <strong>Activity → World map</strong> samples active TCP connections and highlights new combinations of programs and destinations. Locations are approximate. A new destination alone doesn’t indicate a threat.</p>
+      </details>
+      <details>
+        <summary>Does Foxcatcher run when I close the window?</summary>
+        <p>Yes. After setup, Foxcatcher starts at login and runs in the menu bar. Click the fox to reopen it or choose <strong>Quit Foxcatcher</strong> to pause monitoring until you open it again. You can change <strong>Open Foxcatcher at login</strong> in Preferences.</p>
       </details>
     </section>
   </main>
