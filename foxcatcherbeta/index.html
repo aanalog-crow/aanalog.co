@@ -28,11 +28,11 @@
         <h1 id="title">Foxcatcher <span>Beta</span></h1>
         <p class="tagline">Enterprise-level cybersecurity for your personal Mac.</p>
         <p class="lead">Foxcatcher monitors your Mac for unusual activity and lets you know when something needs a closer look (and soon, stop the unauthorized activities).</p>
-        <a class="download" href="./Foxcatcher-Beta-0.12.0.pkg" download>
+        <a class="download" href="./Foxcatcher-Beta-0.13.0.pkg" download>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
           Download for Mac
         </a>
-        <p class="meta">Beta 0.12.0 · Apple silicon · macOS 14 or later.<br>You’ll need a beta invite to get started.</p>
+        <p class="meta">Beta 0.13.0 · Apple silicon · macOS 14 or later.<br>You’ll need a beta invite to get started.</p>
       </div>
       <figure>
         <div class="window"><img src="./activity-0.9.1.png" width="1440" height="1400" alt="Foxcatcher’s Activity screen with a chart and three example investigations."></div>
@@ -73,7 +73,11 @@
       </details>
       <details>
         <summary>What happens if Foxcatcher spots something unusual?</summary>
-        <p>Foxcatcher takes a closer look. If it finds a possible threat, it alerts you and explains what it found. It won’t block apps or remove files automatically.</p>
+        <p>Informational activity appears in your history. Amber means Foxcatcher found suspicious activity worth reviewing. Red means a possible incident needs prompt attention. It won’t block apps or remove files automatically.</p>
+      </details>
+      <details>
+        <summary>How can I check a startup change?</summary>
+        <p>Open the item in <strong>Activity → Events</strong> to see which app wrote it, what it launches and whether Foxcatcher could verify the target’s signature. You can also see gaps in the evidence. Foxcatcher can group matching changes to the same signed program for up to two hours.</p>
       </details>
       <details>
         <summary>Why does Foxcatcher say “Not protected yet”?</summary>
@@ -92,7 +96,7 @@
         <summary>What information does Foxcatcher share?</summary>
         <p>When you validate an invite, Foxcatcher sends a random installation ID and the beta version to count activated copies. The server keeps a hash of the ID, the first activation day and the latest version with the invite. This is separate from optional activity sharing.</p>
         <p>When you enable automatic investigations, Foxcatcher can send a short report about unusual activity to Claude, an AI service from Anthropic. Reports go through our US server, which sees your IP address and the time of the request.</p>
-        <p>Reports can reveal which apps you use and how often. They can include app and program names, versions, publisher and app IDs, which app started another, the type of folder it ran from, approximate timing and whether a connection was new or familiar. Claude can ask Foxcatcher to make up to six follow-up checks. These checks can’t change anything on your Mac.</p>
+        <p>Reports can reveal which apps you use and how often. They can include app and program names, versions, publisher and app IDs, which app started another, the type of folder it ran from, approximate timing and whether a connection was new or familiar. Up to six read-only checks can include the signature, signing IDs and location category of a startup item’s target. These checks can’t change anything on your Mac.</p>
         <p>File contents, personal file paths, exact event times, security settings and the addresses on the map stay on your Mac. Foxcatcher doesn’t record your screen, keystrokes, searches or browsing history.</p>
         <p>To leave specific app details out of reports, open <strong>Preferences → Privacy and app exclusions</strong>. Foxcatcher can still investigate the activity. To stop automatic reports and the optional study, choose <strong>Stop monitoring and investigations</strong> in Preferences.</p>
       </details>
