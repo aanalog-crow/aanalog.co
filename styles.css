@@ -261,6 +261,19 @@ h1 {
   width: clamp(120px, 11vw, 160px);
 }
 
+.examples {
+  text-wrap: balance;
+}
+
+.examples a {
+  color: var(--accent, var(--cyan));
+  font-weight: 650;
+}
+
+.hero .examples {
+  margin: 20px 0 0;
+}
+
 .more-link {
   font-weight: 600;
   text-decoration: none;
