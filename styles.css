@@ -309,6 +309,22 @@ video.film-screen {
   width: 100%;
 }
 
+/* Match the viewfinder on the 720 × 1559 AaronCam recording screen. */
+.viewfinder {
+  background: #0b0b0b;
+  inset: 7.2% 4% 60.8%;
+  position: absolute;
+}
+
+.viewfinder img {
+  border-radius: 4%;
+  height: 100%;
+  margin: auto;
+  object-fit: cover;
+  object-position: center 45%;
+  width: 76%;
+}
+
 #aaronfilm .film-screen img {
   left: -10.5%;
   position: absolute;
