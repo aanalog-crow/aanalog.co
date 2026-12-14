@@ -4,14 +4,15 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Aanalog | Film and video cameras for iPhone</title>
-    <meta name="description" content="Shoot RAW stills with AaronFilm, load a Super 8 cartridge in Aaron8mm, or record home video with AaronCam. Three cameras for iPhone from Aanalog.">
+    <meta name="description" content="Load a Super 8 cartridge in Aaron8mm, shoot RAW stills with AaronFilm, or record home video with AaronCam. Three cameras for iPhone from Aanalog.">
     <meta property="og:title" content="Aanalog">
-    <meta property="og:description" content="Explore three iPhone cameras from Aanalog. Shoot stills with AaronFilm, home video with AaronCam, and Super 8 movies with Aaron8mm.">
+    <meta property="og:description" content="Explore three iPhone cameras from Aanalog. Shoot Super 8 movies with Aaron8mm, stills with AaronFilm, and home video with AaronCam.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.aanalog.co/">
-    <meta property="og:image" content="https://www.aanalog.co/assets/aaronfilm/icon.jpg">
+    <meta property="og:image" content="https://www.aanalog.co/assets/aaron8mm/aaron8mm-icon.png">
     <link rel="icon" href="./assets/aaroncam-icon.png">
-    <link rel="stylesheet" href="./styles.css?v=examples">
+    <link rel="stylesheet" href="./styles.css?v=8mm-preview">
+    <script defer src="./preview.js"></script>
   </head>
   <body>
     <header class="site-header">
@@ -28,15 +29,39 @@
 
     <main>
       <nav class="camera-nav" aria-label="Jump to a camera">
+        <a href="#aaron8mm"><img src="./assets/aaron8mm/aaron8mm-icon.webp" width="32" height="32" alt="">Aaron8mm</a>
         <a href="#aaronfilm"><img src="./assets/aaronfilm/icon.jpg" width="32" height="32" alt="">AaronFilm</a>
         <a href="#aaroncam"><img src="./assets/aaroncam-icon.webp" width="32" height="32" alt="">AaronCam</a>
-        <a href="#aaron8mm"><img src="./assets/aaron8mm/aaron8mm-icon.webp" width="32" height="32" alt="">Aaron8mm</a>
       </nav>
+
+      <section class="hero" id="aaron8mm">
+        <div class="hero-copy">
+          <p class="eyebrow">Super 8 camera</p>
+          <h1>Aaron8mm</h1>
+          <p class="tagline">A home movie, one cartridge at a time.</p>
+          <p class="lead">Choose color or black and white. Hold the red button to film, release it between shots, then develop the whole cartridge on your iPhone.</p>
+          <div class="hero-actions">
+            <a class="store-badge-link" href="https://apps.apple.com/app/aaron8mm/id6792340339" aria-label="Download Aaron8mm on the App Store">
+              <img class="store-badge" src="./assets/download-on-app-store.svg" alt="Download on the App Store">
+            </a>
+            <a class="more-link" href="./products/#aaron8mm">Explore Aaron8mm <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="examples">For examples, see <a href="https://www.instagram.com/aaroncam.tv/">@aaroncam.tv on Instagram</a>.</p>
+        </div>
+        <div class="film-stage">
+          <div class="super8-frames" aria-hidden="true"></div>
+          <video class="film-screen" playsinline muted loop controls preload="none"
+                 aria-label="Aaron8mm App Store preview showing cartridge recording, color film, and black-and-white film"
+                 poster="./assets/aaron8mm/loaded.webp" src="./assets/aaron8mm/preview.mp4">
+            <a href="./assets/aaron8mm/preview.mp4">Watch the Aaron8mm preview</a>
+          </video>
+        </div>
+      </section>
 
       <section class="hero" id="aaronfilm">
         <div class="hero-copy">
           <p class="eyebrow">New from Aanalog</p>
-          <h1>AaronFilm</h1>
+          <h2>AaronFilm</h2>
           <p class="tagline">A film camera and darkroom for iPhone.</p>
           <p class="lead">Shoot or import a RAW photo. Watch it develop, then zoom in to see the individual grains of simulated film.</p>
           <div class="hero-actions">
@@ -50,7 +75,7 @@
         <div class="film-stage">
           <div class="film-strip" aria-hidden="true"></div>
           <div class="film-screen">
-            <img src="./assets/aaronfilm/camera.webp" fetchpriority="high" alt="AaronFilm’s Liminal 640T viewfinder showing a portrait lit by a television">
+            <img src="./assets/aaronfilm/camera.webp" alt="AaronFilm’s Liminal 640T viewfinder showing a portrait lit by a television">
           </div>
         </div>
       </section>
@@ -73,28 +98,6 @@
           <div class="video-frame" aria-hidden="true"></div>
           <div class="film-screen">
             <img src="./assets/aaroncam/recording.webp" alt="AaronCam recording a vase of flowers in a sunlit room">
-          </div>
-        </div>
-      </section>
-
-      <section class="hero" id="aaron8mm">
-        <div class="hero-copy">
-          <p class="eyebrow">Super 8 camera</p>
-          <h2>Aaron8mm</h2>
-          <p class="tagline">A home movie, one cartridge at a time.</p>
-          <p class="lead">Choose color or black and white. Hold the red button to film, release it between shots, then develop the whole cartridge on your iPhone.</p>
-          <div class="hero-actions">
-            <a class="store-badge-link" href="https://apps.apple.com/app/aaron8mm/id6792340339" aria-label="Download Aaron8mm on the App Store">
-              <img class="store-badge" src="./assets/download-on-app-store.svg" alt="Download on the App Store">
-            </a>
-            <a class="more-link" href="./products/#aaron8mm">Explore Aaron8mm <span aria-hidden="true">→</span></a>
-          </div>
-          <p class="examples">For examples, see <a href="https://www.instagram.com/aaroncam.tv/">@aaroncam.tv on Instagram</a>.</p>
-        </div>
-        <div class="film-stage">
-          <div class="super8-frames" aria-hidden="true"></div>
-          <div class="film-screen">
-            <img src="./assets/aaron8mm/loaded.webp" alt="Aaron8mm with a loaded cartridge, footage gauge, and red record button">
           </div>
         </div>
       </section>

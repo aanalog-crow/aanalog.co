@@ -175,7 +175,6 @@ a:hover {
   --glow: #174852;
   --backdrop: #080e12;
   --accent: var(--cyan);
-  background: radial-gradient(ellipse at 23% 50%, var(--glow), transparent 48%), var(--backdrop);
 }
 
 .hero#aaron8mm {
@@ -184,7 +183,7 @@ a:hover {
   --accent: #f6b590;
 }
 
-.hero#aaron8mm h2 {
+.hero#aaron8mm h1 {
   font-size: min(8.1vw, 7rem);
 }
 
@@ -297,6 +296,12 @@ h1 {
   box-shadow: 0 0 0 2px #665c54, 0 0 0 6px #100e0c, 0 28px 54px #000a;
   overflow: hidden;
   position: relative;
+}
+
+video.film-screen {
+  background: black;
+  display: block;
+  width: 100%;
 }
 
 .film-screen img {
@@ -438,11 +443,15 @@ h1 {
 }
 
 @media (min-width: 861px) {
-  .hero#aaroncam .film-stage {
+  .hero:nth-of-type(even) {
+    background: radial-gradient(ellipse at 23% 50%, var(--glow), transparent 48%), var(--backdrop);
+  }
+
+  .hero:nth-of-type(even) .film-stage {
     order: -1;
   }
 
-  .hero#aaroncam .hero-copy {
+  .hero:nth-of-type(even) .hero-copy {
     padding-left: 10%;
   }
 }
@@ -602,8 +611,7 @@ main [id] {
     scroll-margin-top: 16px;
   }
 
-  .hero,
-  .hero#aaroncam {
+  .hero {
     background: radial-gradient(ellipse at 62% 75%, var(--glow), transparent 50%), var(--backdrop);
     gap: 44px;
     grid-template-columns: minmax(0, 1fr);
@@ -613,7 +621,7 @@ main [id] {
   }
 
   .hero :is(h1, h2),
-  .hero#aaron8mm h2 {
+  .hero#aaron8mm h1 {
     font-size: min(16vw, 6rem);
   }
 
