@@ -27,12 +27,12 @@
         <img class="icon" width="98" height="98" src="./foxcatcher.png" alt="">
         <h1 id="title">Foxcatcher <span>Beta</span></h1>
         <p class="tagline">Enterprise-level cybersecurity for your personal Mac.</p>
-        <p class="lead">Foxcatcher monitors your Mac for unusual activity and lets you know when something needs a closer look (and soon, stop the unauthorized activities).</p>
-        <a class="download" href="./Foxcatcher-Beta-0.15.0.pkg" download>
+        <p class="lead">Foxcatcher watches for unusual activity on your Mac. The new beta warns you when a program opens sensitive files in a suspicious pattern, even while the window is closed.</p>
+        <a class="download" href="./Foxcatcher-Beta-0.16.0.pkg" download>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
           Download for Mac
         </a>
-        <p class="meta">Beta 0.15.0 · Apple silicon · macOS 14 or later.<br>You’ll need a beta invite to get started.</p>
+        <p class="meta">Beta 0.16.0 · Apple silicon · macOS 14 or later.<br>You’ll need a beta invite to get started.</p>
       </div>
       <figure>
         <div class="window"><img src="./overnight-0.15.0.png" width="1224" height="1273" alt="A silver fox in moonlight above a timeline of program starts on a sample night."></div>
@@ -55,7 +55,7 @@
       </details>
       <details>
         <summary>What does “Share activity patterns with Aaron” do?</summary>
-        <p>In Beta 0.15.0, this optional switch starts on during first-time setup. Select <strong>Enable investigations and share activity</strong> to participate. To skip the study, turn the switch off and select <strong>Enable investigations only</strong>. Updates preserve your choice. You can change it in Preferences. If you stop monitoring and return to setup, the switch starts off.</p>
+        <p>Starting with Beta 0.15.0, this optional switch starts on during first-time setup. Select <strong>Enable investigations and share activity</strong> to participate. To skip the study, turn the switch off and select <strong>Enable investigations only</strong>. Updates preserve your choice. You can change it in Preferences. If you stop monitoring and return to setup, the switch starts off.</p>
         <p>Sharing begins after you confirm, validate your invite and start monitoring. It includes everyday activity even when nothing looks suspicious. Aaron can receive new program starts, app and executable names, versions, publisher and signing IDs, location categories, signature status, which programs launched others, sign-in changes, approximate timing, connection familiarity, findings and investigation results.</p>
         <p>A random ID links batches from your Mac. Software and usage patterns can identify you. Our private US server receives compressed batches about every two hours or when full and schedules deletion after 90 days. Claude doesn’t receive the study data. App exclusions apply.</p>
         <p>Choose <strong>Preferences → Sync now</strong> to send a pending batch sooner. Turning off the study clears unsent activity. It can’t recall earlier uploads.</p>
@@ -66,7 +66,7 @@
       </details>
       <details>
         <summary>Where can I see Mac sign-ins?</summary>
-        <p>Open <strong>Activity → Events → Patterns detected</strong> to see when your current Mac session started and when Foxcatcher saw your screen unlock. These entries stay on your Mac and don’t trigger investigations.</p>
+        <p>Open <strong>Activity → Events → Patterns detected</strong> to see when your current Mac session started and when Foxcatcher saw your screen unlock. You can also see successful SSH sign-ins to your account reported by macOS while monitoring is active. These entries stay on your Mac and don’t trigger investigations.</p>
       </details>
       <details>
         <summary>What happened on my Mac today or overnight?</summary>
@@ -80,6 +80,11 @@
       <details>
         <summary>What happens if Foxcatcher spots something unusual?</summary>
         <p>Informational activity appears in your history. Amber means Foxcatcher found suspicious activity worth reviewing. Red means a possible incident needs prompt attention. It won’t block apps or remove files automatically.</p>
+      </details>
+      <details>
+        <summary>What does “Sensitive files opened” mean?</summary>
+        <p>Foxcatcher spotted an unusual pattern involving Keychain databases, SSH files or browser login and cookie storage. Choose <strong>Review</strong> in the notice or open <strong>Activity → Events</strong> to see the program, file categories, timing and repeat activity. The warning also appears in your Daily Briefing.</p>
+        <p>This check runs on your Mac without waiting for a cloud assessment. Foxcatcher keeps the warning and file categories on this Mac. It doesn’t collect the contents of those files. Opening a file with read access doesn’t tell us whether the program read or sent any data. Foxcatcher didn’t block the program.</p>
       </details>
       <details>
         <summary>How can I check a startup change?</summary>
