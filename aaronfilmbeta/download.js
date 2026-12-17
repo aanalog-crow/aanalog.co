@@ -3,12 +3,12 @@
 const download = document.querySelector("#download");
 const save = document.querySelector("#save");
 const statusText = document.querySelector("#status");
-const filename = "AaronFilm-Mac-0.1.4-beta.dmg";
-const fragment = location.hash.slice(1);
+const filename = "AaronFilm-Mac-0.1.5-beta.dmg";
+const fragment = /^(v2-)?([0-9a-f]{32})$/i.exec(location.hash.slice(1));
 const incomplete = "Open the full beta link, including the part after the # sign.";
 window.addEventListener("hashchange", () => location.reload());
 
-if (!/^[0-9a-f]{32}$/i.test(fragment)) {
+if (!fragment) {
   statusText.textContent = incomplete;
 } else if (!window.crypto?.subtle) {
   statusText.textContent = "Open this link in Safari on your Mac to download the beta.";
@@ -20,7 +20,13 @@ download.addEventListener("click", async () => {
   download.disabled = true;
   statusText.textContent = "Preparing your installer…";
   try {
-    const keyBytes = Uint8Array.from(fragment.match(/../g), pair => parseInt(pair, 16));
+    // Existing links derive the current key. New links carry only the current
+    // key, so they cannot unlock the earlier first-launch build in Git history.
+    let keyBytes = Uint8Array.from(fragment[2].match(/../g), pair => parseInt(pair, 16));
+    if (!fragment[1]) {
+      const digest = await crypto.subtle.digest("SHA-256", keyBytes);
+      keyBytes = new Uint8Array(digest, 0, 16);
+    }
     const key = await crypto.subtle.importKey("raw", keyBytes, "AES-GCM", false, ["decrypt"]);
     const response = await fetch("./" + filename + ".bin");
     if (!response.ok) throw new Error("Download unavailable");
