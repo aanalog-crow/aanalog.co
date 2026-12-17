@@ -1,0 +1,50 @@
+* { box-sizing: border-box; }
+:root {
+  color-scheme: dark;
+  font: 100%/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #f6f2e9;
+  background: #101010;
+  --amber: #ffbd65;
+  --rule: 1px solid #ffffff26;
+}
+body { margin: auto; width: min(1120px, 89%); }
+header, .version, figcaption { display: flex; align-items: center; justify-content: space-between; }
+header { padding: 26px 0; border-bottom: var(--rule); font-size: .93rem; }
+header img { filter: invert(1); }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration: none; }
+header a:hover { color: var(--amber); }
+section { display: grid; grid-template-columns: 4fr 5fr; gap: 7%; align-items: center; padding: clamp(38px, 6vw, 84px) 0; }
+.version, figcaption { font: .8rem ui-monospace, monospace; letter-spacing: .12em; color: var(--amber); text-transform: uppercase; }
+.version { justify-content: start; gap: 16px; }
+.version img { border-radius: 22%; }
+h1, h2, p, figure { margin: 0; }
+h1 { font-size: clamp(3.5rem, 6.3vw, 5.6rem); line-height: .98; letter-spacing: -.065em; margin: 24px 0; }
+p { color: #c5c1bb; }
+.intro > p:first-of-type { font-size: 1.1rem; max-width: 40ch; }
+button, .button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 11px;
+  font: 600 1.07rem/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--amber); color: #17120b; cursor: pointer;
+  border: 0; border-radius: 10px; padding: 15px 24px; margin-top: 26px;
+}
+[hidden] { display: none; }
+button:hover, .button:hover { background: #ffd196; }
+button:disabled { cursor: wait; opacity: .8; }
+:focus-visible { outline: 3px solid #70c6ff; outline-offset: 5px; }
+.meta { font-size: .86rem; margin-top: 13px; color: #b6b3ac; }
+#status:not(:empty), noscript { display: block; margin-top: 16px; color: var(--amber); }
+figure img { border-radius: 6px; }
+figcaption { margin-top: 14px; font-size: .73rem; }
+.instructions { align-items: start; border-top: var(--rule); padding: 34px 0 56px; }
+h2 { font-size: 1.24rem; letter-spacing: -.025em; margin-bottom: 7px; }
+strong { color: #eeeae1; font-weight: 600; }
+@media (max-width: 760px) {
+  body { max-width: 500px; }
+  header { padding: 20px 0; }
+  header img { width: 105px; }
+  section { grid-template-columns: 1fr; gap: 32px; }
+  h1 { font-size: clamp(3.5rem, 14vw, 4.6rem); }
+  button, .button { width: 100%; }
+  .meta { text-align: center; }
+}
