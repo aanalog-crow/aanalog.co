@@ -27,12 +27,12 @@
         <img class="icon" width="98" height="98" src="./foxcatcher.png" alt="">
         <h1 id="title">Foxcatcher <span>Beta</span></h1>
         <p class="tagline">Enterprise-level cybersecurity for your personal Mac.</p>
-        <p class="lead">Foxcatcher watches for unusual activity on your Mac. Optional network monitoring can warn you when the same program opens sensitive files and makes an outbound connection.</p>
-        <a class="download" href="./Foxcatcher-Beta-0.17.0.pkg" download>
+        <p class="lead">Foxcatcher watches for unusual activity on your Mac. Beta 0.17.1 fixes a crash after enabling network monitoring. If 0.17.0 closes at startup, install this update over it. Your invite and history stay in place.</p>
+        <a class="download" href="./Foxcatcher-Beta-0.17.1.pkg" download>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
           Download for Mac
         </a>
-        <p class="meta">Beta 0.17.0 · Apple silicon · macOS 14 or later.<br>You’ll need a beta invite to get started.</p>
+        <p class="meta">Beta 0.17.1 · Apple silicon · macOS 14 or later.<br>You’ll need a beta invite to get started.</p>
       </div>
       <figure>
         <div class="window"><img src="./overnight-0.15.0.png" width="1224" height="1273" alt="A silver fox in moonlight above a timeline of program starts on a sample night."></div>
@@ -50,8 +50,8 @@
     <section class="more" aria-label="Common questions">
       <details>
         <summary>How do I enable network monitoring?</summary>
-        <p>Once Foxcatcher is monitoring your Mac, open <strong>Preferences → Network monitoring → Enable</strong>. Follow the macOS prompts to approve the Foxcatcher system extension and allow the network filter. You may need to open System Settings and search for Network Extensions.</p>
-        <p>Look for <strong>Watching</strong> in Preferences. Open a website and check that the outbound attempt count increases. This optional check runs even when the window is closed. You can turn it off in Preferences.</p>
+        <p>Once Foxcatcher is monitoring your Mac, open <strong>Preferences → Network monitoring → Enable</strong>. Follow the macOS prompts to approve the Foxcatcher system extension and allow the network filter. On macOS 15 or later, open <strong>General → Login Items &amp; Extensions</strong>. Under Extensions choose <strong>By Category</strong>, then click the info button next to <strong>Network Extensions</strong>. On macOS 14, check <strong>Privacy &amp; Security</strong>.</p>
+        <p>If you enabled monitoring in 0.17.0, the update starts with the network check paused. Choose <strong>Retry</strong> to reconnect, then look for <strong>Watching</strong> in Preferences. Open a website and check that the outbound attempt count increases. This optional check runs even when the window is closed. You can turn it off in Preferences.</p>
         <p>Foxcatcher looks for outgoing TCP and UDP activity from the same process that opened sensitive files. It can distinguish a connection attempt from a closed connection where macOS reported outbound bytes. It cannot identify the contents or confirm that a particular file left your Mac.</p>
         <p>The filter allows traffic through. It checks connection metadata locally, including whether an address is local or public. The new monitor doesn’t save addresses, inspect message contents or send these observations to the cloud.</p>
       </details>
