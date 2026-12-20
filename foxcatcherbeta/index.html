@@ -10,11 +10,11 @@
   <meta property="og:description" content="Foxcatcher monitors your Mac for unusual activity and lets you know when something needs a closer look.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.aanalog.co/foxcatcherbeta/">
-  <meta property="og:image" content="https://www.aanalog.co/foxcatcherbeta/foxcatcher.png">
-  <meta property="og:image:alt" content="Foxcatcher’s silver fox shield">
+  <meta property="og:image" content="https://www.aanalog.co/foxcatcherbeta/foxcatcher.png?v=0.18.0">
+  <meta property="og:image:alt" content="Foxcatcher’s orange fox shield">
   <link rel="canonical" href="https://www.aanalog.co/foxcatcherbeta/">
-  <link rel="icon" href="./foxcatcher.png">
-  <link rel="stylesheet" href="./beta.css">
+  <link rel="icon" href="./foxcatcher.png?v=0.18.0">
+  <link rel="stylesheet" href="./beta.css?v=0.18.0">
 </head>
 <body>
   <header>
@@ -24,18 +24,18 @@
   <main>
     <section class="intro" aria-labelledby="title">
       <div class="copy">
-        <img class="icon" width="98" height="98" src="./foxcatcher.png" alt="">
+        <img class="icon" width="98" height="98" src="./foxcatcher.png?v=0.18.0" alt="">
         <h1 id="title">Foxcatcher <span>Beta</span></h1>
         <p class="tagline">Enterprise-level cybersecurity for your personal Mac.</p>
-        <p class="lead">Foxcatcher watches for unusual activity on your Mac. Beta 0.17.4 fixes missed alerts when suspicious programs open sensitive files. These alerts work even with network monitoring off. If 0.17.0 closes at startup, install this update over it. Your invite and history stay in place.</p>
-        <a class="download" href="./Foxcatcher-Beta-0.17.4.pkg" download>
+        <p class="lead">The orange fox is back. Beta 0.18.0 shows when an app opened a sensitive file and when it connected to the network. Repeat connections update the same warning, so you can follow what happened without a new alert for every connection.</p>
+        <a class="download" href="./Foxcatcher-Beta-0.18.0.pkg" download>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
           Download for Mac
         </a>
-        <p class="meta">Beta 0.17.4 · Apple silicon · macOS 14 or later.<br>You’ll need a beta invite to get started.</p>
+        <p class="meta">Beta 0.18.0 · Apple silicon · macOS 14 or later.<br>You’ll need a beta invite to get started.</p>
       </div>
       <figure>
-        <div class="window"><img src="./overnight-0.15.0.png" width="1224" height="1273" alt="A silver fox in moonlight above a timeline of program starts on a sample night."></div>
+        <div class="window"><img src="./overnight-0.18.0.png" width="1224" height="1273" alt="An orange fox in moonlight above a timeline of program starts on a sample night."></div>
         <figcaption>What the fox saw overnight · Sample report</figcaption>
       </figure>
     </section>
@@ -56,8 +56,8 @@
           <li><strong>Allow the network filter.</strong> If macOS asks whether Foxcatcher can filter network content, click Allow.</li>
           <li><strong>Check the counter.</strong> Wait for Watching in Preferences. Open a new website and check that the number of outbound attempts increases.</li>
         </ol>
-        <p><strong>Stuck on “Waiting for the filter to start”?</strong> Install 0.17.4 over your existing beta. Leave the extension on and reopen Foxcatcher Beta. It will try to reconnect if both the extension and filter are enabled. Choose <strong>Retry</strong> if it stays paused. If an error appears, include the status and error number in your feedback.</p>
-        <p>Foxcatcher looks for outgoing TCP and UDP activity from the same process that opened sensitive files. It can distinguish a connection attempt from a closed connection where macOS reported outbound bytes. It cannot identify the contents or confirm that a particular file left your Mac.</p>
+        <p><strong>Stuck on “Waiting for the filter to start”?</strong> Install 0.18.0 over your existing beta. Leave the extension on and reopen Foxcatcher Beta. It will try to reconnect if both the extension and filter are enabled. Choose <strong>Retry</strong> if it stays paused. If an error appears, include the status and error number in your feedback.</p>
+        <p>With network monitoring on, open a sensitive file warning in <strong>Activity → Events</strong> to see the timeline. A connection attempt alone won’t reopen a warning you’ve marked as seen. Foxcatcher can raise the priority if the same program starts a new connection after opening the file and macOS reports outgoing data. Foxcatcher can’t tell what the program sent or whether it read the file.</p>
         <p>The filter allows traffic through. It checks connection metadata locally, including whether an address is local or public. The new monitor doesn’t save addresses, inspect message contents or send these observations to the cloud.</p>
       </details>
       <details>
