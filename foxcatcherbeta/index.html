@@ -10,10 +10,10 @@
   <meta property="og:description" content="Foxcatcher monitors your Mac for unusual activity and lets you know when something needs a closer look.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.aanalog.co/foxcatcherbeta/">
-  <meta property="og:image" content="https://www.aanalog.co/foxcatcherbeta/foxcatcher.png?v=0.19.1">
+  <meta property="og:image" content="https://www.aanalog.co/foxcatcherbeta/foxcatcher.png?v=0.20.0">
   <meta property="og:image:alt" content="Foxcatcher’s orange fox shield">
   <link rel="canonical" href="https://www.aanalog.co/foxcatcherbeta/">
-  <link rel="icon" href="./foxcatcher.png?v=0.19.1">
+  <link rel="icon" href="./foxcatcher.png?v=0.20.0">
   <link rel="stylesheet" href="./beta.css?v=0.18.0">
 </head>
 <body>
@@ -24,15 +24,15 @@
   <main>
     <section class="intro" aria-labelledby="title">
       <div class="copy">
-        <img class="icon" width="98" height="98" src="./foxcatcher.png?v=0.19.1" alt="">
+        <img class="icon" width="98" height="98" src="./foxcatcher.png?v=0.20.0" alt="">
         <h1 id="title">Foxcatcher <span>Beta</span></h1>
         <p class="tagline">Enterprise-level cybersecurity for your personal Mac.</p>
         <p class="lead">See which programs ran overnight and how much data Foxcatcher saw them send. Foxcatcher also checks for macOS updates and shows how your personalized checks grow over seven active days.</p>
-        <a class="download" href="./Foxcatcher-Beta-0.19.1.pkg" download>
+        <a class="download" href="./Foxcatcher-Beta-0.20.0.pkg" download>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
           Download for Mac
         </a>
-        <p class="meta">Beta 0.19.1 · Apple silicon · macOS 14 or later.<br>You’ll need a beta invite to get started.</p>
+        <p class="meta">Beta 0.20.0 · Apple silicon · macOS 14 or later.<br>Requires an invite and agreement to automatic investigations and research sharing.</p>
       </div>
       <figure>
         <div class="window"><img src="./overnight-0.19.1.png" width="1224" height="1273" alt="An orange fox in moonlight above a timeline of program starts on a sample night."></div>
@@ -43,39 +43,39 @@
       <h2 id="setup">Getting started</h2>
       <ol>
         <li><h3>Install Foxcatcher</h3><p>Open the file you downloaded and follow the steps on your screen. Your Mac may ask for an administrator password.</p></li>
-        <li><h3>Review sharing and enter your invite</h3><p>First-time setup preselects <strong>Share activity patterns with Aaron</strong> for optional beta research. Review what’s included. To skip research, turn the switch off before confirming. Then enter your invite and select <strong>Save to Keychain</strong>.</p></li>
+        <li><h3>Review sharing and enter your invite</h3><p>Everyone, including existing testers, must review both uses of their data. Choose <strong>Agree to both and continue</strong> to start or resume monitoring. If prompted, enter your invite and select <strong>Save to Keychain</strong>.</p></li>
         <li><h3>Allow monitoring</h3><p>Choose <strong>Enable Full Disk Access</strong> and turn on <strong>Foxcatcher Beta Monitor</strong> in System Settings. This lets it access protected files. When your Mac asks about Downloads, choose <strong>Allow</strong> to check apps there.</p></li>
       </ol>
     </section>
     <section class="more" aria-label="Common questions">
       <details>
-        <summary>What’s new in 0.19.1?</summary>
-        <p>Look for the fox in a shield in the menu bar, dashboard and overnight share card. When the dashboard is open, the Dock shows a stitched version of the shield.</p>
-        <p>Foxcatcher now retries a temporary update or download failure once. If the update still fails, a message explains what happened.</p>
+        <summary>What’s new in 0.20.0?</summary>
+        <p>The world map now shows two hemispheres and all five Great Lakes. Hover over a country marker for apps and possible uses, or click to filter connections.</p>
+        <p>Look for program explanations under ⓘ, recent changes in your Daily Briefing and a smaller FileVault status below the main security cards.</p>
       </details>
       <details>
         <summary>How do I enable network monitoring?</summary>
-        <p>Once Foxcatcher is monitoring your Mac, open <strong>Preferences → Network monitoring → Enable</strong>. Foxcatcher checks which permissions you already have. Follow the steps shown in the app.</p>
+        <p>Network monitoring is selected by default during setup unless you previously turned it off. Follow the macOS prompts after monitoring starts. To enable it later, choose <strong>Preferences → Network monitoring → Enable</strong>.</p>
         <ol>
           <li><strong>Approve the extension if asked.</strong> Click <strong>Open Login Items &amp; Extensions</strong> and scroll to Extensions. Click ⓘ next to Foxcatcher Beta, or next to Network Extensions if grouped by category. Turn on the Foxcatcher network extension, approve the change and click Done. On macOS 14, use Privacy &amp; Security → Security → Allow.</li>
           <li><strong>Allow the network filter.</strong> If macOS asks whether Foxcatcher can filter network content, click Allow.</li>
           <li><strong>Check the counter.</strong> Wait for Watching in Preferences. Open a new website and check that the number of outbound attempts increases.</li>
         </ol>
-        <p><strong>Stuck on “Waiting for the filter to start”?</strong> Install 0.19.1 over your existing beta. Leave the extension on and reopen Foxcatcher Beta. It will try to reconnect if both the extension and filter are enabled. Choose <strong>Retry</strong> if it stays paused. If an error appears, include the status and error number in your feedback.</p>
+        <p><strong>Stuck on “Waiting for the filter to start”?</strong> Install 0.20.0 over your existing beta. Leave the extension on and reopen Foxcatcher Beta. It will try to reconnect if both the extension and filter are enabled. Choose <strong>Retry</strong> if it stays paused. If an error appears, include the status and error number in your feedback.</p>
         <p>With network monitoring on, open a sensitive file warning in <strong>Activity → Events</strong> to see the timeline. A connection attempt alone won’t reopen a warning you’ve marked as seen. Foxcatcher can raise the priority if the same program starts a new connection after opening the file and macOS reports outgoing data. Foxcatcher can’t tell what the program sent or whether it read the file.</p>
         <p>The filter allows traffic through. It checks connection metadata locally, including whether an address is local or public. The new monitor doesn’t save addresses, inspect message contents or send these observations to the cloud.</p>
       </details>
       <details>
         <summary>How can I give Aaron feedback?</summary>
-        <p>Choose <strong>Record voice</strong> during setup or in Preferences and talk through anything you find confusing. A timer shows when the microphone is on. Choose <strong>Stop</strong> to listen or discard the clip. Only <strong>Send to Aaron</strong> uploads it. You need a valid invite to send. To bring the banner back, click the fox in the menu bar and choose <strong>Record audio feedback for Aaron…</strong>.</p>
+        <p>Choose <strong>Record voice</strong> in Preferences and talk through anything you find confusing. A timer shows when the microphone is on. Choose <strong>Stop</strong> to listen or discard the clip. Only <strong>Send to Aaron</strong> uploads it. You need a valid invite to send. To bring the banner back, click the fox in the menu bar and choose <strong>Record audio feedback for Aaron…</strong>.</p>
         <p>Recordings can last up to five minutes. Avoid private details and other people’s conversations. Audio goes to a private US inbox for review, separate from Claude and activity sharing. Recordings are scheduled for deletion after 30 days.</p>
       </details>
       <details>
-        <summary>What does “Share activity patterns with Aaron” do?</summary>
-        <p>Starting with Beta 0.15.0, this optional switch starts on during first-time setup. Select <strong>Enable investigations and share activity</strong> to participate. To skip the study, turn the switch off and select <strong>Enable investigations only</strong>. Updates preserve your choice. You can change it in Preferences. If you stop monitoring and return to setup, the switch starts off.</p>
+        <summary>What does Aaron receive for beta research?</summary>
+        <p>Starting with 0.20.0, monitoring requires sharing selected cases for investigation and everyday activity for research. Previous choices expire on upgrade. You can quit at setup or stop monitoring in Preferences.</p>
         <p>Sharing begins after you confirm, validate your invite and start monitoring. It includes everyday activity even when nothing looks suspicious. Aaron can receive new program starts, app and executable names, versions, publisher and signing IDs, location categories, signature status, which programs launched others, sign-in changes, approximate timing, connection familiarity, findings and investigation results.</p>
         <p>A random ID links batches from your Mac. Software and usage patterns can identify you. Our private US server receives compressed batches about every two hours or when full and schedules deletion after 90 days. Claude doesn’t receive the study data. App exclusions apply.</p>
-        <p>Choose <strong>Preferences → Sync now</strong> to send a pending batch sooner. Turning off the study clears unsent activity. It can’t recall earlier uploads.</p>
+        <p>Choose <strong>Preferences → Sync now</strong> to send a pending batch sooner. Stopping monitoring clears unsent research activity. It can’t recall earlier uploads.</p>
       </details>
       <details>
         <summary>How does Foxcatcher check for macOS updates?</summary>
@@ -101,8 +101,12 @@
         <p>Choose <strong>What the fox saw overnight</strong> to explore program starts from 10 PM to 6 AM. Choose <strong>Programs &amp; traffic</strong> to see which programs ran. With network monitoring enabled, the report totals measured outgoing bytes for connections that started and finished that night. Long-lived connections and gaps can leave some traffic out. Shading shows gaps in monitoring. Background programs can start while you’re asleep. You can save a share card without program names or times.</p>
       </details>
       <details>
+        <summary>What do the colors on the world map mean?</summary>
+        <p>Green means all the app and IP pairs for that country were seen before today. Amber means at least one is new today. Blue means history is incomplete. Foxcatcher learns these pairs while the map is open. A familiar connection can still be risky. Locations are approximate.</p>
+      </details>
+      <details>
         <summary>Which programs has Foxcatcher seen?</summary>
-        <p>Open <strong>Activity → Programs</strong> to see today’s count and search up to 100 recent programs. Click the Foxcatcher logo to return to Overview.</p>
+        <p>Open <strong>Activity → Programs</strong> to see today’s count and search up to 100 recent programs. Select ⓘ beside a program for a description when available and details about its activity.</p>
       </details>
       <details>
         <summary>What happens if Foxcatcher spots something unusual?</summary>
@@ -132,11 +136,11 @@
       </details>
       <details>
         <summary>What information does Foxcatcher share?</summary>
-        <p>When you validate an invite, Foxcatcher sends a random installation ID and the beta version to count activated copies. The server keeps a hash of the ID, the first activation day and the latest version with the invite. This is separate from optional activity sharing.</p>
-        <p>When you enable automatic investigations, Foxcatcher can send a short report about unusual activity to Claude, an AI service from Anthropic. Reports go through our US server, which sees your IP address and the time of the request.</p>
+        <p>When you validate an invite, Foxcatcher sends a random installation ID and the beta version to count activated copies. The server keeps a hash of the ID, the first activation day and the latest version with the invite. This ID is separate from your research ID.</p>
+        <p>During monitoring, Foxcatcher can send a short report about unusual activity to Claude, an AI service from Anthropic. Reports go through our US server, which sees your IP address and the time of the request.</p>
         <p>Reports can reveal which apps you use and how often. They can include app and program names, versions, publisher and app IDs, which app started another, the type of folder it ran from, approximate timing and whether a connection was new or familiar. Up to six read-only checks can include the signature, signing IDs and location category of a startup item’s target. These checks can’t change anything on your Mac.</p>
         <p>File contents, personal file paths, exact event times, security settings and the addresses on the map stay on your Mac. Foxcatcher doesn’t record your screen, keystrokes, searches or browsing history.</p>
-        <p>To leave specific app details out of reports, open <strong>Preferences → Privacy and app exclusions</strong>. Foxcatcher can still investigate the activity. To stop automatic reports and the optional study, choose <strong>Stop monitoring and investigations</strong> in Preferences.</p>
+        <p>To leave specific app details out of reports, open <strong>Preferences → Privacy and app exclusions</strong>. Foxcatcher can still investigate the activity. To stop both types of reports, choose <strong>Stop monitoring and sharing</strong> in Preferences.</p>
       </details>
       <details>
         <summary>Can I close the window?</summary>
@@ -146,7 +150,7 @@
       <details>
         <summary>How do I update Foxcatcher?</summary>
         <p>Foxcatcher checks at launch and daily. Click the arrow beside the beta version when an update is available, or open <strong>Preferences → Check for Updates</strong>. Foxcatcher asks before downloading. If you’re using 0.13.0 or earlier, choose <strong>Quit Foxcatcher</strong> from the fox menu once Apple’s Installer opens. Starting with 0.14.0, Foxcatcher quits automatically for future updates. If you cancel installation, reopen Foxcatcher from Applications.</p>
-        <p>If you don’t see that button, quit Foxcatcher and use <strong>Download for Mac</strong> above. Updating keeps your activity sharing choice and app exclusions.</p>
+        <p>If you don’t see that button, quit Foxcatcher and use <strong>Download for Mac</strong> above. Updating to 0.20.0 keeps your app exclusions and requires a new agreement before monitoring resumes.</p>
       </details>
       <details id="uninstall">
         <summary>How do I uninstall Foxcatcher?</summary>
