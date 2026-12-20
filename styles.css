@@ -585,7 +585,7 @@ li {
   gap: clamp(36px, 7vw, 76px);
 }
 
-.narrow h2[id] {
+.narrow h2[id]:not(:first-child) {
   border-top: 1px solid var(--line);
   margin-top: 44px;
   padding-top: 36px;
@@ -763,4 +763,39 @@ main [id] {
   .film-previews {
     padding: 32px 18px 24px;
   }
+}
+
+.policy .narrow {
+  max-width: 720px;
+  overflow-wrap: anywhere;
+}
+
+.policy .band h2 {
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.policy .band h2:not(:first-child) {
+  border-top: 1px solid var(--line);
+  margin-top: 36px;
+  padding-top: 30px;
+}
+
+.policy .band p {
+  line-height: 1.7;
+  margin-block: 12px;
+}
+
+.policy .band a,
+.policy nav a {
+  color: var(--cyan);
+}
+
+.policy nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  margin-top: 26px;
+  font-weight: 650;
 }
