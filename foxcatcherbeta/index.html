@@ -10,10 +10,10 @@
   <meta property="og:description" content="Foxcatcher monitors your Mac for unusual activity and lets you know when something needs a closer look.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.aanalog.co/foxcatcherbeta/">
-  <meta property="og:image" content="https://www.aanalog.co/foxcatcherbeta/foxcatcher.png?v=0.22.1">
+  <meta property="og:image" content="https://www.aanalog.co/foxcatcherbeta/foxcatcher.png?v=0.22.2">
   <meta property="og:image:alt" content="Foxcatcher’s orange fox shield">
   <link rel="canonical" href="https://www.aanalog.co/foxcatcherbeta/">
-  <link rel="icon" href="./foxcatcher.png?v=0.22.1">
+  <link rel="icon" href="./foxcatcher.png?v=0.22.2">
   <link rel="stylesheet" href="./beta.css?v=0.18.0">
 </head>
 <body>
@@ -24,15 +24,15 @@
   <main>
     <section class="intro" aria-labelledby="title">
       <div class="copy">
-        <img class="icon" width="98" height="98" src="./foxcatcher.png?v=0.22.1" alt="">
+        <img class="icon" width="98" height="98" src="./foxcatcher.png?v=0.22.2" alt="">
         <h1 id="title">Foxcatcher <span>Beta</span></h1>
         <p class="tagline">Enterprise-level cybersecurity for your personal Mac.</p>
         <p class="lead">See which programs ran overnight and how much data your Mac sent and received. Click ⓘ beside a program to learn what it usually does.</p>
-        <a class="download" href="./Foxcatcher-Beta-0.22.1.pkg" download>
+        <a class="download" href="./Foxcatcher-Beta-0.22.2.pkg" download>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
           Download for Mac
         </a>
-        <p class="meta">Beta 0.22.1 · Apple silicon · macOS 14 or later.<br>Requires an invite, automatic investigations, research sharing, Full Disk Access and network monitoring.</p>
+        <p class="meta">Beta 0.22.2 · Apple silicon · macOS 14 or later.<br>Requires an invite, automatic investigations, research sharing, Full Disk Access and network monitoring.</p>
       </div>
       <figure>
         <div class="window"><img src="./overnight-0.20.1.png" width="1224" height="1579" alt="Sample overnight report showing 332 program starts by category and 443.6 MB of data transferred."></div>
@@ -49,9 +49,15 @@
     </section>
     <section class="more" aria-label="Common questions">
       <details>
-        <summary>What’s new in 0.22.1?</summary>
-        <p>Open <strong>Overview</strong> and click your protection level to see the redesigned <strong>Activity fingerprint</strong>. Hover over a day to see its program counts or switch to <strong>Starts</strong> to include repeat launches.</p>
-        <p>Foxcatcher can now recover some earlier program activity from this Mac. Days with recovered activity are marked <strong>Partial</strong>. Older versions didn’t keep daily launch totals.</p>
+        <summary>What’s new in 0.22.2?</summary>
+        <p>Foxcatcher now learns up to <strong>40,960 patterns per day</strong>. If learning paused at the old limit, it can resume as soon as monitoring restarts after the update. Your existing history carries over.</p>
+        <p>On macOS 15.4 or later, <strong>Overview → Permissions fingerprint</strong> shows permission changes Foxcatcher observed over the past seven days. Select a row to see what that permission allows. These records stay on your Mac.</p>
+        <p>Use your existing invite. If you’re upgrading from 0.20.1 or earlier, review the sharing agreement before monitoring resumes.</p>
+      </details>
+      <details>
+        <summary>How do I read my activity fingerprint?</summary>
+        <p>Open <strong>Overview</strong> and click your protection level to see your <strong>Activity fingerprint</strong>. Hover over a day to see its program counts or switch to <strong>Starts</strong> to include repeat launches.</p>
+        <p>Foxcatcher can recover some earlier program activity from this Mac. Days with recovered activity are marked <strong>Partial</strong>. Older versions didn’t keep daily launch totals.</p>
       </details>
       <details>
         <summary>How does Foxcatcher recheck apps?</summary>
@@ -88,7 +94,7 @@
       </details>
       <details>
         <summary>Why does learning pause until midnight?</summary>
-        <p>Foxcatcher learns up to 1,024 distinct patterns each day. Background jobs count too. When it reaches the limit, routine learning and active-day progress pause until local midnight. Live monitoring continues.</p>
+        <p>Foxcatcher learns up to 40,960 distinct patterns each day. A program path counts once, even if a background job runs it repeatedly. Each pairing of a program and a startup item it changes also counts once. When it reaches the limit, routine learning and active-day progress pause until local midnight. Live monitoring continues.</p>
         <p>Open the milestones on Overview to see what changes on days 1, 3 and 7. An active day requires activity in three separate ten-minute intervals while you use your Mac.</p>
       </details>
       <details>
