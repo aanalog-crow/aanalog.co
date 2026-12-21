@@ -510,7 +510,7 @@ video.film-screen {
   display: grid;
   font: 400 clamp(1.25rem, 2vw, 1.65rem) / 1.2 Georgia, serif;
   gap: 10px 4%;
-  grid-template-columns: 12rem 1fr auto;
+  grid-template-columns: 14rem 1fr auto;
   padding: 22px 0;
   text-decoration: none;
   text-wrap: balance;
