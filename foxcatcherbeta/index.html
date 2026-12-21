@@ -31,11 +31,11 @@
         <h1 id="title">Foxcatcher <span>Beta</span></h1>
         <p class="tagline">Enterprise-level cybersecurity for your personal Mac.</p>
         <p class="lead">See which programs ran overnight and how much data your Mac sent and received. Click ⓘ beside a program to learn what it usually does.</p>
-        <a class="download" href="./Foxcatcher-Beta-0.22.3.pkg" download>
+        <a class="download" href="./Foxcatcher-Beta-0.23.0.pkg" download>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
           Download for Mac
         </a>
-        <p class="meta">Beta 0.22.3 · Apple silicon · macOS 14 or later.<br>Requires an invite, automatic investigations, research sharing, Full Disk Access and network monitoring.</p>
+        <p class="meta">Beta 0.23.0 · Apple silicon · macOS 14 or later<br>Check five settings without an account. Continuous monitoring requires a beta invite, sign-in, sharing approval and Mac permissions.</p>
       </div>
       <figure>
         <div class="window"><img src="./overnight-0.20.1.png" width="1224" height="1579" alt="Sample overnight report showing 332 program starts by category and 443.6 MB of data transferred."></div>
@@ -45,14 +45,25 @@
     <section class="setup" aria-labelledby="setup">
       <h2 id="setup">Getting started</h2>
       <ol>
-        <li><h3>Install Foxcatcher</h3><p>Open the file you downloaded and follow the steps on your screen. Your Mac may ask for an administrator password.</p></li>
-        <li><h3>Review sharing</h3><p>Open Foxcatcher Beta and review what it shares. Choose <strong>Agree and continue</strong>. If asked, enter your invite and choose <strong>Save and verify</strong>.</p></li>
-        <li><h3>Allow monitoring</h3><p>Choose <strong>Open Full Disk Access…</strong> and turn on <strong>Foxcatcher Beta Monitor</strong>. Return to Foxcatcher and follow the prompts to approve the network extension and filter.</p></li>
+        <li><h3>Try a local check</h3><p>Open the installer and follow the prompts. In Foxcatcher Beta, choose <strong>Check my Mac</strong>. Your results stay on this Mac. You can skip this check.</p></li>
+        <li><h3>Join the beta</h3><p>Choose <strong>Set up monitoring</strong>. Review automatic investigations and research sharing, then choose <strong>Agree and continue</strong>. Enter your invite if asked.</p></li>
+        <li><h3>Sign in and start monitoring</h3><p>Use Apple, Google or email and password. Allow Full Disk Access for <strong>Foxcatcher Beta Monitor</strong>, then approve the network extension and filter.</p></li>
       </ol>
     </section>
     <section class="more" aria-label="Common questions">
       <details>
-        <summary>What’s new in 0.22.3?</summary>
+        <summary>What’s new in 0.23.0?</summary>
+        <p>Try <strong>Check my Mac</strong> without an invite or special permissions. It checks FileVault, the firewall, app verification, System Integrity Protection and the last available macOS update status.</p>
+        <p><strong>Upgrading?</strong> Sign in to resume monitoring. Foxcatcher keeps your history and looks for your saved invite in Keychain. If you use the same invite on several Macs, update them all before signing in. Older versions can’t use a linked invite.</p>
+      </details>
+      <details>
+        <summary>How do I sign in or switch Macs?</summary>
+        <p>Choose <strong>Sign in</strong> on the welcome screen or follow the prompts during setup. On a new Mac, enter your invite and use the same sign-in method you chose the first time. The beta is free.</p>
+        <p>For email signup, open the verification link in your inbox, then return to Foxcatcher and choose <strong>Sign in with email</strong>. If Google is unavailable for your first signup, choose Apple or email instead.</p>
+        <p><strong>Sign out</strong> in Preferences stops monitoring and sharing on this Mac and clears unsent research reports. Your local history and invite stay on the Mac.</p>
+      </details>
+      <details>
+        <summary>What changed in 0.22.3?</summary>
         <p>Open <strong>Activity → World map</strong> to see connections on one continuous Robinson projection. The map shows the whole world, including Antarctica and all five Great Lakes.</p>
         <p>Hover over a dot to see which apps are connected, or click it to filter the address list. Dots show approximate countries.</p>
         <p><img src="./robinson-0.22.3.png" alt="Sample connection markers on the new Robinson world map" width="820" height="400" loading="lazy"></p>
@@ -146,7 +157,7 @@
       </details>
       <details>
         <summary>Why is monitoring paused?</summary>
-        <p>Foxcatcher needs Full Disk Access before it can start. In System Settings, open <strong>Privacy &amp; Security → Full Disk Access</strong> and turn on <strong>Foxcatcher Beta Monitor</strong>. Foxcatcher checks again automatically.</p>
+        <p>Sign in with the account linked to your invite. Foxcatcher also needs Full Disk Access before it can start. In System Settings, open <strong>Privacy &amp; Security → Full Disk Access</strong> and turn on <strong>Foxcatcher Beta Monitor</strong>. Foxcatcher checks again automatically.</p>
         <p>Monitoring pauses if the background monitor or network filter disconnects. Follow the steps in Foxcatcher to reconnect.</p>
       </details>
       <details>
@@ -159,6 +170,7 @@
       </details>
       <details>
         <summary>What information does Foxcatcher share?</summary>
+        <p>Auth0 handles sign-in in your browser. Our server verifies your email address and links your account to your invite. Foxcatcher stores your email, session and invite in this Mac’s Keychain. Your password stays with your sign-in provider.</p>
         <p>When you validate an invite, Foxcatcher sends a random installation ID and the beta version to count activated copies. The server keeps a hash of the ID, the first activation day and the latest version with the invite. This ID is separate from your research ID.</p>
         <p>During monitoring, Foxcatcher can send a short report about unusual activity to Claude, an AI service from Anthropic. Reports go through our US server, which sees your IP address and the time of the request.</p>
         <p>Reports can reveal which apps you use and how often. They can include app and program names, versions, publisher and app IDs, which app started another, the type of folder it ran from, approximate timing and whether a connection was new or familiar.</p>
@@ -173,7 +185,7 @@
       <details>
         <summary>How do I update Foxcatcher?</summary>
         <p>Foxcatcher checks at launch and daily. Click the arrow beside the beta version when an update is available, or open <strong>Preferences → Check for Updates</strong>. Foxcatcher asks before downloading. If you’re using 0.13.0 or earlier, choose <strong>Quit Foxcatcher</strong> from the fox menu once Apple’s Installer opens. Starting with 0.14.0, Foxcatcher quits automatically for future updates. If you cancel installation, reopen Foxcatcher from Applications.</p>
-        <p>If you don’t see that button, quit Foxcatcher and use <strong>Download for Mac</strong> above. Upgrading from 0.21.0 or later keeps your sharing agreement. If you’re upgrading from an earlier version, review sharing again before monitoring resumes.</p>
+        <p>If you don’t see that button, quit Foxcatcher and use <strong>Download for Mac</strong> above. Sign in after updating to resume monitoring. Upgrading from 0.21.0 or later keeps your sharing agreement. If you’re upgrading from an earlier version, review sharing again before monitoring resumes.</p>
       </details>
       <details id="uninstall">
         <summary>How do I uninstall Foxcatcher?</summary>
@@ -186,7 +198,7 @@
           <li>In <code>/Library/<wbr>PrivilegedHelperTools</code>, remove <strong>Foxcatcher Beta Monitor</strong>.</li>
         </ul>
         <p><strong>4. Restart your Mac.</strong> If your Mac said the monitor was in use, try removing it again after restarting.</p>
-        <p><strong>Want to remove your history and saved invite too?</strong> In Finder, use <strong>Go to Folder</strong> to open <code>~/Library/Application Support</code> and move only the <strong>Foxcatcher Beta</strong> folder to the Trash. In Keychain Access, search for <strong>Foxcatcher Beta • Invite</strong> and delete that entry. Any login items you previously moved aside stay in <code>~/Library/Foxcatcher Held Login Items</code>.</p>
+        <p><strong>Want to remove your history and saved invite too?</strong> In Finder, use <strong>Go to Folder</strong> to open <code>~/Library/Application Support</code> and move only the <strong>Foxcatcher Beta</strong> folder to the Trash. In Keychain Access, search for <strong>foxcatcher-beta-invite</strong> and delete the Foxcatcher Beta account or invite entry. Any login items you previously moved aside stay in <code>~/Library/Foxcatcher Held Login Items</code>.</p>
       </details>
     </section>
   </main>
