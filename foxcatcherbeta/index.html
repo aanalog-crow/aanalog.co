@@ -10,10 +10,10 @@
   <meta property="og:description" content="Foxcatcher monitors your Mac for unusual activity and lets you know when something needs a closer look.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.aanalog.co/foxcatcherbeta/">
-  <meta property="og:image" content="https://www.aanalog.co/foxcatcherbeta/foxcatcher.png?v=0.22.0">
+  <meta property="og:image" content="https://www.aanalog.co/foxcatcherbeta/foxcatcher.png?v=0.22.1">
   <meta property="og:image:alt" content="Foxcatcher’s orange fox shield">
   <link rel="canonical" href="https://www.aanalog.co/foxcatcherbeta/">
-  <link rel="icon" href="./foxcatcher.png?v=0.22.0">
+  <link rel="icon" href="./foxcatcher.png?v=0.22.1">
   <link rel="stylesheet" href="./beta.css?v=0.18.0">
 </head>
 <body>
@@ -24,15 +24,15 @@
   <main>
     <section class="intro" aria-labelledby="title">
       <div class="copy">
-        <img class="icon" width="98" height="98" src="./foxcatcher.png?v=0.22.0" alt="">
+        <img class="icon" width="98" height="98" src="./foxcatcher.png?v=0.22.1" alt="">
         <h1 id="title">Foxcatcher <span>Beta</span></h1>
         <p class="tagline">Enterprise-level cybersecurity for your personal Mac.</p>
         <p class="lead">See which programs ran overnight and how much data your Mac sent and received. Click ⓘ beside a program to learn what it usually does.</p>
-        <a class="download" href="./Foxcatcher-Beta-0.22.0.pkg" download>
+        <a class="download" href="./Foxcatcher-Beta-0.22.1.pkg" download>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
           Download for Mac
         </a>
-        <p class="meta">Beta 0.22.0 · Apple silicon · macOS 14 or later.<br>Requires an invite, automatic investigations, research sharing, Full Disk Access and network monitoring.</p>
+        <p class="meta">Beta 0.22.1 · Apple silicon · macOS 14 or later.<br>Requires an invite, automatic investigations, research sharing, Full Disk Access and network monitoring.</p>
       </div>
       <figure>
         <div class="window"><img src="./overnight-0.20.1.png" width="1224" height="1579" alt="Sample overnight report showing 332 program starts by category and 443.6 MB of data transferred."></div>
@@ -49,10 +49,13 @@
     </section>
     <section class="more" aria-label="Common questions">
       <details>
-        <summary>What’s new in 0.22.0?</summary>
-        <p>Foxcatcher includes an offline guide to 893 program names. It checks for signed updates daily. Looking up a program stays on your Mac, and a familiar name never clears an alert.</p>
+        <summary>What’s new in 0.22.1?</summary>
+        <p>Open <strong>Overview</strong> and click your protection level to see the redesigned <strong>Activity fingerprint</strong>. Hover over a day to see its program counts or switch to <strong>Starts</strong> to include repeat launches.</p>
+        <p>Foxcatcher can now recover some earlier program activity from this Mac. Days with recovered activity are marked <strong>Partial</strong>. Older versions didn’t keep daily launch totals.</p>
+      </details>
+      <details>
+        <summary>How does Foxcatcher recheck apps?</summary>
         <p>While monitoring, Foxcatcher watches for changes in signing details at the same location in Applications. It also asks Gatekeeper to recheck recently seen top-level apps in your personal and shared Applications folders daily. If Gatekeeper previously accepted an app and later rejects it, Foxcatcher shows a local alert in <strong>Activity → Events</strong>. Nothing is blocked.</p>
-        <p>The daily briefing now shows seven days of activity by program category. Program details use dark text on a light background.</p>
       </details>
       <details>
         <summary>How do I enable network monitoring?</summary>
@@ -110,7 +113,7 @@
       <details>
         <summary>Which programs has Foxcatcher seen?</summary>
         <p>Open <strong>Activity → Programs</strong> to see today’s count and search up to 100 recent programs. Select ⓘ beside a program for a description when available and details about its activity.</p>
-        <p>The public program guide describes apps and background services. It contains no activity history. A match doesn’t establish that a program is safe.</p>
+        <p>The offline guide describes apps and background services. Foxcatcher checks for signed updates daily. The guide contains no activity history. A match doesn’t establish that a program is safe.</p>
         <p><a href="./program-guide.json" download>Download the program guide (JSON)</a> · <a href="./program-guide-signature.json" download>Download the signature</a></p>
       </details>
       <details>
@@ -155,7 +158,7 @@
       <details>
         <summary>How do I update Foxcatcher?</summary>
         <p>Foxcatcher checks at launch and daily. Click the arrow beside the beta version when an update is available, or open <strong>Preferences → Check for Updates</strong>. Foxcatcher asks before downloading. If you’re using 0.13.0 or earlier, choose <strong>Quit Foxcatcher</strong> from the fox menu once Apple’s Installer opens. Starting with 0.14.0, Foxcatcher quits automatically for future updates. If you cancel installation, reopen Foxcatcher from Applications.</p>
-        <p>If you don’t see that button, quit Foxcatcher and use <strong>Download for Mac</strong> above. Upgrading from 0.21.0 keeps your sharing agreement. If you’re upgrading from an earlier version, review sharing again before monitoring resumes.</p>
+        <p>If you don’t see that button, quit Foxcatcher and use <strong>Download for Mac</strong> above. Upgrading from 0.21.0 or later keeps your sharing agreement. If you’re upgrading from an earlier version, review sharing again before monitoring resumes.</p>
       </details>
       <details id="uninstall">
         <summary>How do I uninstall Foxcatcher?</summary>
