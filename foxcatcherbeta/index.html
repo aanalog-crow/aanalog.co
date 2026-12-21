@@ -3,11 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Foxcatcher Beta for Mac · Aanalog</title>
+  <title>Foxcatcher Founder Beta for Mac · Aanalog</title>
   <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="Foxcatcher monitors your Mac for unusual activity and lets you know when something needs a closer look.">
-  <meta property="og:title" content="Foxcatcher Beta for Mac">
-  <meta property="og:description" content="Foxcatcher monitors your Mac for unusual activity and lets you know when something needs a closer look.">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Check your Mac’s settings and connections without an account. Join the free, invite-only Founder Beta for monitoring, alerts and overnight reports.">
+  <meta property="og:title" content="Foxcatcher Founder Beta for Mac">
+  <meta property="og:description" content="Check your Mac’s settings and connections without an account. Join the free, invite-only Founder Beta for monitoring, alerts and overnight reports.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.aanalog.co/foxcatcherbeta/">
   <meta property="og:image" content="https://www.aanalog.co/foxcatcherbeta/foxcatcher-patch.png">
@@ -17,7 +18,7 @@
   <meta property="og:image:alt" content="Foxcatcher’s embroidered orange fox on a navy shield with a gold border">
   <link rel="canonical" href="https://www.aanalog.co/foxcatcherbeta/">
   <link rel="icon" href="./foxcatcher.png?v=0.22.2">
-  <link rel="stylesheet" href="./beta.css?v=0.18.0">
+  <link rel="stylesheet" href="./beta.css?v=0.24.0">
 </head>
 <body>
   <header>
@@ -28,14 +29,26 @@
     <section class="intro" aria-labelledby="title">
       <div class="copy">
         <img class="icon" width="98" height="98" src="./foxcatcher.png?v=0.22.2" alt="">
-        <h1 id="title">Foxcatcher <span>Beta</span></h1>
-        <p class="tagline">Enterprise-level cybersecurity for your personal Mac.</p>
-        <p class="lead">See which programs ran overnight and how much data your Mac sent and received. Click ⓘ beside a program to learn what it usually does.</p>
-        <a class="download" href="./Foxcatcher-Beta-0.23.0.pkg" download>
+        <h1 id="title">Foxcatcher <span>Founder Beta</span></h1>
+        <p class="tagline">See what your Mac did overnight.</p>
+        <p class="lead">Check five security settings, see current connections and look up programs without an account. Join the closed beta for continuous monitoring, alerts and overnight reports.</p>
+        <div id="invitation" hidden>
+          <div id="invite-actions" hidden>
+            <div class="invite-row">
+              <strong>Your private invite</strong>
+              <button type="button" id="copy-invite">Copy invite code</button>
+            </div>
+            <p id="invite-status" role="status">Copy your code, then download Foxcatcher. Paste it when the Mac app asks for an invite.</p>
+            <input id="manual-invite" aria-label="Invite code" autocomplete="off" spellcheck="false" readonly hidden>
+          </div>
+          <p id="invite-error" hidden>This invite link looks incomplete. Reopen the original message or ask the sender for the full code. You can still try the local tools.</p>
+        </div>
+        <a class="download" href="./Foxcatcher-Beta-0.24.0.pkg" download>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
           Download for Mac
         </a>
-        <p class="meta">Beta 0.23.0 · Apple silicon · macOS 14 or later<br>Check five settings without an account. Continuous monitoring requires a beta invite, sign-in, sharing approval and Mac permissions.</p>
+        <p class="meta">Beta 0.24.0 · Apple silicon · macOS 14 or later</p>
+        <p class="terms"><strong>Free during the beta.</strong> No card, trial or automatic charges. Monitoring requires an invite, an account, sharing approval and Mac permissions. When you sign in, Aanalog keeps your verified email address for beta updates and feedback requests.</p>
       </div>
       <figure>
         <div class="window"><img src="./overnight-0.20.1.png" width="1224" height="1579" alt="Sample overnight report showing 332 program starts by category and 443.6 MB of data transferred."></div>
@@ -45,22 +58,43 @@
     <section class="setup" aria-labelledby="setup">
       <h2 id="setup">Getting started</h2>
       <ol>
-        <li><h3>Try a local check</h3><p>Open the installer and follow the prompts. In Foxcatcher Beta, choose <strong>Check my Mac</strong>. Your results stay on this Mac. You can skip this check.</p></li>
-        <li><h3>Join the beta</h3><p>Choose <strong>Set up monitoring</strong>. Review automatic investigations and research sharing, then choose <strong>Agree and continue</strong>. Enter your invite if asked.</p></li>
-        <li><h3>Sign in and start monitoring</h3><p>Use Apple, Google or email and password. Allow Full Disk Access for <strong>Foxcatcher Beta Monitor</strong>, then approve the network extension and filter.</p></li>
+        <li><h3>Install Foxcatcher</h3><p>Open the downloaded package and follow the prompts. Try the local tools without signing in, or go straight to <strong>Set up monitoring</strong> if you have an invite.</p></li>
+        <li><h3>Join the beta</h3><p>Review automatic investigations and research sharing. Choose <strong>Agree and continue</strong>, paste your invite code or original link, then sign in with Apple, Google or email.</p></li>
+        <li><h3>Allow monitoring</h3><p>Allow Full Disk Access for <strong>Foxcatcher Beta Monitor</strong>, then approve the network extension and filter. Review alerts and overnight reports in <strong>Overview</strong>.</p></li>
       </ol>
     </section>
     <section class="more" aria-label="Common questions">
       <details>
-        <summary>What’s new in 0.23.0?</summary>
-        <p>Try <strong>Check my Mac</strong> without an invite or special permissions. It checks FileVault, the firewall, app verification, System Integrity Protection and the last available macOS update status.</p>
-        <p><strong>Upgrading?</strong> Sign in to resume monitoring. Foxcatcher keeps your history and looks for your saved invite in Keychain. If you use the same invite on several Macs, update them all before signing in. Older versions can’t use a linked invite.</p>
+        <summary>What’s new in 0.24.0?</summary>
+        <p>You can now explore current connections and search the program guide before signing in. Founder Beta members can manage signed-in devices and create private invites when invitations are available.</p>
+        <p><strong>Upgrading?</strong> Sign in again to resume monitoring. Aanalog saves your verified email address to send beta updates and feedback requests. Foxcatcher keeps your local history and checks Keychain for your existing invite. Update all Macs using the same invite before signing in.</p>
+      </details>
+      <details>
+        <summary>What can I do without an account?</summary>
+        <p>Open Foxcatcher Beta and choose <strong>Check my Mac</strong> to see FileVault, firewall, app verification, System Integrity Protection and the last known macOS update status. Select any setting to review it in System Settings.</p>
+        <p><strong>See current connections</strong> takes a single snapshot of active TCP connections for your Mac account. Choose <strong>Refresh</strong> to check again. Short connections can be missed and UDP traffic is excluded. Closing the snapshot clears the results.</p>
+        <p>Search the <strong>Program guide</strong> for an app or background process by name. These tools keep your results on your Mac and require no invite, sharing approval or special permissions. They don’t start monitoring.</p>
+      </details>
+      <details>
+        <summary>How do I use an invite link?</summary>
+        <p>Choose <strong>Copy invite code</strong>, then <strong>Download for Mac</strong>. The page removes the code from the address bar and keeps it only while the page is open. Foxcatcher checks the code with our server when you enter it in the app.</p>
+        <p>If you’ve closed or refreshed the page, paste the original link from your message directly into Foxcatcher. Keep your own invite private so you can sign in on another Mac.</p>
+      </details>
+      <details>
+        <summary>Can I invite someone else?</summary>
+        <p>Everyone starts with <strong>zero invitations</strong>. Aanalog adds invitations as the beta grows. Open <strong>Preferences → Manage account</strong> to check how many you have.</p>
+        <p>Choose <strong>Create invite</strong> to use one invitation. Select <strong>Copy link</strong> or <strong>Copy code</strong> and send it privately to one person. They have 30 days to join. You can copy the same invitation again on the Mac where you created it until the date shown.</p>
       </details>
       <details>
         <summary>How do I sign in or switch Macs?</summary>
-        <p>Choose <strong>Sign in</strong> on the welcome screen or follow the prompts during setup. On a new Mac, enter your invite and use the same sign-in method you chose the first time. The beta is free.</p>
+        <p>Choose <strong>Sign in</strong> on the welcome screen or follow the prompts during setup. On a new Mac, enter your invite and use the same sign-in method you chose the first time. Signing in from the welcome screen leaves sharing and monitoring off.</p>
         <p>For email signup, open the verification link in your inbox, then return to Foxcatcher and choose <strong>Sign in with email</strong>. If Google is unavailable for your first signup, choose Apple or email instead.</p>
-        <p><strong>Sign out</strong> in Preferences stops monitoring and sharing on this Mac and clears unsent research reports. Your local history and invite stay on the Mac.</p>
+        <p><strong>Sign out</strong> in Preferences stops monitoring and sharing on this Mac and clears unsent research reports. Your local history and invite stay on the Mac. To sign out another session, open <strong>Manage account → Manage devices</strong>.</p>
+      </details>
+      <details>
+        <summary>How do I leave the beta?</summary>
+        <p>Choose <strong>Preferences → Manage account → Delete account</strong> to end beta access on all Macs. This removes your membership and contact address. Aanalog will finish deleting your Auth0 profile. Your local history and reports already sent remain. Deleting an account can’t be undone.</p>
+        <p>To pause sharing without deleting the account, use <strong>Stop monitoring and sharing</strong> in Preferences. The beta has no subscription to cancel.</p>
       </details>
       <details>
         <summary>What changed in 0.22.3?</summary>
@@ -134,7 +168,7 @@
       </details>
       <details>
         <summary>What do the colors on the world map mean?</summary>
-        <p>Green means all the app and IP pairs for that country were seen before today. Amber means at least one is new today. Blue means history is incomplete. Foxcatcher learns these pairs while the map is open. A familiar connection can still be risky. Locations are approximate.</p>
+        <p>The one-time snapshot uses blue dots and saves no connection history. While monitoring, the map in <strong>Activity</strong> learns app and IP pairs. Green means all the pairs for that country were seen before today. Amber means at least one is new today. Blue means history is incomplete. A familiar connection can still be risky. Locations are approximate.</p>
       </details>
       <details>
         <summary>Which programs has Foxcatcher seen?</summary>
@@ -170,7 +204,8 @@
       </details>
       <details>
         <summary>What information does Foxcatcher share?</summary>
-        <p>Auth0 handles sign-in in your browser. Our server verifies your email address and links your account to your invite. Foxcatcher stores your email, session and invite in this Mac’s Keychain. Your password stays with your sign-in provider.</p>
+        <p>Auth0 handles sign-in in your browser. Our US server links your invite to your account and keeps your verified email address for beta updates and feedback requests. Your password stays with your sign-in provider. Your account email stays out of investigation and research reports.</p>
+        <p>Foxcatcher stores your email, session and invite in this Mac’s Keychain. The server tracks active sessions, your remaining invitations and which codes you issued. It keeps hashes of invite codes. The Mac that creates an invite keeps the copyable code in Keychain.</p>
         <p>When you validate an invite, Foxcatcher sends a random installation ID and the beta version to count activated copies. The server keeps a hash of the ID, the first activation day and the latest version with the invite. This ID is separate from your research ID.</p>
         <p>During monitoring, Foxcatcher can send a short report about unusual activity to Claude, an AI service from Anthropic. Reports go through our US server, which sees your IP address and the time of the request.</p>
         <p>Reports can reveal which apps you use and how often. They can include app and program names, versions, publisher and app IDs, which app started another, the type of folder it ran from, approximate timing and whether a connection was new or familiar.</p>
@@ -189,6 +224,7 @@
       </details>
       <details id="uninstall">
         <summary>How do I uninstall Foxcatcher?</summary>
+        <p>Uninstalling Foxcatcher keeps your beta account active. To leave the beta, choose <strong>Preferences → Manage account → Delete account</strong> before uninstalling.</p>
         <p>Foxcatcher comes with a background monitor. Follow these steps to remove both. Your Mac may ask for an administrator password.</p>
         <p><strong>1. Quit Foxcatcher.</strong> In Foxcatcher’s Preferences, turn off <strong>Open Foxcatcher at login</strong> and choose <strong>Stop monitoring and sharing…</strong> to turn off the network filter. Click the fox in the menu bar and choose <strong>Quit Foxcatcher</strong>.</p>
         <p><strong>2. Turn off access.</strong> In System Settings, go to <strong>Privacy &amp; Security → Full Disk Access</strong> and turn off <strong>Foxcatcher Beta Monitor</strong>.</p>
@@ -198,10 +234,59 @@
           <li>In <code>/Library/<wbr>PrivilegedHelperTools</code>, remove <strong>Foxcatcher Beta Monitor</strong>.</li>
         </ul>
         <p><strong>4. Restart your Mac.</strong> If your Mac said the monitor was in use, try removing it again after restarting.</p>
-        <p><strong>Want to remove your history and saved invite too?</strong> In Finder, use <strong>Go to Folder</strong> to open <code>~/Library/Application Support</code> and move only the <strong>Foxcatcher Beta</strong> folder to the Trash. In Keychain Access, search for <strong>foxcatcher-beta-invite</strong> and delete the Foxcatcher Beta account or invite entry. Any login items you previously moved aside stay in <code>~/Library/Foxcatcher Held Login Items</code>.</p>
+        <p><strong>Want to remove your history and saved invites too?</strong> In Finder, use <strong>Go to Folder</strong> to open <code>~/Library/Application Support</code> and move only the <strong>Foxcatcher Beta</strong> folder to the Trash. In Keychain Access, look for <strong>foxcatcher-beta-invite</strong> and <strong>foxcatcher-beta-invitations</strong> and delete the Foxcatcher Beta account and invitation entries. Any login items you previously moved aside stay in <code>~/Library/Foxcatcher Held Login Items</code>.</p>
       </details>
     </section>
   </main>
   <footer><span>© 2026 Aanalog, LLC</span><a href="mailto:support@aanalog.co?subject=Foxcatcher%20Beta">support@aanalog.co</a></footer>
+  <script>
+    (() => {
+      const actions = document.getElementById('invite-actions');
+      const status = document.getElementById('invite-status');
+      const instructions = status.textContent;
+      const manual = document.getElementById('manual-invite');
+      let code;
+
+      function readInvite() {
+        const fragment = location.hash;
+        if (!/^#invite|invite=/i.test(fragment)) return;
+        history.replaceState(null, '', location.pathname + location.search);
+        // Only the app verifies an invitation. Keep the code off the server,
+        // out of the installer URL and out of persistent browser storage.
+        code = /^#invite=(fc_[A-Za-z0-9_-]{43})$/.exec(fragment)?.[1];
+        manual.value = '';
+        manual.hidden = true;
+        status.textContent = instructions;
+        actions.hidden = !code;
+        document.getElementById('invite-error').hidden = !!code;
+        document.getElementById('invitation').hidden = false;
+      }
+
+      document.getElementById('copy-invite').addEventListener('click', async () => {
+        const current = code;
+        if (!current) return;
+        try {
+          await navigator.clipboard.writeText(current);
+          if (code !== current) return;
+          manual.value = '';
+          manual.hidden = true;
+          status.textContent = 'Code copied. Download Foxcatcher and paste the code when asked.';
+        } catch {
+          if (code !== current) return;
+          status.textContent = 'Select and copy the code below, or paste the original link into Foxcatcher.';
+          manual.value = current;
+          manual.hidden = false;
+          manual.select();
+        }
+      });
+      readInvite();
+      window.addEventListener('hashchange', readInvite);
+      window.addEventListener('pagehide', () => {
+        code = undefined;
+        manual.value = '';
+        document.getElementById('invitation').hidden = true;
+      });
+    })();
+  </script>
 </body>
 </html>
