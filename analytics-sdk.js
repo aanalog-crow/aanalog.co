@@ -86,7 +86,7 @@
         return quiet();
       }
     }
-    window.aanalogAnalytics = Object.freeze({track: track});
-    track("pageview");
+    // Redirect pages can wait briefly for this automatic pageview without sending another.
+    window.aanalogAnalytics = Object.freeze({track, pageview: track("pageview")});
   } catch (_) { /* Analytics failure never blocks the page. */ }
 }());

@@ -25,9 +25,23 @@
     <link rel="icon" type="image/jpeg" href="https://www.aanalog.co/assets/newsletter/aaron-rasmussen.jpg">
     <link rel="apple-touch-icon" href="https://www.aanalog.co/assets/newsletter/aaron-rasmussen.jpg">
     <link rel="canonical" href="https://www.aanalog.co/newsletter/">
-    <meta http-equiv="refresh" content="0; url=https://aarons-newsletter-f2e8c8.beehiiv.com/subscribe">
+    <noscript><meta http-equiv="refresh" content="0; url=https://aarons-newsletter-f2e8c8.beehiiv.com/subscribe"></noscript>
     <script>
-      window.location.replace("https://aarons-newsletter-f2e8c8.beehiiv.com/subscribe");
+      // Count only this pageview. Keep the destination fixed, even if analytics is blocked.
+      (() => {
+        let leaving = false;
+        function forward() {
+          if (leaving) return;
+          leaving = true;
+          window.location.replace("https://aarons-newsletter-f2e8c8.beehiiv.com/subscribe");
+        }
+        setTimeout(forward, 800);
+        const sdk = document.createElement("script");
+        sdk.src = "/analytics-sdk.js?v=2";
+        sdk.onerror = forward;
+        sdk.onload = () => Promise.resolve(window.aanalogAnalytics?.pageview).then(forward, forward);
+        document.head.append(sdk);
+      })();
     </script>
   </head>
   <body>

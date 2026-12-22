@@ -1,6 +1,8 @@
 (() => {
   // Only fixed event names go to the SDK, never link destinations or form values.
   const actions = [
+    ['a.download[download][href$=".pkg"]', "foxcatcher_beta_download_click"],
+    ['button#download', "aaronfilm_beta_download_click"],
     ['a.more-link[href$="#aaron8mm"]', "aaron8mm_explore_click"],
     ['a.more-link[href$="#aaronfilm"]', "aaronfilm_explore_click"],
     ['a.more-link[href$="#aaroncam"]', "aaroncam_explore_click"],
