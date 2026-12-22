@@ -45,11 +45,11 @@
           </div>
           <p id="invite-error" hidden>This invite link looks incomplete. Reopen the original message or ask the sender for the full code. You can still try the local tools.</p>
         </div>
-        <a class="download" href="./Foxcatcher-Beta-0.25.3.pkg" download>
+        <a class="download" href="./Foxcatcher-Beta-0.25.4.pkg" download>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
           Download for Mac
         </a>
-        <p class="meta">Beta 0.25.3 · Apple silicon · macOS 14 or later</p>
+        <p class="meta">Beta 0.25.4 · Apple silicon · macOS 14 or later</p>
         <p class="terms"><strong>Free during the beta.</strong> No card, trial or automatic charges. Monitoring requires an invite, an account, sharing approval and Mac permissions. When you sign in, Aanalog keeps your verified email address for beta updates and feedback requests.</p>
       </div>
       <figure>
@@ -67,15 +67,16 @@
     </section>
     <section class="more" aria-label="Common questions">
       <details>
-        <summary>What’s new in 0.25.3?</summary>
-        <p>Open <strong>Activity → World map</strong> to see App trails. Follow each app’s connections to a rotating globe. Drag to explore, then select an app or country to filter the address list.</p>
-        <p>Choose ⓘ beside any app to see its description in the local program guide when available. You can also try App trails without an account under <strong>See current connections</strong>.</p>
+        <summary>What’s new in 0.25.4?</summary>
+        <p><strong>Activity → World map</strong> now shows estimated states and provinces where available. The globe makes a full turn and trails slip behind it. Select an app, location or protocol to filter the list.</p>
+        <p>App trails now includes connected UDP sockets alongside established TCP connections. Mac administrators can also choose <strong>Whole Mac…</strong> to see recent incoming and outgoing IP traffic, including pings.</p>
+        <p>In <strong>Program starts</strong>, select a program to see its guide entry.</p>
         <p><strong>Upgrading?</strong> Use <strong>Check for Updates</strong> in the fox menu. Your invite and local history carry over. If macOS asks for approval, follow the extension and filter instructions in Foxcatcher.</p>
       </details>
       <details>
         <summary>What can I do without an account?</summary>
         <p>Open Foxcatcher Beta and choose <strong>Check my Mac</strong> to see FileVault, firewall, app verification, System Integrity Protection and the last known macOS update status. Select any setting to review it in System Settings.</p>
-        <p><strong>See current connections</strong> takes a single snapshot of active TCP connections for your Mac account. Choose <strong>Refresh</strong> to check again. Short connections can be missed and UDP traffic is excluded. Closing the snapshot clears the results.</p>
+        <p><strong>See current connections</strong> takes a single snapshot of your account’s established TCP and connected UDP sockets. Choose <strong>Refresh</strong> to check again. Short connections can be missed. Pings require the live Whole Mac view. Closing the snapshot clears the results.</p>
         <p>Search the <strong>Program guide</strong> for an app or background process by name. These tools keep your results on your Mac and require no invite, sharing approval or special permissions. They don’t start monitoring.</p>
       </details>
       <details>
@@ -102,8 +103,14 @@
       </details>
       <details>
         <summary>How do I read App trails?</summary>
-        <p>The numbers beside apps count open TCP connections. Moving lights illustrate those connections. They don’t show how much data moved or what was sent. The globe shows approximate server countries, which can differ from a website’s home country.</p>
-        <p>Choose <strong>All destinations</strong> to find a country on the far side of the globe. Private and unknown addresses appear in the list without a marker. <strong>Pause</strong> stops the animation while the live list continues to refresh.</p>
+        <p>The numbers count paths. Each path represents a connected socket or a recent pair of network endpoints using a particular protocol. Repeated packets can share one path. Select the info button by an address to see available direction details. Moving lights illustrate paths and don’t measure data volume.</p>
+        <p>Foxcatcher estimates a state, province or country from an offline IP database. A VPN or hosting service can affect the estimate. Private and unknown addresses appear in the list without a marker. Use <strong>All destinations</strong> to find overlapping markers or places on the far side.</p>
+      </details>
+      <details>
+        <summary>How do I see pings and other whole-Mac traffic?</summary>
+        <p>With monitoring connected, open <strong>Activity → World map → Whole Mac…</strong> as a Mac administrator. Choose <strong>Show Whole Mac</strong> and approve the filter if macOS asks. Under <strong>All protocols</strong>, choose <strong>ICMP</strong> or <strong>ICMPv6</strong> while running a ping.</p>
+        <p>This option shows recent IP traffic across all Mac accounts. Foxcatcher uses network headers and ignores packet contents. If it can’t match a path to a unique app in your account, it shows <strong>System / Unattributed</strong>. Bursts, sleep and network interruptions can leave gaps.</p>
+        <p>Whole Mac observations stay in memory for about 15 seconds and never enter history or reports. Choose <strong>My account</strong> or leave the map to stop collection. The packet filter stays configured until you remove network monitoring.</p>
       </details>
       <details>
         <summary>What changed in 0.22.2?</summary>
@@ -171,7 +178,7 @@
       </details>
       <details>
         <summary>What do the dots in the address list mean?</summary>
-        <p>While monitoring, Foxcatcher remembers which apps have connected to each IP address. Green means all listed apps used that address before today. Amber means at least one pairing is new today. Blue means history is incomplete. The one-time snapshot uses blue dots and saves no connection history.</p>
+        <p>Foxcatcher tracks app and address pairs from your account’s socket list while the map is open. Green means all listed apps used that address before today. Amber means at least one pairing is new today. Blue means history is incomplete. The one-time snapshot uses blue dots and saves no connection history.</p>
         <p>Familiar connections can still be risky. New ones can be routine.</p>
       </details>
       <details>
