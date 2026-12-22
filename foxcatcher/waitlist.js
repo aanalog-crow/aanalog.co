@@ -71,7 +71,7 @@
       error.textContent = "Check your email address and consent, then try again.";
       retryTarget = email;
     } else {
-      error.textContent = "We couldn’t confirm your request. Please try again or contact beta support.";
+      error.textContent = "We couldn’t confirm your request. Please try again or contact support.";
     }
     if (document.activeElement === document.body) retryTarget.focus();
   });
