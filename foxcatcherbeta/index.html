@@ -45,11 +45,11 @@
           </div>
           <p id="invite-error" hidden>This invite link looks incomplete. Reopen the original message or ask the sender for the full code. You can still try the local tools.</p>
         </div>
-        <a class="download" href="./Foxcatcher-Beta-0.25.4.pkg" download>
+        <a class="download" href="./Foxcatcher-Beta-0.25.5.pkg" download>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
           Download for Mac
         </a>
-        <p class="meta">Beta 0.25.4 · Apple silicon · macOS 14 or later</p>
+        <p class="meta">Beta 0.25.5 · Apple silicon · macOS 14 or later</p>
         <p class="terms"><strong>Free during the beta.</strong> No card, trial or automatic charges. Monitoring requires an invite, an account, sharing approval and Mac permissions. When you sign in, Aanalog keeps your verified email address for beta updates and feedback requests.</p>
       </div>
       <figure>
@@ -67,10 +67,9 @@
     </section>
     <section class="more" aria-label="Common questions">
       <details>
-        <summary>What’s new in 0.25.4?</summary>
-        <p><strong>Activity → World map</strong> now shows estimated states and provinces where available. The globe makes a full turn and trails slip behind it. Select an app, location or protocol to filter the list.</p>
-        <p>App trails now includes connected UDP sockets alongside established TCP connections. Mac administrators can also choose <strong>Whole Mac…</strong> to see recent incoming and outgoing IP traffic, including pings.</p>
-        <p>In <strong>Program starts</strong>, select a program to see its guide entry.</p>
+        <summary>What’s new in 0.25.5?</summary>
+        <p>Open <strong>Activity → World map</strong> with monitoring connected. Mac administrators can choose <strong>Use Whole Mac</strong> once to see recent IP traffic across accounts every time the map opens. If macOS asks, approve the packet filter.</p>
+        <p>Choose <strong>My account</strong> to remember the narrower view instead. Each Mac login has its own preference. Leaving the map or minimizing the window stops whole-Mac collection. Guest snapshots and standard accounts only show their own connected sockets.</p>
         <p><strong>Upgrading?</strong> Use <strong>Check for Updates</strong> in the fox menu. Your invite and local history carry over. If macOS asks for approval, follow the extension and filter instructions in Foxcatcher.</p>
       </details>
       <details>
@@ -108,9 +107,9 @@
       </details>
       <details>
         <summary>How do I see pings and other whole-Mac traffic?</summary>
-        <p>With monitoring connected, open <strong>Activity → World map → Whole Mac…</strong> as a Mac administrator. Choose <strong>Show Whole Mac</strong> and approve the filter if macOS asks. Under <strong>All protocols</strong>, choose <strong>ICMP</strong> or <strong>ICMPv6</strong> while running a ping.</p>
+        <p>With monitoring connected, open <strong>Activity → World map</strong> as a Mac administrator. Choose <strong>Use Whole Mac</strong> when prompted and approve the filter if macOS asks. If you previously chose <strong>My account</strong>, select <strong>Whole Mac…</strong> to switch back. Under <strong>All protocols</strong>, choose <strong>ICMP</strong> or <strong>ICMPv6</strong> while running a ping.</p>
         <p>This option shows recent IP traffic across all Mac accounts. Foxcatcher uses network headers and ignores packet contents. If it can’t match a path to a unique app in your account, it shows <strong>System / Unattributed</strong>. Bursts, sleep and network interruptions can leave gaps.</p>
-        <p>Whole Mac observations stay in memory for about 15 seconds and never enter history or reports. Choose <strong>My account</strong> or leave the map to stop collection. The packet filter stays configured until you remove network monitoring.</p>
+        <p>Whole Mac observations stay in memory for about 15 seconds and never enter history or reports. Choose <strong>My account</strong> to switch views and save that preference. Leaving the map also stops collection and keeps your choice for next time. The packet filter stays configured until you remove network monitoring.</p>
       </details>
       <details>
         <summary>What changed in 0.22.2?</summary>
