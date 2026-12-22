@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin">
+  <title>Foxcatcher for Mac · Beta waitlist · Aanalog</title>
+  <meta name="description" content="See what your Mac did overnight. Get reports on app launches and network activity, and alerts about unusual behavior. Join the invite-only Foxcatcher beta waitlist.">
+  <link rel="canonical" href="https://www.aanalog.co/foxcatcher/">
+  <meta property="og:title" content="Foxcatcher for Mac · Beta waitlist">
+  <meta property="og:description" content="See what your Mac did overnight. Join the waitlist for Aanalog’s invite-only Mac beta.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.aanalog.co/foxcatcher/">
+  <meta property="og:image" content="https://www.aanalog.co/foxcatcher/foxcatcher.png">
+  <meta property="og:image:alt" content="Foxcatcher’s orange fox on a navy shield">
+  <link rel="icon" href="./foxcatcher.png">
+  <link rel="stylesheet" href="./waitlist.css">
+  <script defer src="/analytics-sdk.js"></script>
+  <script defer src="/site-analytics.js"></script>
+  <script defer src="./waitlist.js"></script>
+</head>
+<body>
+  <header>
+    <a href="/" aria-label="Aanalog home"><img width="125" height="10" src="/assets/aanalog-logo.png" alt="Aanalog"></a>
+    <a href="mailto:support@aanalog.co?subject=Foxcatcher%20Beta">Beta support <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <section aria-labelledby="title">
+      <div class="product">
+        <img src="./foxcatcher.png" width="76" height="76" alt="">
+        <div>
+          <p class="name">Foxcatcher <span>Invite-only beta</span></p>
+          <p class="platform">Apple silicon · macOS 14 or later</p>
+        </div>
+      </div>
+      <h1 id="title">See what your Mac did <em>overnight.</em></h1>
+      <p class="lead">Foxcatcher shows you which programs ran, where they connected and how much data moved. Get an alert when it spots unusual activity.</p>
+      <form id="waitlist" action="https://events.aanalog.co/signup" method="post" aria-label="Foxcatcher beta waitlist" aria-describedby="next">
+        <input type="hidden" name="page" value="/foxcatcher/">
+        <input type="hidden" name="form" value="foxcatcher-waitlist">
+        <input type="hidden" name="consent_version" value="foxcatcher-beta-v1">
+        <fieldset>
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" autocapitalize="none" spellcheck="false" required>
+          <label class="consent">
+            <input name="consent" type="checkbox" value="yes" required>
+            <span>Send me Foxcatcher beta updates and invitations from Aanalog. I can unsubscribe at any time.</span>
+          </label>
+          <button type="submit">
+            <span>Join the waitlist</span>
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+          </button>
+        </fieldset>
+        <p id="error" role="alert"></p>
+        <p id="next" role="status">Confirm your email to join. Beta invites are sent separately.</p>
+      </form>
+      <section id="confirmation" tabindex="-1" aria-labelledby="check" aria-describedby="steps" hidden>
+        <h2 id="check">Check your email</h2>
+        <p id="steps">Open the confirmation link from Aanalog to join the waitlist. Check your spam folder if you don’t see it. Beta invitations are sent separately.</p>
+      </section>
+    </section>
+    <figure>
+      <img src="./overnight-0.20.1.png" width="1224" height="1579" alt="Foxcatcher report showing 332 starts across 34 programs and 443.6 MB transferred, with the busiest five minutes at 2:15 AM.">
+      <figcaption>Sample overnight report · 10 PM to 6 AM</figcaption>
+    </figure>
+  </main>
+  <footer>
+    <span>© 2026 Aanalog, LLC</span>
+    <nav aria-label="Footer">
+      <a href="/support/">Support</a>
+      <a href="/privacy/">Privacy</a>
+    </nav>
+  </footer>
+</body>
+</html>
