@@ -45,11 +45,11 @@
           </div>
           <p id="invite-error" hidden>This invite link looks incomplete. Reopen the original message or ask the sender for the full code. You can still try the local tools.</p>
         </div>
-        <a class="download" href="./Foxcatcher-Beta-0.25.2.pkg" download>
+        <a class="download" href="./Foxcatcher-Beta-0.25.3.pkg" download>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
           Download for Mac
         </a>
-        <p class="meta">Beta 0.25.2 · Apple silicon · macOS 14 or later</p>
+        <p class="meta">Beta 0.25.3 · Apple silicon · macOS 14 or later</p>
         <p class="terms"><strong>Free during the beta.</strong> No card, trial or automatic charges. Monitoring requires an invite, an account, sharing approval and Mac permissions. When you sign in, Aanalog keeps your verified email address for beta updates and feedback requests.</p>
       </div>
       <figure>
@@ -67,9 +67,9 @@
     </section>
     <section class="more" aria-label="Common questions">
       <details>
-        <summary>What’s new in 0.25.2?</summary>
-        <p>The embroidered fox is back in the Dock while Foxcatcher is open. When a newer version is available, a blue download arrow appears on the menu-bar fox. You can still see the red or orange status dot beside it.</p>
-        <p>Foxcatcher can now download and verify updates in the background. You choose when to install. To download only when you ask, turn off <strong>Download Foxcatcher updates automatically</strong> in <strong>Preferences</strong>.</p>
+        <summary>What’s new in 0.25.3?</summary>
+        <p>Open <strong>Activity → World map</strong> to see App trails. Follow each app’s connections to a rotating globe. Drag to explore, then select an app or country to filter the address list.</p>
+        <p>Choose ⓘ beside any app to see its description in the local program guide when available. You can also try App trails without an account under <strong>See current connections</strong>.</p>
         <p><strong>Upgrading?</strong> Use <strong>Check for Updates</strong> in the fox menu. Your invite and local history carry over. If macOS asks for approval, follow the extension and filter instructions in Foxcatcher.</p>
       </details>
       <details>
@@ -101,10 +101,9 @@
         <p>Closing the window leaves Foxcatcher running in the menu bar. Quitting stops checks until you open Foxcatcher again.</p>
       </details>
       <details>
-        <summary>What changed in 0.22.3?</summary>
-        <p>Open <strong>Activity → World map</strong> to see connections on one continuous Robinson projection. The map shows the whole world, including Antarctica and all five Great Lakes.</p>
-        <p>Hover over a dot to see which apps are connected, or click it to filter the address list. Each dot shows an estimated server location. Its country may differ from the website’s.</p>
-        <p><img src="./robinson-0.22.3.png" alt="Sample connection markers on the new Robinson world map" width="820" height="400" loading="lazy"></p>
+        <summary>How do I read App trails?</summary>
+        <p>The numbers beside apps count open TCP connections. Moving lights illustrate those connections. They don’t show how much data moved or what was sent. The globe shows approximate server countries, which can differ from a website’s home country.</p>
+        <p>Choose <strong>All destinations</strong> to find a country on the far side of the globe. Private and unknown addresses appear in the list without a marker. <strong>Pause</strong> stops the animation while the live list continues to refresh.</p>
       </details>
       <details>
         <summary>What changed in 0.22.2?</summary>
@@ -171,8 +170,9 @@
         <p><strong>Programs &amp; traffic</strong> lists programs for your account. It shows outgoing data only for connections that opened and closed that night, so these numbers can differ from the Mac totals.</p>
       </details>
       <details>
-        <summary>What do the colors on the world map mean?</summary>
-        <p>The one-time snapshot uses blue dots and saves no connection history. While monitoring, the map in <strong>Activity</strong> learns app and IP pairs. Green means all the pairs for that country were seen before today. Amber means at least one is new today. Blue means history is incomplete. A familiar connection can still be risky. Locations are approximate.</p>
+        <summary>What do the dots in the address list mean?</summary>
+        <p>While monitoring, Foxcatcher remembers which apps have connected to each IP address. Green means all listed apps used that address before today. Amber means at least one pairing is new today. Blue means history is incomplete. The one-time snapshot uses blue dots and saves no connection history.</p>
+        <p>Familiar connections can still be risky. New ones can be routine.</p>
       </details>
       <details>
         <summary>Which programs has Foxcatcher seen?</summary>
@@ -225,7 +225,7 @@
         <summary>How do I update Foxcatcher?</summary>
         <p>Choose <strong>Check for Updates</strong> from the fox menu or Preferences. If the menu already shows a newer version, select it. Approve the update in Apple’s Installer.</p>
         <p>Starting with 0.25.2, Foxcatcher checks about every six hours while running. Automatic downloads are on by default. They wait in Low Power Mode and on cellular or limited connections. If you enable notifications, you’ll get at most one banner per release and no more than one every three days.</p>
-        <p>When updating from 0.25.2, Foxcatcher stays open while you review the installer. Allow it to close when prompted. Versions 0.14.0 through 0.25.1 quit when Installer opens. On 0.13.0 or earlier, quit from the fox menu yourself. If you cancel after Foxcatcher closes, reopen it from Applications to resume monitoring.</p>
+        <p>When updating from 0.25.2 or later, Foxcatcher stays open while you review the installer. Allow it to close when prompted. Versions 0.14.0 through 0.25.1 quit when Installer opens. On 0.13.0 or earlier, quit from the fox menu yourself. If you cancel after Foxcatcher closes, reopen it from Applications to resume monitoring.</p>
         <p>If you don’t see that button, quit Foxcatcher and use <strong>Download for Mac</strong> above. Sign in after updating to resume monitoring. Upgrading from 0.21.0 or later keeps your sharing agreement. If you’re upgrading from an earlier version, review sharing again before monitoring resumes.</p>
       </details>
       <details id="uninstall">
