@@ -88,6 +88,9 @@
     if (response?.status === 202) {
       document.querySelector("#intro").hidden = true;
       form.hidden = true;
+      if (form.elements.platform.value !== "mac") {
+        confirmation.querySelector("#sent-title em").textContent = "safer computer.";
+      }
       form.reset();
       document.body.classList.add("signup-complete");
       confirmation.hidden = false;
