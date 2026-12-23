@@ -556,6 +556,9 @@ details p {
 }
 .fc-gallery {
   min-width: 0;
+  width: 90%;
+  justify-self: center;
+  container: gallery / inline-size;
   display: grid;
   gap: clamp(14px, 2vw, 25px);
 }
@@ -583,7 +586,7 @@ details p {
   color: var(--dim);
   margin-left: auto;
 }
-@container founder (max-width:370px) {
+@container gallery (max-width:306px) {
   .fc-gallery .fc-shot .fc-desc,
   .fc-gallery .fc-shot b:after {
     display: none;
