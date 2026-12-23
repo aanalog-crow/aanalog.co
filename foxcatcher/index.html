@@ -17,10 +17,10 @@
   <meta property="og:image:height" content="768">
   <meta property="og:image:alt" content="An embroidered orange fox on a navy shield with an ivory cord border">
   <link rel="icon" href="./fox-0.25.1.png">
-  <link rel="stylesheet" href="./waitlist.css?v=5">
+  <link rel="stylesheet" href="./waitlist.css?v=6">
   <script defer src="/analytics-sdk.js"></script>
   <script defer src="/site-analytics.js"></script>
-  <script defer src="./waitlist.js"></script>
+  <script defer src="./waitlist.js?v=6"></script>
 </head>
 <body>
   <header>
@@ -28,16 +28,18 @@
     <a href="mailto:support@aanalog.co?subject=Foxcatcher">Support <span aria-hidden="true">↗</span></a>
   </header>
   <main>
-    <section aria-labelledby="title">
+    <section aria-labelledby="product-name">
       <div class="product">
         <img src="./foxcatcher-patch.png" width="76" height="76" alt="">
         <div>
-          <p class="name">Foxcatcher™</p>
+          <p class="name" id="product-name">Foxcatcher™</p>
           <p class="tagline">It takes a fox to catch a fox.</p>
         </div>
       </div>
-      <h1 id="title">Personal cybersecurity for the AI <em>era.</em></h1>
-      <p class="lead">Foxcatcher learns how you use your computer. It can track thousands of patterns and alert you when it spots suspicious activity.</p>
+      <div id="intro">
+        <h1 id="title">Personal cybersecurity for the AI <em>era.</em></h1>
+        <p class="lead">Foxcatcher learns how you use your computer. It can track thousands of patterns and alert you when it spots suspicious activity.</p>
+      </div>
       <form id="waitlist" action="https://events.aanalog.co/signup" method="post" aria-label="Foxcatcher™ waitlist" aria-describedby="next">
         <input type="hidden" name="page" value="/foxcatcher/">
         <input type="hidden" name="form" value="foxcatcher-waitlist">
@@ -66,9 +68,12 @@
         <p id="error" role="alert"></p>
         <p id="next" role="status">Confirm your email to be part of the solution.</p>
       </form>
-      <section id="confirmation" tabindex="-1" aria-labelledby="check" aria-describedby="steps" hidden>
-        <h2 id="check">Check your email</h2>
-        <p id="steps">Open the confirmation link from Aanalog to join the waitlist. Check your spam folder if you don’t see it.</p>
+      <section id="confirmation" tabindex="-1" aria-labelledby="sent-title" aria-describedby="steps check" hidden>
+        <h1 id="sent-title">It would be insane to have an unprotected computer these <em>days.</em></h1>
+        <div class="reminder">
+          <p id="steps">Good job, next step:</p>
+          <h2 id="check">Check your email.</h2>
+        </div>
       </section>
     </section>
     <figure>

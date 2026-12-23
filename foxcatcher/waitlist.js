@@ -53,6 +53,7 @@
     }
 
     if (response?.status === 202) {
+      document.querySelector("#intro").hidden = true;
       form.hidden = true;
       form.reset();
       confirmation.hidden = false;

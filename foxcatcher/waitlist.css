@@ -75,7 +75,7 @@ em { color: var(--rust); }
   color: var(--rust);
   text-wrap: balance;
 }
-form, #confirmation { margin-top: 28px; max-width: 30rem; }
+form, .reminder { margin-top: 28px; max-width: 30rem; }
 fieldset { border: 0; padding: 0; }
 label[for="email"], legend { display: block; padding: 0; font-size: .96rem; font-weight: 600; margin-bottom: 7px; }
 .platform-choice { margin-bottom: 10px; }
@@ -141,8 +141,9 @@ button:disabled svg { display: none; }
 }
 #next:empty { margin-top: 0; }
 #error:not(:empty) { margin-top: 13px; color: #991d12; font-weight: 600; }
-#confirmation { padding: 20px 24px; background: #fff0df; border-left: 4px solid var(--rust); border-radius: 6px; }
-h2 { line-height: 1.25; margin-bottom: 8px; letter-spacing: -.03em; }
+.reminder { padding: 20px 24px; background: #fff0df; border-left: 4px solid var(--rust); border-radius: 6px; }
+#steps { color: var(--muted); }
+h2 { line-height: 1.25; margin-top: 4px; letter-spacing: -.03em; }
 figure img {
   border-radius: 18px;
   box-shadow: 0 28px 56px -22px #132b4552, 0 3px 9px #132b451e;
@@ -164,7 +165,7 @@ figcaption { margin-top: 22px; }
   .product { margin: -5px 0 17px -6px; }
   h1 { font-size: clamp(2.125rem, 9.6vw, 3.25rem); }
   .lead { margin-top: 14px; font-size: 1.04rem; line-height: 1.45; }
-  form, #confirmation { margin-top: 20px; max-width: none; }
+  form, .reminder { margin-top: 20px; max-width: none; }
   .consent { margin: 14px 0 16px; font-size: .9rem; }
   #next { margin-top: 12px; }
   figure img { border-radius: 13px; }
@@ -182,7 +183,7 @@ figcaption { margin-top: 22px; }
   main { padding-top: 21px; }
   .product { margin-bottom: 12px; }
   .lead { margin-top: 12px; }
-  form, #confirmation { margin-top: 16px; }
+  form, .reminder { margin-top: 16px; }
   .consent { margin: 12px 0 14px; }
   #email, button { min-height: 48px; padding-block: 11px; }
 }
