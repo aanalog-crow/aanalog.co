@@ -56,6 +56,7 @@
       document.querySelector("#intro").hidden = true;
       form.hidden = true;
       form.reset();
+      document.body.classList.add("signup-complete");
       confirmation.hidden = false;
       confirmation.focus();
       track("foxcatcher_waitlist_submit");

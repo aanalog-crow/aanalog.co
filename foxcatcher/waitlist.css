@@ -75,7 +75,7 @@ em { color: var(--rust); }
   color: var(--rust);
   text-wrap: balance;
 }
-form, .reminder { margin-top: 28px; max-width: 30rem; }
+form { margin-top: 28px; max-width: 30rem; }
 fieldset { border: 0; padding: 0; }
 label[for="email"], legend { display: block; padding: 0; font-size: .96rem; font-weight: 600; margin-bottom: 7px; }
 .platform-choice { margin-bottom: 10px; }
@@ -141,9 +141,6 @@ button:disabled svg { display: none; }
 }
 #next:empty { margin-top: 0; }
 #error:not(:empty) { margin-top: 13px; color: #991d12; font-weight: 600; }
-.reminder { padding: 20px 24px; background: #fff0df; border-left: 4px solid var(--rust); border-radius: 6px; }
-#steps { color: var(--muted); }
-h2 { line-height: 1.25; margin-top: 4px; letter-spacing: -.03em; }
 figure img {
   border-radius: 18px;
   box-shadow: 0 28px 56px -22px #132b4552, 0 3px 9px #132b451e;
@@ -165,7 +162,7 @@ figcaption { margin-top: 22px; }
   .product { margin: -5px 0 17px -6px; }
   h1 { font-size: clamp(2.125rem, 9.6vw, 3.25rem); }
   .lead { margin-top: 14px; font-size: 1.04rem; line-height: 1.45; }
-  form, .reminder { margin-top: 20px; max-width: none; }
+  form { margin-top: 20px; max-width: none; }
   .consent { margin: 14px 0 16px; font-size: .9rem; }
   #next { margin-top: 12px; }
   figure img { border-radius: 13px; }
@@ -183,7 +180,44 @@ figcaption { margin-top: 22px; }
   main { padding-top: 21px; }
   .product { margin-bottom: 12px; }
   .lead { margin-top: 12px; }
-  form, .reminder { margin-top: 16px; }
+  form { margin-top: 16px; }
   .consent { margin: 12px 0 14px; }
   #email, button { min-height: 48px; padding-block: 11px; }
+}
+
+/* After signup, give the inbox instruction the space previously used by the report. */
+.signup-complete {
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+  background: radial-gradient(ellipse at 50% 40%, #fff0df, transparent 64%),
+              linear-gradient(transparent 25%, #fff);
+}
+.signup-complete header, .signup-complete footer { margin-block: 0; }
+.signup-complete main {
+  display: block;
+  max-width: 46rem;
+  padding-block: clamp(16px, 5vh, 56px);
+  text-align: center;
+}
+.signup-complete figure { display: none; }
+.signup-complete .product {
+  justify-content: center;
+  margin: 0 auto clamp(16px, 3.5vh, 36px);
+  text-align: left;
+}
+.reminder::before {
+  content: "";
+  display: block;
+  width: 4rem;
+  margin: clamp(16px, 3.5vh, 36px) auto;
+  border-top: 1px solid #aa390c66;
+}
+#steps { color: var(--muted); font-size: 1.0625rem; }
+#check {
+  margin-top: 6px;
+  color: var(--rust);
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+  line-height: 1.15;
+  letter-spacing: -.04em;
 }
