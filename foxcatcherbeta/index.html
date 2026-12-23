@@ -45,11 +45,11 @@
           </div>
           <p id="invite-error" hidden>This invite link looks incomplete. Reopen the original message or ask the sender for the full code. You can still try the local tools.</p>
         </div>
-        <a class="download" href="./Foxcatcher-Beta-0.25.6.pkg" download>
+        <a class="download" href="./Foxcatcher-Beta-0.25.7.pkg" download>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
           Download for Mac
         </a>
-        <p class="meta">Beta 0.25.6 · Apple silicon · macOS 14 or later</p>
+        <p class="meta">Beta 0.25.7 · Apple silicon · macOS 14 or later</p>
         <p class="terms"><strong>Free during the beta.</strong> No card, trial or automatic charges. Monitoring requires an invite, an account, sharing approval and Mac permissions. When you sign in, Aanalog keeps your verified email address for beta updates and feedback requests.</p>
       </div>
       <figure>
@@ -67,10 +67,10 @@
     </section>
     <section class="more" aria-label="Common questions">
       <details>
-        <summary>What’s new in 0.25.6?</summary>
-        <p><strong>Activity → Events</strong> now starts with the Program starts graph. Choose <strong>How this works</strong> to see what each pattern label means. Select <strong>Safe</strong> next to the fox to check your current status.</p>
-        <p>On <strong>Overview</strong>, look for a larger overnight report and seven days of permission changes drawn as pulses. Voice feedback is at the bottom of <strong>Preferences</strong>.</p>
-        <p>The live <strong>World map</strong> now shows traffic across all accounts and requires a Mac administrator. Select a program to pin its connections, then use ⓘ below the globe for a description. Click the program again to deselect it, or click empty space on the map to clear every filter.</p>
+        <summary>What’s new in 0.25.7?</summary>
+        <p>In <strong>Activity → Event map</strong>, click any program dot or label to see its full name and available guide description in one step. Hover for the start count and time.</p>
+        <p><strong>Patterns detected</strong> now highlights groups of program starts, including browsers, messaging apps and developer tools. You may see up to 24 routine highlights per day. These entries stay on your Mac and don’t trigger alerts or investigations.</p>
+        <p>On the <strong>World map</strong>, select a program to pin its connections, then use ⓘ below the globe for a description. Click the program again to deselect it, or click empty space on the map to clear every filter.</p>
         <p><strong>Upgrading?</strong> Use <strong>Check for Updates</strong> in the fox menu. Your invite and local history carry over. If macOS asks for approval, follow the extension and filter instructions in Foxcatcher.</p>
       </details>
       <details>
@@ -125,7 +125,7 @@
       </details>
       <details>
         <summary>How does Foxcatcher recheck apps?</summary>
-        <p>While monitoring, Foxcatcher watches for changes in signing details at the same location in Applications. It also asks Gatekeeper to recheck recently seen top-level apps in your personal and shared Applications folders daily. If Gatekeeper previously accepted an app and later rejects it, Foxcatcher shows a local alert in <strong>Activity → Events</strong>. Nothing is blocked.</p>
+        <p>While monitoring, Foxcatcher watches for changes in signing details at the same location in Applications. It also asks Gatekeeper to recheck recently seen top-level apps in your personal and shared Applications folders daily. If Gatekeeper previously accepted an app and later rejects it, Foxcatcher shows a local alert in <strong>Activity → Event map</strong>. Nothing is blocked.</p>
       </details>
       <details>
         <summary>How do I enable network monitoring?</summary>
@@ -136,7 +136,7 @@
           <li><strong>Check the counter.</strong> Open a new website and check that the outbound attempt count in Preferences increases.</li>
         </ol>
         <p><strong>Stuck on “Waiting for the filter to start”?</strong> Leave the extension and filter on and reopen Foxcatcher Beta. Choose <strong>Retry</strong> if it stays paused. If an error appears, include the status and error number in your feedback.</p>
-        <p>Open a sensitive file warning in <strong>Activity → Events</strong> to see the timeline. A connection attempt alone won’t reopen a warning you’ve marked as seen. Foxcatcher can raise the priority if the same program starts a new connection after opening the file and macOS reports outgoing data. Foxcatcher can’t tell what the program sent or whether it read the file.</p>
+        <p>Open a sensitive file warning in <strong>Activity → Event map</strong> to see the timeline. A connection attempt alone won’t reopen a warning you’ve marked as seen. Foxcatcher can raise the priority if the same program starts a new connection after opening the file and macOS reports outgoing data. Foxcatcher can’t tell what the program sent or whether it read the file.</p>
         <p>Foxcatcher checks addresses locally. Reports can say whether a connection is familiar.</p>
       </details>
       <details>
@@ -163,11 +163,11 @@
       </details>
       <details>
         <summary>What does high activity mean?</summary>
-        <p>A sudden burst can exceed the monitor’s capacity. Foxcatcher keeps your progress and resumes learning with the next complete batch. Open <strong>Activity → Events → Coverage</strong> to see recent gaps and known missed events. These counters stay on your Mac.</p>
+        <p>A sudden burst can exceed the monitor’s capacity. Foxcatcher keeps your progress and resumes learning with the next complete batch. Open <strong>Activity → Event map → Coverage</strong> to see recent gaps and known missed events. These counters stay on your Mac.</p>
       </details>
       <details>
         <summary>Where can I see Mac sign-ins?</summary>
-        <p>Open <strong>Activity → Events → Patterns detected</strong> to see when your current Mac session started and when Foxcatcher saw your screen unlock. You can also see successful SSH sign-ins to your account reported by macOS while monitoring is active. These entries stay on your Mac and don’t trigger investigations.</p>
+        <p>Open <strong>Activity → Event map → Patterns detected</strong> to see when your current Mac session started and when Foxcatcher saw your screen unlock. You can also see successful SSH sign-ins to your account reported by macOS while monitoring is active. These entries stay on your Mac and don’t trigger investigations.</p>
       </details>
       <details>
         <summary>What happened on my Mac today or overnight?</summary>
@@ -193,12 +193,12 @@
       </details>
       <details>
         <summary>What does “Sensitive files opened” mean?</summary>
-        <p>Foxcatcher spotted an unusual pattern involving Keychain databases, SSH files or browser login and cookie storage. Choose <strong>Review</strong> in the notice or open <strong>Activity → Events</strong> to see the program, file categories, timing and repeat activity. The warning also appears in your Daily Briefing.</p>
+        <p>Foxcatcher spotted an unusual pattern involving Keychain databases, SSH files or browser login and cookie storage. Choose <strong>Review</strong> in the notice or open <strong>Activity → Event map</strong> to see the program, file categories, timing and repeat activity. The warning also appears in your Daily Briefing.</p>
         <p>This check runs on your Mac without waiting for a cloud assessment. Foxcatcher keeps the warning and file categories on this Mac. It doesn’t collect the contents of those files. Opening a file with read access doesn’t tell us whether the program read or sent any data. Foxcatcher didn’t block the program.</p>
       </details>
       <details>
         <summary>How can I check a startup change?</summary>
-        <p>Open the item in <strong>Activity → Events</strong> to see which app wrote it, what it launches and whether Foxcatcher could verify the target’s signature. You can also see gaps in the evidence. Foxcatcher can group matching changes to the same signed program for up to two hours.</p>
+        <p>Open the item in <strong>Activity → Event map</strong> to see which app wrote it, what it launches and whether Foxcatcher could verify the target’s signature. You can also see gaps in the evidence. Foxcatcher can group matching changes to the same signed program for up to two hours.</p>
       </details>
       <details>
         <summary>Why is monitoring paused?</summary>
