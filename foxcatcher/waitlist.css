@@ -78,7 +78,27 @@ em { color: var(--rust); }
 }
 form, #confirmation { margin-top: 28px; max-width: 30rem; }
 fieldset { border: 0; padding: 0; }
-label[for="email"] { display: block; font-size: .96rem; font-weight: 600; margin-bottom: 7px; }
+label[for="email"], legend { display: block; padding: 0; font-size: .96rem; font-weight: 600; margin-bottom: 7px; }
+.platform-choice { margin-bottom: 14px; }
+.platform-options { display: grid; grid-template-columns: 1fr 1.25fr 1fr; gap: 8px; }
+.platform-options label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 6px 4px;
+  border: 1px solid #788991;
+  border-radius: 10px;
+  background: white;
+  font-size: .96rem;
+  cursor: pointer;
+}
+.platform-options input { margin: 0; width: 17px; height: 17px; accent-color: var(--rust); cursor: pointer; }
+.platform-options label:has(:checked) { border-color: var(--rust); background: #fff0df; color: var(--rust); font-weight: 600; }
+.platform-options label:hover { border-color: var(--rust); }
+.platform-note { margin-top: 6px; font-size: .875rem; color: var(--muted); }
+.platform-choice:has([value="mac"]:checked) .platform-note { display: none; }
 #email, button {
   width: 100%;
   border-radius: 12px;
@@ -159,6 +179,8 @@ figcaption { margin-top: 22px; }
   figcaption { margin-top: 17px; }
 }
 @media (max-width: 370px) {
+  .platform-options { gap: 5px; }
+  .platform-options label { font-size: .86rem; gap: 4px; }
   .product img { width: 54px; }
   .name { font-size: 1.18rem; gap: 4px 7px; }
   .name span { font-size: .58rem; padding: 5px; }

@@ -14,7 +14,7 @@
   <meta property="og:image" content="https://www.aanalog.co/foxcatcher/foxcatcher.png">
   <meta property="og:image:alt" content="Foxcatcher’s orange fox on a navy shield">
   <link rel="icon" href="./foxcatcher.png">
-  <link rel="stylesheet" href="./waitlist.css?v=2">
+  <link rel="stylesheet" href="./waitlist.css?v=3">
   <script defer src="/analytics-sdk.js"></script>
   <script defer src="/site-analytics.js"></script>
   <script defer src="./waitlist.js"></script>
@@ -30,7 +30,7 @@
         <img src="./foxcatcher.png" width="76" height="76" alt="">
         <div>
           <p class="name">Foxcatcher™</p>
-          <p class="platform">Apple silicon · macOS 14 or later</p>
+          <p class="platform">Mac beta · Apple silicon · macOS 14+</p>
         </div>
       </div>
       <h1 id="title">Someone has to watch your computer while AIs prowl in the <em>night.</em></h1>
@@ -41,6 +41,15 @@
         <input type="hidden" name="form" value="foxcatcher-waitlist">
         <input type="hidden" name="consent_version" value="foxcatcher-waitlist-v2">
         <fieldset>
+          <fieldset class="platform-choice">
+            <legend>Which platform interests you?</legend>
+            <div class="platform-options">
+              <label><input type="radio" name="platform" value="mac" checked>Mac</label>
+              <label><input type="radio" name="platform" value="windows">Windows</label>
+              <label><input type="radio" name="platform" value="linux">Linux</label>
+            </div>
+            <p class="platform-note" role="status">The current beta is Mac only.</p>
+          </fieldset>
           <label for="email">Email address</label>
           <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" autocapitalize="none" spellcheck="false" required>
           <label class="consent">
