@@ -45,11 +45,11 @@
           </div>
           <p id="invite-error" hidden>This invite link looks incomplete. Reopen the original message or ask the sender for the full code. You can still try the local tools.</p>
         </div>
-        <a class="download" href="./Foxcatcher-Beta-0.25.9.pkg" download>
+        <a class="download" href="./Foxcatcher-Beta-0.25.10.pkg" download>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
           Download for Mac
         </a>
-        <p class="meta">Beta 0.25.9 · Apple silicon · macOS 14 or later</p>
+        <p class="meta">Beta 0.25.10 · Apple silicon · macOS 14 or later</p>
         <p class="terms"><strong>Free during the beta.</strong> No card, trial or automatic charges. Monitoring requires an invite, an account, sharing approval and Mac permissions. When you sign in, Aanalog keeps your verified email address for beta updates and feedback requests.</p>
       </div>
       <figure>
@@ -67,9 +67,9 @@
     </section>
     <section class="more" aria-label="Common questions">
       <details>
-        <summary>What’s new in 0.25.9?</summary>
-        <p>Foxcatcher now checks for updates about once an hour while it’s running. Notifications are on by default. If macOS asks, choose <strong>Allow</strong> to hear about each new version as soon as Foxcatcher finds it.</p>
-        <p>Click the notification or choose <strong>Review update</strong> on Overview. You decide when to install. If you’ve turned off macOS notifications, you can still update from Overview or the fox menu.</p>
+        <summary>What’s new in 0.25.10?</summary>
+        <p>The <strong>World map</strong> keeps app names on recently closed connections for up to 15 seconds. Paths from one source to the same region now share a line, so a busy app won’t cover the globe. The map also misses fewer paths during bursts.</p>
+        <p>Orange marks countries on your watchlist. Choose <strong>Preferences → Watched countries → Edit list…</strong> to change the list. Highlighting a country never blocks traffic.</p>
         <p><strong>Upgrading?</strong> Use <strong>Check for Updates</strong> in the fox menu. Your invite and local history carry over. If macOS asks for approval, follow the extension and filter instructions in Foxcatcher.</p>
       </details>
       <details>
@@ -107,13 +107,14 @@
       </details>
       <details>
         <summary>How do I read the world map?</summary>
-        <p>The numbers count paths. Each path represents a connected socket or a recent pair of network endpoints using a particular protocol. Repeated packets can share one path. Select the arrow beside an address to see available direction details. Moving lights illustrate paths and don’t measure data volume.</p>
+        <p>Each path represents an open connection or recent traffic between two endpoints using the same protocol. One line can represent many paths. The lights don’t show how much data moved or in which direction. Select the arrow beside an address to see observed directions and recent app matches.</p>
+        <p><strong>Red</strong> means the app has an active high-risk alert in Activity. The address may be unrelated. <strong>Orange</strong> marks a watched country. <strong>Yellow</strong> marks an app and address first seen together today. <strong>Blue</strong> covers other paths, including those without history.</p>
         <p>Foxcatcher estimates a state, province or country from an offline IP database. A VPN or hosting service can affect the estimate. Private and unknown addresses appear in the list without a marker. Use <strong>All destinations</strong> to find overlapping markers or places on the far side.</p>
       </details>
       <details>
         <summary>How do I see pings and other whole-Mac traffic?</summary>
         <p>With monitoring connected, open <strong>Activity → World map</strong> as a Mac administrator. Choose <strong>Enable map</strong> if prompted and approve the packet filter if macOS asks. To see pings, choose <strong>ICMP</strong> or <strong>ICMPv6</strong> under <strong>All protocols</strong>.</p>
-        <p>Foxcatcher uses packet headers to show recent IP traffic across all accounts. It ignores packet contents. If a path has no unique match to an app in your account, it appears under <strong>System / Unattributed</strong>. Bursts, sleep and network interruptions can leave gaps.</p>
+        <p>Foxcatcher uses packet headers to show recent IP traffic across all accounts. It ignores packet contents. <strong>Unattributed</strong> means Foxcatcher couldn’t match a path to one app in your account. <strong>Partial sample</strong> means some observations were missed. Bursts, sleep and network interruptions can leave gaps.</p>
         <p>These packet observations stay in memory for about 15 seconds and never enter history or reports. A floating World map keeps collecting while visible, even if you close the dashboard. To stop collection, close the floating map and leave the World map tab. Foxcatcher remembers your approval for this login. The packet filter stays configured until you remove network monitoring.</p>
       </details>
       <details>
@@ -182,7 +183,7 @@
       </details>
       <details>
         <summary>What do the dots in the address list mean?</summary>
-        <p>Foxcatcher tracks app and address pairs from your account’s socket list while the map is open. Green means all listed apps used that address before today. Amber means at least one pairing is new today. Blue means history is incomplete. The one-time snapshot uses blue dots and saves no connection history.</p>
+        <p>The dots use the World map colors. When several apps share an address, a red app alert takes priority over an orange watched country, then a yellow new pairing. Other addresses appear in blue. The one-time snapshot highlights watched countries and saves no connection history.</p>
         <p>Familiar connections can still be risky. New ones can be routine.</p>
       </details>
       <details>
