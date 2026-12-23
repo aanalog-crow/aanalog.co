@@ -45,11 +45,11 @@
           </div>
           <p id="invite-error" hidden>This invite link looks incomplete. Reopen the original message or ask the sender for the full code. You can still try the local tools.</p>
         </div>
-        <a class="download" href="./Foxcatcher-Beta-0.25.11.pkg" download>
+        <a class="download" href="./Foxcatcher-Beta-0.25.12.pkg" download>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
           Download for Mac
         </a>
-        <p class="meta">Beta 0.25.11 · Apple silicon · macOS 14 or later</p>
+        <p class="meta">Beta 0.25.12 · Apple silicon · macOS 14 or later</p>
         <p class="terms"><strong>Free during the beta.</strong> No card, trial or automatic charges. Monitoring requires an invite, an account, sharing approval and Mac permissions. When you sign in, Aanalog keeps your verified email address for beta updates and feedback requests.</p>
       </div>
       <figure>
@@ -67,9 +67,9 @@
     </section>
     <section class="more" aria-label="Common questions">
       <details>
-        <summary>What’s new in 0.25.11?</summary>
-        <p>On the <strong>World map</strong>, new connections still leave yellow trails, but their place names stay white. Only watched countries (orange) and apps with active high-risk alerts (red) change the color of a place name.</p>
-        <p>You’ll see the same colors in <strong>Activity</strong> and when you pop out the map.</p>
+        <summary>What’s new in 0.25.12?</summary>
+        <p>See the <strong>World map</strong> and <strong>Event map</strong> side by side at the top of Overview. Click either preview to open its full map in Activity. Choose <strong>Pause motion</strong> to quiet both previews while monitoring continues.</p>
+        <p>The World map groups busy routes and highlights watched countries and app alerts. The Event map shows the latest program starts. <strong>What the fox saw overnight</strong> sits just below the maps in a slimmer banner. Click it for the full report.</p>
         <p><strong>Upgrading?</strong> Use <strong>Check for Updates</strong> in the fox menu. Your invite and local history carry over. If macOS asks for approval, follow the extension and filter instructions in Foxcatcher.</p>
       </details>
       <details>
@@ -114,6 +114,7 @@
       </details>
       <details>
         <summary>How do I see pings and other whole-Mac traffic?</summary>
+        <p>The Overview preview checks open TCP and connected UDP sockets for your account every five seconds. If a floating World map is visible, the preview uses that map’s feed. Opening Overview alone never starts packet collection across accounts.</p>
         <p>With monitoring connected, open <strong>Activity → World map</strong> as a Mac administrator. Choose <strong>Enable map</strong> if prompted and approve the packet filter if macOS asks. To see pings, choose <strong>ICMP</strong> or <strong>ICMPv6</strong> under <strong>All protocols</strong>.</p>
         <p>Foxcatcher uses packet headers to show recent IP traffic across all accounts. It ignores packet contents. <strong>Unattributed</strong> means Foxcatcher couldn’t match a path to one app in your account. <strong>Partial sample</strong> means some observations were missed. Bursts, sleep and network interruptions can leave gaps.</p>
         <p>These packet observations stay in memory for about 15 seconds and never enter history or reports. A floating World map keeps collecting while visible, even if you close the dashboard. To stop collection, close the floating map and leave the World map tab. Foxcatcher remembers your approval for this login. The packet filter stays configured until you remove network monitoring.</p>
