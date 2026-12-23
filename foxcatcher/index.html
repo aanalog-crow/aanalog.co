@@ -17,10 +17,10 @@
   <meta property="og:image:height" content="768">
   <meta property="og:image:alt" content="An embroidered orange fox on a navy shield with an ivory cord border">
   <link rel="icon" href="./fox-0.25.1.png">
-  <link rel="stylesheet" href="./waitlist.css?v=7">
+  <link rel="stylesheet" href="./waitlist.css?v=8">
   <script defer src="/analytics-sdk.js"></script>
   <script defer src="/site-analytics.js"></script>
-  <script defer src="./waitlist.js?v=7"></script>
+  <script defer src="./waitlist.js?v=8"></script>
 </head>
 <body>
   <header>
@@ -60,6 +60,11 @@
             <input name="consent" type="checkbox" value="yes" required>
             <span>Send me Foxcatcher waitlist updates from Aanalog. I can unsubscribe at any time.</span>
           </label>
+          <span hidden inert><input type="text" name="website" tabindex="-1" autocomplete="off" aria-label="Leave blank"></span>
+          <div hidden id="signup-check">
+            <label for="answer" id="question"></label>
+            <input id="answer" type="text" inputmode="numeric" maxlength="5" pattern="[0-9]{5}" autocomplete="off" disabled>
+          </div>
           <button type="submit">
             <span>Join the waitlist</span>
             <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>

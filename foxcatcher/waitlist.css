@@ -77,7 +77,7 @@ em { color: var(--rust); }
 }
 form { margin-top: 28px; max-width: 30rem; }
 fieldset { border: 0; padding: 0; }
-label[for="email"], legend { display: block; padding: 0; font-size: .96rem; font-weight: 600; margin-bottom: 7px; }
+label[for="email"], #question, legend { display: block; padding: 0; font-size: .96rem; font-weight: 600; margin-bottom: 7px; }
 .platform-choice { margin-bottom: 10px; }
 .platform-choice legend { margin-bottom: 0; }
 .platform-options { display: flex; flex-wrap: wrap; column-gap: clamp(18px, 6vw, 32px); }
@@ -92,14 +92,15 @@ label[for="email"], legend { display: block; padding: 0; font-size: .96rem; font
 .platform-options input { margin: 0; width: 17px; height: 17px; accent-color: var(--rust); cursor: pointer; }
 .platform-note { font-size: .875rem; color: var(--muted); }
 .platform-choice:has([value="mac"]:checked) .platform-note { display: none; }
-#email, button {
+#email, #answer, button {
   width: 100%;
   border-radius: 12px;
   font: inherit;
   padding: 14px 17px;
   min-height: 54px;
 }
-#email { border: 1px solid #788991; color: var(--ink); background: white; }
+#answer { margin-bottom: 16px; }
+#email, #answer { border: 1px solid #788991; color: var(--ink); background: white; }
 #email::placeholder { color: #64737c; }
 .consent {
   display: flex;
@@ -182,7 +183,7 @@ figcaption { margin-top: 22px; }
   .lead { margin-top: 12px; }
   form { margin-top: 16px; }
   .consent { margin: 12px 0 14px; }
-  #email, button { min-height: 48px; padding-block: 11px; }
+  #email, #answer, button { min-height: 48px; padding-block: 11px; }
 }
 
 /* After signup, give the inbox instruction the space previously used by the report. */
