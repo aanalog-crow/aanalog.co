@@ -45,11 +45,11 @@
           </div>
           <p id="invite-error" hidden>This invite link looks incomplete. Reopen the original message or ask the sender for the full code. You can still try the local tools.</p>
         </div>
-        <a class="download" href="./Foxcatcher-Beta-0.25.5.pkg" download>
+        <a class="download" href="./Foxcatcher-Beta-0.25.6.pkg" download>
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
           Download for Mac
         </a>
-        <p class="meta">Beta 0.25.5 · Apple silicon · macOS 14 or later</p>
+        <p class="meta">Beta 0.25.6 · Apple silicon · macOS 14 or later</p>
         <p class="terms"><strong>Free during the beta.</strong> No card, trial or automatic charges. Monitoring requires an invite, an account, sharing approval and Mac permissions. When you sign in, Aanalog keeps your verified email address for beta updates and feedback requests.</p>
       </div>
       <figure>
@@ -67,15 +67,16 @@
     </section>
     <section class="more" aria-label="Common questions">
       <details>
-        <summary>What’s new in 0.25.5?</summary>
-        <p>Open <strong>Activity → World map</strong> with monitoring connected. Mac administrators can choose <strong>Use Whole Mac</strong> once to see recent IP traffic across accounts every time the map opens. If macOS asks, approve the packet filter.</p>
-        <p>Choose <strong>My account</strong> to remember the narrower view instead. Each Mac login has its own preference. Leaving the map or minimizing the window stops whole-Mac collection. Guest snapshots and standard accounts only show their own connected sockets.</p>
+        <summary>What’s new in 0.25.6?</summary>
+        <p><strong>Activity → Events</strong> now starts with the Program starts graph. Choose <strong>How this works</strong> to see what each pattern label means. Select <strong>Safe</strong> next to the fox to check your current status.</p>
+        <p>On <strong>Overview</strong>, look for a larger overnight report and seven days of permission changes drawn as pulses. Voice feedback is at the bottom of <strong>Preferences</strong>.</p>
+        <p>The live <strong>World map</strong> now shows traffic across all accounts and requires a Mac administrator. Select a program to pin its connections, then use ⓘ below the globe for a description. Click the program again to deselect it, or click empty space on the map to clear every filter.</p>
         <p><strong>Upgrading?</strong> Use <strong>Check for Updates</strong> in the fox menu. Your invite and local history carry over. If macOS asks for approval, follow the extension and filter instructions in Foxcatcher.</p>
       </details>
       <details>
         <summary>What can I do without an account?</summary>
         <p>Open Foxcatcher Beta and choose <strong>Check my Mac</strong> to see FileVault, firewall, app verification, System Integrity Protection and the last known macOS update status. Select any setting to review it in System Settings.</p>
-        <p><strong>See current connections</strong> takes a single snapshot of your account’s established TCP and connected UDP sockets. Choose <strong>Refresh</strong> to check again. Short connections can be missed. Pings require the live Whole Mac view. Closing the snapshot clears the results.</p>
+        <p><strong>See current connections</strong> takes a single snapshot of your account’s established TCP and connected UDP sockets. Choose <strong>Refresh</strong> to check again. Short connections can be missed. Pings appear only on the live map. Closing the snapshot clears the results.</p>
         <p>Search the <strong>Program guide</strong> for an app or background process by name. These tools keep your results on your Mac and require no invite, sharing approval or special permissions. They don’t start monitoring.</p>
       </details>
       <details>
@@ -101,15 +102,15 @@
         <p>Closing the window leaves Foxcatcher running in the menu bar. Quitting stops checks until you open Foxcatcher again.</p>
       </details>
       <details>
-        <summary>How do I read App trails?</summary>
-        <p>The numbers count paths. Each path represents a connected socket or a recent pair of network endpoints using a particular protocol. Repeated packets can share one path. Select the info button by an address to see available direction details. Moving lights illustrate paths and don’t measure data volume.</p>
+        <summary>How do I read the world map?</summary>
+        <p>The numbers count paths. Each path represents a connected socket or a recent pair of network endpoints using a particular protocol. Repeated packets can share one path. Select the arrow beside an address to see available direction details. Moving lights illustrate paths and don’t measure data volume.</p>
         <p>Foxcatcher estimates a state, province or country from an offline IP database. A VPN or hosting service can affect the estimate. Private and unknown addresses appear in the list without a marker. Use <strong>All destinations</strong> to find overlapping markers or places on the far side.</p>
       </details>
       <details>
         <summary>How do I see pings and other whole-Mac traffic?</summary>
-        <p>With monitoring connected, open <strong>Activity → World map</strong> as a Mac administrator. Choose <strong>Use Whole Mac</strong> when prompted and approve the filter if macOS asks. If you previously chose <strong>My account</strong>, select <strong>Whole Mac…</strong> to switch back. Under <strong>All protocols</strong>, choose <strong>ICMP</strong> or <strong>ICMPv6</strong> while running a ping.</p>
-        <p>This option shows recent IP traffic across all Mac accounts. Foxcatcher uses network headers and ignores packet contents. If it can’t match a path to a unique app in your account, it shows <strong>System / Unattributed</strong>. Bursts, sleep and network interruptions can leave gaps.</p>
-        <p>Whole Mac observations stay in memory for about 15 seconds and never enter history or reports. Choose <strong>My account</strong> to switch views and save that preference. Leaving the map also stops collection and keeps your choice for next time. The packet filter stays configured until you remove network monitoring.</p>
+        <p>With monitoring connected, open <strong>Activity → World map</strong> as a Mac administrator. Choose <strong>Enable map</strong> if prompted and approve the packet filter if macOS asks. To see pings, choose <strong>ICMP</strong> or <strong>ICMPv6</strong> under <strong>All protocols</strong>.</p>
+        <p>Foxcatcher uses packet headers to show recent IP traffic across all accounts. It ignores packet contents. If a path has no unique match to an app in your account, it appears under <strong>System / Unattributed</strong>. Bursts, sleep and network interruptions can leave gaps.</p>
+        <p>These packet observations stay in memory for about 15 seconds and never enter history or reports. Leaving the map or minimizing the window stops collection. Foxcatcher remembers your approval for this login. The packet filter stays configured until you remove network monitoring.</p>
       </details>
       <details>
         <summary>What changed in 0.22.2?</summary>
@@ -132,7 +133,7 @@
         <ol>
           <li><strong>Approve the extension if asked.</strong> Click <strong>Open Login Items &amp; Extensions</strong> and scroll past the login and background switches to <strong>Extensions</strong>. Click ⓘ next to Foxcatcher Beta, or next to Network Extensions if grouped by category. Turn on <strong>Foxcatcher Network Monitor</strong>, approve the change and click Done. On macOS 14, use Privacy &amp; Security → Security → Allow.</li>
           <li><strong>Allow the network filter.</strong> If macOS asks whether Foxcatcher can filter network content, click Allow.</li>
-          <li><strong>Check the counter.</strong> Wait for Watching in Preferences. Open a new website and check that the number of outbound attempts increases.</li>
+          <li><strong>Check the counter.</strong> Open a new website and check that the outbound attempt count in Preferences increases.</li>
         </ol>
         <p><strong>Stuck on “Waiting for the filter to start”?</strong> Leave the extension and filter on and reopen Foxcatcher Beta. Choose <strong>Retry</strong> if it stays paused. If an error appears, include the status and error number in your feedback.</p>
         <p>Open a sensitive file warning in <strong>Activity → Events</strong> to see the timeline. A connection attempt alone won’t reopen a warning you’ve marked as seen. Foxcatcher can raise the priority if the same program starts a new connection after opening the file and macOS reports outgoing data. Foxcatcher can’t tell what the program sent or whether it read the file.</p>
@@ -182,7 +183,7 @@
       </details>
       <details>
         <summary>Which programs has Foxcatcher seen?</summary>
-        <p>Open <strong>Activity → Programs</strong> to see today’s count and search up to 100 recent programs. Select ⓘ beside a program for a description when available and details about its activity.</p>
+        <p>On <strong>Overview</strong>, open your <strong>Daily Briefing</strong> and choose <strong>Program history</strong> to search recent programs. Select ⓘ beside a program for a description when available and details about its activity.</p>
         <p>The offline guide describes apps and background services. Foxcatcher checks for signed updates daily. The guide contains no activity history. A match doesn’t establish that a program is safe.</p>
         <p><a href="./program-guide.json" download>Download the program guide (JSON)</a> · <a href="./program-guide-signature.json" download>Download the signature</a></p>
       </details>

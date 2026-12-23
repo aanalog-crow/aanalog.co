@@ -70,6 +70,7 @@
   {"names": ["AnyDesk", "TeamViewer", "TeamViewerHost", "Splashtop Streamer", "Screen Sharing", "screensharingd"], "description": "Supports remote viewing or control of a computer’s screen."},
   {"names": ["1Password", "Bitwarden", "Passwords"], "description": "Stores and fills passwords and other sign-in details."},
   {"names": ["Spotify", "Music"], "description": "Plays music and can stream or download audio."},
+  {"names": ["CoreSync", "Adobe Content Synchronizer"], "description": "Syncs files and settings across devices for Adobe Creative Cloud."},
   {"names": ["Creative Cloud", "Adobe Desktop Service"], "description": "Helps manage Adobe apps, subscriptions and updates."},
   {"names": ["Visual Studio Code", "Code", "Cursor", "Xcode"], "description": "A development tool for editing, building and running software."},
   {"names": ["Code Helper", "Code Helper (Renderer)", "Code Helper (Plugin)", "Cursor Helper", "Cursor Helper (Renderer)", "Cursor Helper (Plugin)"], "description": "Helps a code editor display its interface or run extensions."},
