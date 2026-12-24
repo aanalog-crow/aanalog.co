@@ -7,6 +7,8 @@ Static website for Aanalog, LLC, published with GitHub Pages.
 - Home: `/`
 - Support: `/support/`
 - Privacy: `/privacy/`
+- Terms: `/terms/`
+- Foxcatcher™ Terms of Service: `/foxcatcher/terms/`. Keep the dated `div#agreement` identical to `foxcatcher-next/mac/installer/resources/Terms.html` in the app repository.
 - Newsletter: `/newsletter/` redirects to The World Is a First Draft signup page on beehiiv.
   Open Graph metadata and a locally hosted portrait provide rich link previews in Messages and other sharing apps.
 

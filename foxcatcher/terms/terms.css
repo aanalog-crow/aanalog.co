@@ -1,0 +1,72 @@
+* { box-sizing: border-box; }
+:root {
+  --ink: #102537;
+  --muted: #475d69;
+  --rust: #aa390c;
+  --rule: #14293626;
+  font: 100%/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: #fffcf7;
+}
+body {
+  margin: 0;
+  background: radial-gradient(ellipse 36rem 26rem at 80% 0, #ffe6cf, transparent),
+              linear-gradient(transparent, white 60rem);
+}
+header, main, footer { width: min(89%, 66rem); margin: auto; }
+header, footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  padding: 20px 0;
+  font-size: .92rem;
+}
+header { border-bottom: 1px solid var(--rule); justify-content: space-between; }
+footer { border-top: 1px solid var(--rule); color: var(--muted); }
+footer span { margin-right: auto; }
+img { display: block; }
+a { color: var(--rust); font-weight: 600; text-underline-offset: 4px; }
+header a, footer a, nav a { text-decoration: none; padding: 5px 0; }
+a:hover { text-decoration: underline; }
+:focus-visible { outline: 3px solid #176994; outline-offset: 4px; }
+main {
+  display: grid;
+  grid-template-columns: 14rem minmax(0, 44rem);
+  justify-content: space-between;
+  gap: 5%;
+  padding: clamp(32px, 5vw, 72px) 0;
+}
+nav { display: flex; flex-direction: column; align-items: start; font-size: .96rem; }
+.product {
+  display: flex;
+  align-items: center;
+  margin: -5px 0 14px -6px;
+  gap: 5px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: -.04em;
+  color: var(--ink);
+}
+#agreement { overflow-wrap: anywhere; }
+h1, h2 { margin: 0; line-height: 1.12; text-wrap: balance; }
+h1 { font: 500 clamp(2.2rem, 5vw, 3.8rem)/1.05 Georgia, serif; letter-spacing: -.045em; }
+h2 { font-size: clamp(1.4rem, 2.5vw, 1.75rem); border-top: 1px solid var(--rule); padding-top: 30px; margin-top: 36px; }
+p { margin: 14px 0 0; text-wrap: pretty; }
+.effective { font-weight: 600; color: var(--muted); font-size: .95rem; }
+.effective + p { font-size: 1.15rem; line-height: 1.55; margin-top: 22px; }
+.effective + p strong { color: var(--rust); }
+@media (min-width: 881px) and (min-height: 460px) {
+  nav { position: sticky; top: 30px; align-self: start; }
+}
+@media (max-width: 880px) {
+  main { display: block; max-width: 44rem; }
+  nav { flex-direction: row; flex-wrap: wrap; gap: 0 18px; margin-bottom: 22px; }
+  .product { width: 100%; margin-bottom: 4px; }
+}
+@media print {
+  header, nav, footer { display: none; }
+  body, :root { background: white; color: black; font-size: 11pt; }
+  main { display: block; padding: 0; width: 100%; }
+  h1, h2 { break-after: avoid; }
+}

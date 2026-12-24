@@ -18,7 +18,7 @@
   <meta property="og:image:alt" content="Foxcatcher’s embroidered orange fox on a navy shield with a gold border">
   <link rel="canonical" href="https://www.aanalog.co/foxcatcherbeta/">
   <link rel="icon" href="./fox-0.25.1.png">
-  <link rel="stylesheet" href="./beta.css?v=maps2">
+  <link rel="stylesheet" href="./beta.css?v=terms1">
   <script defer src="/analytics-sdk.js?v=2"></script>
   <script defer src="/site-analytics.js?v=2"></script>
   <script defer src="./beta.js?v=1"></script>
@@ -80,8 +80,13 @@
             You can still try the local tools.
           </p>
         </div>
+        <p class="fc-agreement" id="download-terms">
+          Foxcatcher can miss threats, including new AI attacks.
+          By choosing <strong>Agree &amp; download</strong>, you accept the
+          <a href="/foxcatcher/terms/" target="_blank" rel="noopener">Foxcatcher Terms of Service</a>.
+        </p>
         <div class="fc-actions">
-          <a class="download" href="./Foxcatcher-Beta-0.25.12.pkg" download>
+          <a class="download" href="./Foxcatcher-Beta-0.25.12.pkg" download aria-describedby="download-terms">
             <svg
               width="21"
               height="21"
@@ -95,7 +100,7 @@
             >
               <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" />
             </svg>
-            Download for Mac
+            Agree &amp; download
           </a>
 
           <button class="fc-what" data-view="updates">
@@ -103,7 +108,7 @@
             <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14m-5-5 5 5-5 5" /></svg>
           </button>
         </div>
-        <p class="meta">Beta 0.25.12 · Apple silicon · macOS 14 or later</p>
+        <p class="meta">Mac beta 0.25.12 · Apple silicon · macOS 14 or later</p>
 
         <p class="fc-terms">
           <strong>Free by invitation.</strong>
@@ -241,8 +246,8 @@
     <details id="using-invites">
       <summary>How do I use an invite link?</summary>
       <p>
-        Choose <strong>Copy invite code</strong>, then <strong>Download for Mac</strong>. The page removes the
-        code from the address bar and keeps it only while the page is open. Foxcatcher checks the code with our
+        Choose <strong>Copy invite code</strong>, review the terms, then choose <strong>Agree &amp; download</strong>.
+        The page removes the code from the address bar and keeps it only while the page is open. Foxcatcher checks the code with our
         server when you enter it in the app.
       </p>
       <p>
@@ -320,7 +325,7 @@
         resume monitoring.
       </p>
       <p>
-        If you don’t see that button, quit Foxcatcher and use <strong>Download for Mac</strong> above. Sign in
+        If you don’t see that button, quit Foxcatcher and use <strong>Agree &amp; download</strong> above. Sign in
         after updating to resume monitoring. Upgrading from 0.21.0 or later keeps your sharing agreement. If
         you’re upgrading from an earlier version, review sharing again before monitoring resumes.
       </p>
@@ -460,7 +465,11 @@
     </section>
   </div>
 </dialog>
-  <footer class="fc-footer"><span>© 2026 Aanalog, LLC</span><a href="mailto:support@foxcatcher.ai?subject=Foxcatcher%20Beta">support@foxcatcher.ai</a></footer>
+  <footer class="fc-footer">
+    <span>© 2026 Aanalog, LLC</span>
+    <a href="/foxcatcher/terms/" target="_blank" rel="noopener">Terms of Service</a>
+    <a href="mailto:support@foxcatcher.ai?subject=Foxcatcher%20Beta">support@foxcatcher.ai</a>
+  </footer>
   <script>
     (() => {
       const actions = document.getElementById('invite-actions');
