@@ -78,19 +78,24 @@ em { color: var(--rust); }
 form { margin-top: 28px; max-width: 30rem; }
 fieldset { border: 0; padding: 0; }
 label[for="email"], #question, legend { display: block; padding: 0; font-size: .96rem; font-weight: 600; margin-bottom: 7px; }
-.platform-choice { margin-bottom: 10px; }
-.platform-choice legend { margin-bottom: 0; }
-.platform-options { display: flex; flex-wrap: wrap; column-gap: clamp(18px, 6vw, 32px); }
-.platform-options label {
+.platform-choice { margin-bottom: 4px; }
+.platform-choice legend, .platform-options label {
   display: flex;
   align-items: center;
-  gap: 8px;
   min-height: 44px;
   font-size: .96rem;
-  cursor: pointer;
 }
+.platform-choice legend { float: left; margin: 0 7% 0 0; }
+.platform-options {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  column-gap: 10px;
+  max-width: 17rem;
+}
+.platform-options label { gap: 8px; cursor: pointer; }
 .platform-options input { margin: 0; width: 17px; height: 17px; accent-color: var(--rust); cursor: pointer; }
-.platform-note { font-size: .875rem; color: var(--muted); }
+.platform-note { clear: both; font-size: .875rem; color: var(--muted); }
 .platform-choice:has([value="mac"]:checked) .platform-note { display: none; }
 #email, #answer, button {
   width: 100%;
@@ -174,6 +179,9 @@ figcaption { margin-top: 22px; }
   .name { font-size: 1.18rem; gap: 4px 7px; }
   .name span { font-size: .58rem; padding: 5px; }
   .tagline { font-size: .93rem; }
+  .platform-choice legend { margin-right: 12px; }
+  .platform-choice legend, .platform-options label { font-size: .875rem; }
+  .platform-options label { gap: 5px; }
   nav { gap: 14px; }
 }
 @media (max-height: 800px) {
@@ -184,6 +192,12 @@ figcaption { margin-top: 22px; }
   form { margin-top: 16px; }
   .consent { margin: 12px 0 14px; }
   #email, #answer, button { min-height: 48px; padding-block: 11px; }
+}
+@media (max-width: 800px) and (max-height: 800px) {
+  header { padding: 8px 0; }
+  main { padding-top: 15px; gap: 16px; }
+  .product { margin-bottom: 8px; }
+  .lead, form, #next { margin-top: 8px; }
 }
 
 /* After signup, give the inbox instruction the space previously used by the report. */
