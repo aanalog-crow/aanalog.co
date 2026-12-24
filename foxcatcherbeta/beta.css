@@ -150,24 +150,12 @@ h1 em {
   max-width: 46ch;
   text-wrap: pretty;
 }
-.fc-agreement {
-  margin-top: clamp(18px, 2vw, 26px);
-  max-width: 48ch;
-  font-size: clamp(15px, 1.36vw, 16px);
-  text-wrap: pretty;
-}
-.fc-agreement a {
-  font-weight: 650;
-  color: var(--warm);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
 .fc-actions {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 5px clamp(13px, 2vw, 26px);
-  margin: 14px 0 12px;
+  margin: clamp(19px, 2.8vw, 36px) 0 12px;
 }
 .download {
   background: var(--action);
