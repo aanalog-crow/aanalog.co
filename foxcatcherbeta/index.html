@@ -18,7 +18,7 @@
   <meta property="og:image:alt" content="Foxcatcher’s embroidered orange fox on a navy shield with a gold border">
   <link rel="canonical" href="https://www.aanalog.co/foxcatcherbeta/">
   <link rel="icon" href="./fox-0.25.1.png">
-  <link rel="stylesheet" href="./beta.css?v=maps2">
+  <link rel="stylesheet" href="./beta.css?v=maps3">
   <script defer src="/analytics-sdk.js?v=2"></script>
   <script defer src="/site-analytics.js?v=2"></script>
   <script defer src="./beta.js?v=1"></script>
@@ -31,7 +31,6 @@
       <a href="/" aria-label="Aanalog home"><img width="120" src="/assets/aanalog-logo.png" alt="Aanalog" /></a>
       <nav class="fc-links" aria-label="Beta guide">
         <a class="action" href="#setup">Get started</a>
-        <button data-view="privacy">Privacy</button>
         <a class="action" href="mailto:support@foxcatcher.ai?subject=Foxcatcher%20Beta">
           Beta support
           <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" /></svg>
@@ -107,8 +106,7 @@
 
         <p class="fc-terms">
           <strong>Free by invitation.</strong>
-          No card or automatic charges. Monitoring requires sign-in, Mac permissions and
-          <button data-view="privacy">data sharing</button>.
+          No card or automatic charges.
         </p>
       </div>
       <figure id="fallback">
@@ -196,10 +194,6 @@
     <div>
       <h2>Getting started</h2>
       <p>Have your invite code or original invitation link handy when you open Foxcatcher.</p>
-      <button class="fc-sub" data-view="privacy">
-        What leaves my Mac?
-        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14m-5-5 5 5-5 5" /></svg>
-      </button>
     </div>
     <div>
       <details>
@@ -399,30 +393,6 @@
         history carry over. If macOS asks for approval, follow the extension and filter instructions in
         Foxcatcher.
       </p>
-    </section>
-    <section class="fc-topic" data-topic="privacy" hidden>
-      <h2>What leaves your Mac?</h2>
-      <p>Beta monitoring requires both cloud investigations and research sharing.</p>
-      <h3>Security investigations</h3>
-      <p>
-        Foxcatcher can send a short report about unusual activity to Claude, an AI service from Anthropic,
-        through Aanalog’s US server. Reports can include app names, signing details and connection patterns.
-        They exclude file contents, personal paths, IP addresses and websites you visit. Our server sees your IP
-        address and the time of the request.
-      </p>
-      <h3>Beta research</h3>
-      <p>
-        Aanalog receives separate activity reports about every two hours, even without alerts. These can include
-        program launches, sign-in changes and investigation results. Reports from one installation can be
-        linked. Aanalog keeps these reports without a scheduled deletion date. Claude doesn’t receive them.
-      </p>
-      <h3>Account and controls</h3>
-      <p>
-        Aanalog keeps your verified email address for beta updates and feedback. Choose
-        <strong>Stop monitoring and sharing</strong>
-        in Preferences to stop the filter and clear unsent research reports. Earlier uploads remain.
-      </p>
-      <p><a href="/privacy/">Aanalog privacy policy</a></p>
     </section>
     <section class="fc-topic" data-topic="events" hidden>
       <h2>Which programs ran?</h2>

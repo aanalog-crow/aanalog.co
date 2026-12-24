@@ -195,15 +195,6 @@ h1 em {
   color: var(--ink);
   font-weight: 620;
 }
-.fc-terms button {
-  display: inline;
-  color: var(--warm);
-  min-height: auto;
-  font-size: inherit;
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 3px;
-}
 figure {
   width: 100%;
   justify-self: center;
@@ -299,11 +290,6 @@ h2 {
   color: var(--dim);
   font-size: clamp(14px, 1.5vw, 17px);
   margin-top: 14px;
-}
-.fc-start .fc-sub {
-  color: var(--warm);
-  font-size: 14px;
-  margin-top: 5px;
 }
 details {
   border-bottom: 1px solid var(--rule);
@@ -533,9 +519,6 @@ details p {
   }
 }
 @container founder (max-width:361px) {
-  .fc-links > :nth-child(2) {
-    display: none;
-  }
   .fc-actions {
     gap: 0 10px;
   }
@@ -632,9 +615,6 @@ details p {
   font-size: 15px;
   max-width: 560px;
   text-wrap: pretty;
-}
-.fc-start .fc-sub {
-  display: flex;
 }
 @container founder (min-width:685px) and (max-width:760px) {
   .fc-actions {
