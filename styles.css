@@ -260,6 +260,27 @@ h1 {
   width: clamp(120px, 11vw, 160px);
 }
 
+/* Keep the two store badges at the same height as their row scales. */
+.store-badges {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 120fr 134fr;
+  margin-top: 18px;
+  width: min(100%, 351px);
+}
+
+.hero-actions .store-badges {
+  margin-top: 0;
+  max-width: clamp(266px, 24vw, 351px);
+}
+
+.store-badges .store-badge-link,
+.store-badges .store-badge {
+  margin: 0;
+  max-width: none;
+  width: 100%;
+}
+
 .examples {
   text-wrap: balance;
 }
