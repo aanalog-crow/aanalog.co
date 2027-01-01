@@ -4,59 +4,54 @@
   const agent = navigator.userAgent;
   const android = /Android/i.test(agent) || navigator.userAgentData?.platform === "Android";
   const ios = /iPhone|iPad|iPod/i.test(agent);
+  const campaign = document.currentScript.dataset.campaign;
+  const endpoint = "https://script.google.com/macros/s/AKfycbyMP-p64vmXvukfuj9VXLf17Kd90p3esJxJaw6UmHJ9Sam4tYSI0WQlGPivS9OMUFW7/exec";
 
-  // The SDK records one pageview per load. The fixed page path identifies the campaign.
-  // Load it independently so blocked analytics cannot strand a visitor.
-  const ready = new Promise(resolve => {
-    const sdk = document.createElement("script");
-    sdk.src = "/analytics-sdk.js?v=2";
-    sdk.onload = () => resolve(window.aanalogAnalytics);
-    sdk.onerror = () => resolve();
-    document.head.append(sdk);
-  });
-
-  async function record(event) {
-    const analytics = await ready;
-    if (analytics) await Promise.all([analytics.pageview, analytics.track(event)]);
+  function source() {
+    if (!document.referrer) return "unknown";
+    const host = new URL(document.referrer).hostname;
+    if (/(^|\.)instagram\.com$/.test(host)) return "instagram";
+    if (/(^|\.)(youtube\.com|youtu\.be)$/.test(host)) return "youtube";
+    return "other";
   }
 
-  let leaving = false;
-  async function forward(link, event, automatic) {
-    if (leaving) return;
-    leaving = true;
-    let timer;
-    const timeout = new Promise(resolve => { timer = setTimeout(resolve, 800); });
+  // One initial action per visit. A badge tap is a handoff, never another visit.
+  // No cookies, visitor IDs, raw referrers, location parameters or store URLs.
+  function count(action) {
     try {
-      await Promise.race([record(event), timeout]);
+      if (campaign !== "gksieben" && campaign !== "aaronfilmqa") return;
+      fetch(endpoint, {
+        method: "POST", mode: "no-cors", keepalive: true, credentials: "omit",
+        referrerPolicy: "no-referrer",
+        body: [campaign, action, source()].join("|")
+      }).catch(() => {});
     } catch {
-      // Send visitors on even if the SDK fails.
-    } finally {
-      clearTimeout(timer);
-      leaving = false;
+      // A blocked counter or unsupported browser must not delay navigation.
     }
-    if (automatic) location.replace(link.href);
-    else location.assign(link.href);
   }
 
-  if (android || ios) {
-    forward(android ? google : apple, android ? "aaronfilm_android_redirect" : "aaronfilm_ios_redirect", true);
-    return;
+  function route() {
+    if (android || ios) {
+      count(android ? "android" : "ios");
+      location.replace(android ? google.href : apple.href);
+      return;
+    }
+    count("chooser");
+    function observe(link, action) {
+      link.addEventListener("click", e => {
+        if (!e.defaultPrevented && e.button === 0) count(action);
+      });
+      link.addEventListener("auxclick", e => {
+        if (!e.defaultPrevented && e.button === 1) count(action);
+      });
+    }
+    observe(apple, "appleTap");
+    observe(google, "playTap");
   }
 
-  // Keep ordinary link behavior for new tabs, downloads and middle clicks.
-  function observe(link, event) {
-    function activate(e) {
-      if (e.defaultPrevented || e.button > 1) return;
-      if (e.button === 1 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) {
-        record(event).catch(() => {});
-        return;
-      }
-      e.preventDefault();
-      forward(link, event, false);
-    }
-    link.addEventListener("click", activate);
-    link.addEventListener("auxclick", activate);
+  if (document.prerendering) {
+    document.addEventListener("prerenderingchange", route, { once: true });
+  } else {
+    route();
   }
-  observe(apple, "aaronfilm_app_store_click");
-  observe(google, "aaronfilm_google_play_click");
 })();

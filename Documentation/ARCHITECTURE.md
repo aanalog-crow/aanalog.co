@@ -14,16 +14,16 @@ Use /aaronfilmqa for end-to-end store checks. For production campaigns intercept
 
 ### Campaign analytics
 
-The shared store script loads the website SDK once. Its automatic pageview counts visits by exact path. Use the service's daily visitor estimate for that path, without adding daily estimates to infer unique people over a longer period. Referring hosts are available only when the browser supplies them. No query strings, fragments, store URLs or additional identifiers are sent by the route.
+The named routes use a separate AaronFilm counter on Google Apps Script. Each page sets a fixed campaign in the script tag. No other analytics SDK runs on those pages. A best-effort keepalive POST carries only the campaign, action and source category. Navigation never waits for collection. No cookies, visitor IDs, raw referring URLs, query parameters or fragments are sent by the counter.
 
-Configure the analytics service for both fixed paths, `/aaronfilm/aaronfilmqa/` and `/aaronfilm/gksieben/`, with these events. Preserve the default empty campaign field. Separate QA traffic by path.
+| Action | Visit | Store handoff |
+| --- | --- | --- |
+| ios | Yes | App Store |
+| android | Yes | Google Play |
+| chooser | Yes | None |
+| appleTap | No | App Store |
+| playTap | No | Google Play |
 
-| Event | Measure |
-| --- | --- |
-| `pageview` | Campaign visits, including visitors who leave the chooser |
-| `aaronfilm_ios_redirect` | Automatic App Store handoffs |
-| `aaronfilm_android_redirect` | Automatic Google Play handoffs |
-| `aaronfilm_app_store_click` | App Store badge selections |
-| `aaronfilm_google_play_click` | Google Play badge selections |
+The project keeps one aggregate row per campaign and UTC day. Each action has four counters in order for Instagram, YouTube, other and unknown. Sources in the report count visits only. Keep the write-only public deployment separate from the owner-only reporting deployment. Never publish the report handler on the public endpoint. Keep private report URLs and figures out of this repository.
 
-For each store add its redirects and badge selections. Keep visits separate. These are attempts, with possible reloads, bots, browser blocking or missing events. They cannot establish sales. Navigation waits at most 800 ms for analytics. Before publishing, test both badges and simulated devices on the QA route and confirm accepted events and report counts. Keep the root and other website metrics unchanged.
+Totals include repeated visits and may include bots. Blockers, quotas, stripped referrers or closed browsers can cause gaps. These counts cannot establish sales or unique visitors. Run `node --test tests/aaronfilm.test.cjs` from the root. Compare before/after QA totals for simulated mobile and desktop traffic. Intercept the counter and stores when testing the creator route.
