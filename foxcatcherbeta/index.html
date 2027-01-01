@@ -80,7 +80,7 @@
           </p>
         </div>
         <div class="fc-actions">
-          <a class="download" href="./Foxcatcher-Beta-0.25.24.pkg" download>
+          <a class="download" href="./Foxcatcher-Beta-0.25.25.pkg" download>
             <svg
               width="21"
               height="21"
@@ -102,7 +102,7 @@
             <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14m-5-5 5 5-5 5" /></svg>
           </button>
         </div>
-        <p class="meta">Beta 0.25.24 · Apple silicon · macOS 14 or later</p>
+        <p class="meta">Beta 0.25.25 · Apple silicon · macOS 14 or later</p>
 
         <p class="fc-terms">
           <strong>Free by invitation.</strong>
@@ -254,7 +254,7 @@
         <strong>Preferences → Manage account → Delete account</strong> before uninstalling.
       </p>
       <p>
-        Foxcatcher comes with a background monitor. Follow these steps to remove both. Your Mac may ask for an
+        Foxcatcher comes with a background monitor and an update helper. Follow these steps to remove all three. Your Mac may ask for an
         administrator password.
       </p>
       <p>
@@ -268,18 +268,20 @@
         <strong>Foxcatcher Beta Monitor</strong>.
       </p>
       <p>
-        <strong>3. Remove the app and its monitor.</strong> In Finder, open Applications and move
+        <strong>3. Remove the app, monitor and updater.</strong> In Finder, open Applications and move
         <strong>Foxcatcher Beta</strong> to the Trash. Then choose <strong>Go → Go to Folder</strong> and open
-        each folder below. Move only the named item to the Trash.
+        each folder below. Move only the named items to the Trash.
       </p>
       <ul>
         <li>
           In <code>/Library/LaunchDaemons</code>, remove
-          <strong>com.aanalog.<wbr />foxcatcher.<wbr />beta.<wbr />monitor.plist</strong>.
+          <strong>com.aanalog.<wbr />foxcatcher.<wbr />beta.<wbr />monitor.plist</strong> and
+          <strong>com.aanalog.<wbr />foxcatcher.<wbr />beta.<wbr />updater.plist</strong>.
         </li>
         <li>
           In <code>/Library/<wbr />PrivilegedHelperTools</code>, remove
-          <strong>Foxcatcher Beta Monitor</strong>.
+          <strong>Foxcatcher Beta Monitor</strong> and
+          <strong>com.aanalog.<wbr />foxcatcher.<wbr />beta.<wbr />updater</strong>.
         </li>
       </ul>
       <p>
@@ -298,17 +300,19 @@
     <details id="updates">
       <summary>How do I update Foxcatcher?</summary>
       <p>
-        Choose <strong>Check for Updates</strong> from the fox menu or Preferences. If the menu already shows a
-        newer version, select it. Approve the update in Apple’s Installer.
+        If you have an older version, choose <strong>Check for Updates</strong> from the fox menu or
+        Preferences. Approve this installation in Apple’s Installer to add the update helper.
       </p>
       <p>
-        Starting with 0.25.9, Foxcatcher checks about once an hour while running. If you’re on an earlier
-        version, choose <strong>Check for Updates</strong> to get the faster checks. To allow alerts, open
-        <strong>System Settings → Notifications → Foxcatcher Beta</strong>.
+        Foxcatcher checks about once an hour while running. Automatic downloads and installation are on by
+        default. Downloads wait on limited connections. Low Power Mode pauses both steps.
+        To choose when to install, turn off <strong>Install updates automatically</strong> in Preferences.
       </p>
       <p>
-        Automatic downloads are on by default. They wait in Low Power Mode and on cellular or limited
-        connections. You choose when to install.
+        Leave Foxcatcher running with the dashboard closed and finish any voice feedback. After five
+        minutes of inactivity, Foxcatcher can pause monitoring briefly, install a verified update and
+        reopen. If terms change or automatic installation fails, use <strong>Check for Updates</strong>
+        to review the installer yourself.
       </p>
       <p>
         When updating from 0.25.2 or later, Foxcatcher stays open while you review the installer. Allow it to
@@ -378,16 +382,20 @@
     </figure>
 
     <section class="fc-topic" data-topic="updates" hidden>
-      <h2>What’s new in 0.25.24?</h2>
+      <h2>What’s new in 0.25.25?</h2>
       <p>
-        One sharing screen now covers monitoring, cloud investigations and activity research.
-        For new testers, sharing future finding summaries and joining the 30-day alert experience
-        study are both selected. You can turn either off before continuing or later in Preferences.
-        Existing sharing choices stay in place.
+        Approve the update helper once in Apple’s Installer. Future verified updates can install
+        automatically after your Mac has been idle for five minutes. Leave Foxcatcher running with
+        the dashboard closed. Monitoring pauses briefly while Foxcatcher updates and reopens.
       </p>
       <p>
-        Overview keeps the learning timeline and removes the weekly activity chart.
-        You can still see what ran on your Mac in <strong>Activity</strong>.
+        Automatic installation is on by default. You can turn it off during setup or later in
+        <strong>Preferences</strong>. If you disabled automatic downloads, they stay off.
+      </p>
+      <p>
+        For new testers, sharing future finding summaries and joining the 30-day alert experience
+        study are both selected. You can turn either off before agreeing or later in Preferences.
+        Existing sharing choices stay in place.
       </p>
       <p>
         Even high-risk findings stay quiet. Orange <strong>Investigating</strong> returns to green
