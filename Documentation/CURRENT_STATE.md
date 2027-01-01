@@ -8,6 +8,6 @@ Foxcatcher™ Beta 0.25.24 explains the single in-app agreement, the two optiona
 
 Chrome verified both page widths, the privacy anchor and the uninstall link at 320, 390 and 1280 pixels. Recheck the live HTML after publication. This change leaves the package and update feed unchanged.
 
-## AaronFilm App Store links
+## AaronFilm store links
 
-Starting from 59074cc, the static pages under /aaronfilm/ give the short domain distinct destinations for the regular listing and two campaign links. The registrar can preserve paths but does not map paths to different destinations. See [routing and checks](ARCHITECTURE.md#aaronfilm-links). Local checks covered the fixed destinations, extra query parameters, trailing slashes, missing paths and the fallback at 320, 390 and 1280 pixels. Apple reports attribution separately from link navigation.
+The named routes added in ec58ceb now support both mobile platforms so Android visitors can reach Google Play. The root keeps its original destination. See [routing and checks](ARCHITECTURE.md#aaronfilm-links). Local Chrome tests on the QA and creator pages covered simulated iPhone, Android and Instagram user agents, desktop and unknown devices, disabled scripts, fixed campaign parameters and fallback layouts at 320, 390 and 1280 pixels. Store reporting depends on actual acquisitions and reporting thresholds. Android revenue attribution remains unverified.

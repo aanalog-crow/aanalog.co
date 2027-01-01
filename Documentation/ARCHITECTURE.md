@@ -6,6 +6,8 @@ Start with index.html, products/index.html and styles.css. Check support/, priva
 
 ## AaronFilm links
 
-Porkbun should temporarily forward aaronfilm.app to https://www.aanalog.co/aaronfilm with the requested path included. Keep HTTPS working at both hosts. GitHub Pages serves the route directories. Each page uses an immediate HTML refresh and a matching App Store link for browsers that block refreshes. No scripts run on these pages.
+Porkbun forwards aaronfilm.app temporarily to https://www.aanalog.co/aaronfilm with the requested path included. Keep HTTPS working at both hosts. GitHub Pages serves the route directories. The root still opens the untagged iPhone listing via HTML refresh.
 
-The root opens the untagged iPhone listing. Named routes use fixed App Store Connect URLs. Never interpolate visitor parameters or derive campaign credit from the referring browser. Use /aaronfilmqa for end-to-end checks. Inspect the HTML for other routes without following their refreshes. Check the HTTPS response, each destination and the trailing slash variants after publishing. Unknown paths should return 404.
+Named campaign pages contain two fixed store links. The shared stores.js opens Google Play on Android and the App Store on identified iOS devices. Desktop, unknown devices and browsers blocking JavaScript see both badges. Keep the store links usable without scripts. Never interpolate visitor parameters. Preserve the Apple provider and campaign tokens and use the same campaign name for Google Play's UTM parameters and encoded install referrer. These tags support acquisition reporting. They do not establish purchase attribution.
+
+Use /aaronfilmqa for end-to-end store checks. For production campaigns intercept outgoing requests before contacting either store. Check HTTPS, campaign names, both trailing slash variants, extra query parameters, small screens and the fallback after publishing. Unknown paths should return 404.
