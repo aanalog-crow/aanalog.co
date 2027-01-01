@@ -4,7 +4,7 @@
 
 At d3bb590 the press section includes the Korean AaronFilm photo test. The preceding change added Google Play badges for AaronFilm and Aaron8mm. Verify mobile wrapping, both storefront destinations and press links when changing those sections.
 
-Foxcatcher™ Beta 0.25.22 introduces a learning timeline, quieter in-app reviews and an optional alert experience study. Both the waitlist and beta footers display “Patents pending” alongside the copyright notice. Checked both layouts at 320, 390 and 1280 pixels. The download and update feed use the same signed, notarized installer. Verify both after deployment.
+Foxcatcher™ Beta 0.25.23 describes quiet monitoring on the download page and in What’s new. All live findings, including high risk, remain available in Activity without interrupting testers. Keep the disclosure visible while this behavior is active. Verify the page, feed, signed download and updater after deployment.
 
 ## AaronFilm App Store links
 
